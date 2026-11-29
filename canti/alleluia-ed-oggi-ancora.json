@@ -12,15 +12,23 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Alleluia  Ed Oggi Ancora  Ritornello  Alleluia, alleluia, alleluia, alleluia!  Alleluia, alleluia, alleluia, alleluia.  Strofa 1  Ed oggi ancora, mio Signore,  ascolterò la Tua Parola  che mi guida nel cammino  della vita.",
+  "search": "Alleluia  Ed Oggi Ancora  Ritornello  Alleluia, alleluia, alleluia, alleluia!  Alleluia, alleluia, alleluia, alleluia.  Strofa 1  Ed oggi ancora, mio Signore,  ascolterò la Tua Parola  che mi guida nel cammino della vita.",
   "lines": [
     {
       "t": "h",
       "v": "Ritornello"
     },
     {
+      "t": "c",
+      "v": "RE-SOL- DO  FA SIbSOL- LA RE-"
+    },
+    {
       "t": "l",
       "v": "Alleluia, alleluia, alleluia, alleluia!"
+    },
+    {
+      "t": "c",
+      "v": "RE-SOL- DO  FA SIbSOL- LA RE-"
     },
     {
       "t": "l",
@@ -34,20 +42,28 @@
       "v": "Strofa 1"
     },
     {
+      "t": "c",
+      "v": "RE-                   SOL-"
+    },
+    {
       "t": "l",
       "v": "Ed oggi ancora, mio Signore,"
+    },
+    {
+      "t": "c",
+      "v": " DO             FA"
     },
     {
       "t": "l",
       "v": "ascolterò la Tua Parola"
     },
     {
-      "t": "l",
-      "v": "che mi guida nel cammino"
+      "t": "c",
+      "v": "       SIb       SOL-        LA"
     },
     {
       "t": "l",
-      "v": "della vita."
+      "v": "che mi guida nel cammino della vita."
     }
   ]
 }

@@ -13,19 +13,27 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Alleluia  Passeranno I Cieli  Ritornello  Alleluia, alleluia, alleluia, alleluia,  alleluia, alleluia, alleluia!  Strofa 1  Passeranno i cieli e passerà la terra,  la sua Parola non passerà! Alleluia, alleluia!",
+  "search": "Alleluia  Passeranno I Cieli  Ritornello  Alleluia, alleluia, alleluia, alleluia, alleluia  alleluia, alleluia!  Strofa 1  Passeranno i cieli e passerà la terra,  la sua Parola non passerà! Alleluia, alleluia!",
   "lines": [
     {
       "t": "h",
       "v": "Ritornello"
     },
     {
-      "t": "l",
-      "v": "Alleluia, alleluia, alleluia, alleluia,"
+      "t": "c",
+      "v": "RE  LA  SI-  FA#-   SOL      RE MI- LA"
     },
     {
       "t": "l",
-      "v": "alleluia, alleluia, alleluia!"
+      "v": "Alleluia, alleluia, alleluia, alleluia, alleluia"
+    },
+    {
+      "t": "c",
+      "v": "RE SOL LA  RE"
+    },
+    {
+      "t": "l",
+      "v": "alleluia, alleluia!"
     },
     {
       "t": "s"
@@ -35,8 +43,16 @@
       "v": "Strofa 1"
     },
     {
+      "t": "c",
+      "v": "RE          LA   SI-       FA#-"
+    },
+    {
       "t": "l",
       "v": "Passeranno i cieli e passerà la terra,"
+    },
+    {
+      "t": "c",
+      "v": "SOL         RE  MI- LA  RE SOL   LA RE"
     },
     {
       "t": "l",
