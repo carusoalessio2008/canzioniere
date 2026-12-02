@@ -13,19 +13,58 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Con Te Camminerò  Strofa 1  Mi hai chiamato ed ora sono qui la mia vita ormai Signore  Trova senso solo in te cerco nel profondo e tu ci sei  Guardo intorno e poi ti trovo accanto a me  Ritornello  Insieme a te camminerò in ogni volto, in ogni pianto  Io ti riconoscerò ti seguirò ovunque andrai  Io con te camminerò  Strofa 2  Come servo sei venuto qui per chi è solo e chi è ferito  Per chi vive in povertà ora oh Signore, manda me  Segno del tuo amore per l’umanità  Ritornello  Strofa 3  Tu sei qui, sei con noi,  Sempre accanto a noi  Nel dolore di chi non ha più una casa  Tu sei lì  Nel silenzio di chi ha perso ogni speranza  Tu sei lì  Nei rimpianti, nei miei dubbi e nel buio delle mie fragilità  Tu sei lì  Ritornello",
+  "search": "Con Te Camminerò  Intro  Strofa 1  Mi hai chiamato ed ora sono qui  la mia vita ormai Signore  Trova senso solo in te  cerco nel profondo e tu ci sei  Guardo intorno e poi ti trovo accanto a me  Ritornello  Insieme a te camminerò  in ogni volto, in ogni pianto  Io ti riconoscerò  ti seguirò ovunque andrai  Io con te camminerò  Strumentale  Strofa 2  Come servo sei venuto qui  per chi è solo e chi è ferito  Per chi vive in povertà  Ora oh Signore, manda me  Segno del tuo amore per l’umanità  Ritornello  Strofa 3  Tu sei qui, sei con noi,  Sempre accanto a noi  Nel dolore di chi non ha più una casa  Tu sei lì  Nel silenzio di chi ha perso ogni speranza  Tu sei lì  Nei rimpianti, nei miei dubbi e nel buio delle mie fragilità  Tu sei lì  Ritornello",
   "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "LA-   SOL DO   LA- FA SOL"
+    },
+    {
+      "t": "s"
+    },
     {
       "t": "h",
       "v": "Strofa 1"
     },
     {
-      "t": "l",
-      "v": "Mi hai chiamato ed ora sono qui la mia vita ormai Signore"
+      "t": "c",
+      "v": "LA-                  SOL  DO"
     },
     {
       "t": "l",
-      "v": "Trova senso solo in te cerco nel profondo e tu ci sei"
+      "v": "Mi hai chiamato ed ora sono qui"
+    },
+    {
+      "t": "c",
+      "v": "      LA-        FA"
+    },
+    {
+      "t": "l",
+      "v": "la mia vita ormai Signore"
+    },
+    {
+      "t": "c",
+      "v": "       DO        SOL"
+    },
+    {
+      "t": "l",
+      "v": "Trova senso solo in te"
+    },
+    {
+      "t": "c",
+      "v": "LA-               SOL  DO"
+    },
+    {
+      "t": "l",
+      "v": "cerco nel profondo e tu ci sei"
+    },
+    {
+      "t": "c",
+      "v": "      LA-        FA               SOL SOL"
     },
     {
       "t": "l",
@@ -39,12 +78,40 @@
       "v": "Ritornello"
     },
     {
-      "t": "l",
-      "v": "Insieme a te camminerò in ogni volto, in ogni pianto"
+      "t": "c",
+      "v": "         DO          SOL"
     },
     {
       "t": "l",
-      "v": "Io ti riconoscerò ti seguirò ovunque andrai"
+      "v": "Insieme a te camminerò"
+    },
+    {
+      "t": "c",
+      "v": "       LA-          FA"
+    },
+    {
+      "t": "l",
+      "v": "in ogni volto, in ogni pianto"
+    },
+    {
+      "t": "c",
+      "v": "    DO      SOL"
+    },
+    {
+      "t": "l",
+      "v": "Io ti riconoscerò"
+    },
+    {
+      "t": "c",
+      "v": "FA   SOL         LA-   FA"
+    },
+    {
+      "t": "l",
+      "v": "ti seguirò ovunque andrai"
+    },
+    {
+      "t": "c",
+      "v": "      DO  SOL   LA-"
     },
     {
       "t": "l",
@@ -55,15 +122,54 @@
     },
     {
       "t": "h",
+      "v": "Strumentale"
+    },
+    {
+      "t": "c",
+      "v": "SOL DO   LA- FA SOL"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
       "v": "Strofa 2"
     },
     {
-      "t": "l",
-      "v": "Come servo sei venuto qui per chi è solo e chi è ferito"
+      "t": "c",
+      "v": "LA-             SOL  DO"
     },
     {
       "t": "l",
-      "v": "Per chi vive in povertà ora oh Signore, manda me"
+      "v": "Come servo sei venuto qui"
+    },
+    {
+      "t": "c",
+      "v": "         LA-        FA"
+    },
+    {
+      "t": "l",
+      "v": "per chi è solo e chi è ferito"
+    },
+    {
+      "t": "c",
+      "v": "       DO        SOL"
+    },
+    {
+      "t": "l",
+      "v": "Per chi vive in povertà"
+    },
+    {
+      "t": "c",
+      "v": "LA-             SOL  DO"
+    },
+    {
+      "t": "l",
+      "v": "Ora oh Signore, manda me"
+    },
+    {
+      "t": "c",
+      "v": "       LA-         FA      SOL SOL"
     },
     {
       "t": "l",
