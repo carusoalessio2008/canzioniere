@@ -1,0 +1,100 @@
+{
+  "id": "vieni-santo-spirito",
+  "title": "Vieni Santo Spirito",
+  "sub": "",
+  "category": "Ingresso",
+  "categories": [
+    "Ingresso"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Vieni Santo Spirito  Ritornello  Vieni, Santo Spirito,  manda a noi dal cielo  un raggio di luce,  un raggio di luce.  Vieni, Padre dei poveri,  vieni, datore dei doni,  luce dei cuori,  luce dei cuori.  Strofa 1  Consolatore perfetto,  ospite dolce dell’anima,  dolcissimo sollievo,  dolcissimo sollievo.  Nella fatica, riposo;  nella calura, riparo;  nel pianto, conforto,  nel pianto, conforto.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Vieni, Santo Spirito,"
+    },
+    {
+      "t": "l",
+      "v": "manda a noi dal cielo"
+    },
+    {
+      "t": "l",
+      "v": "un raggio di luce,"
+    },
+    {
+      "t": "l",
+      "v": "un raggio di luce."
+    },
+    {
+      "t": "l",
+      "v": "Vieni, Padre dei poveri,"
+    },
+    {
+      "t": "l",
+      "v": "vieni, datore dei doni,"
+    },
+    {
+      "t": "l",
+      "v": "luce dei cuori,"
+    },
+    {
+      "t": "l",
+      "v": "luce dei cuori."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Consolatore perfetto,"
+    },
+    {
+      "t": "l",
+      "v": "ospite dolce dell’anima,"
+    },
+    {
+      "t": "l",
+      "v": "dolcissimo sollievo,"
+    },
+    {
+      "t": "l",
+      "v": "dolcissimo sollievo."
+    },
+    {
+      "t": "l",
+      "v": "Nella fatica, riposo;"
+    },
+    {
+      "t": "l",
+      "v": "nella calura, riparo;"
+    },
+    {
+      "t": "l",
+      "v": "nel pianto, conforto,"
+    },
+    {
+      "t": "l",
+      "v": "nel pianto, conforto."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

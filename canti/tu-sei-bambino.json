@@ -1,0 +1,173 @@
+{
+  "id": "tu-sei-bambino",
+  "title": "Tu Sei Bambino",
+  "sub": "",
+  "category": "Finale",
+  "categories": [
+    "Finale"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Tu Sei Bambino  Strofa 1  Tu sei bambino, tu sei bambino,  Dio infinito, Dio vicino.  Tu sei bambino, tu sei bambino,  nel Natale è il nostro destino.  Tu padrone dei cieli e dei popoli,  tu l’altissimo Dio degli eserciti,  sei quaggiù tu minuscolo,  sei quaggiù indifeso in mezzo a noi.  Strofa 2  Tu sei bambino, tu sei bambino,  solo paglia è il tuo cuscino.  Tu sei bambino, tu sei bambino,  tu l’immagine del divino.  Che dimentica il cielo e le nuvole  Per venire quaggiù tra le lacrime,  il tuo amore è incredibile,  ma sei sceso giù dal Paradiso.  Ritornello  Grazie, che sei venuto quaggiù a condividere.  Grazie, per il tuo amore che non ha più limiti.  Tu bambino sei qui in questa grotta  E tu resti a tremare, resti a tremare, a tremare come noi.  Strofa 3  Tu sei bambino, tu sei bambino,  Dio infinito, Dio vicino  Tu sei bambino, tu sei bambino,  nel Natale è il nostro destino.  Tu padrone dei cieli e dei popoli,  tu l’altissimo Dio degli eserciti,  sei quaggiù tu minuscolo,  sei quaggiù indifeso in mezzo a noi.  Ritornello  Finale  Grazie, grazie!",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "Dio infinito, Dio vicino."
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "nel Natale è il nostro destino."
+    },
+    {
+      "t": "l",
+      "v": "Tu padrone dei cieli e dei popoli,"
+    },
+    {
+      "t": "l",
+      "v": "tu l’altissimo Dio degli eserciti,"
+    },
+    {
+      "t": "l",
+      "v": "sei quaggiù tu minuscolo,"
+    },
+    {
+      "t": "l",
+      "v": "sei quaggiù indifeso in mezzo a noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "solo paglia è il tuo cuscino."
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "tu l’immagine del divino."
+    },
+    {
+      "t": "l",
+      "v": "Che dimentica il cielo e le nuvole"
+    },
+    {
+      "t": "l",
+      "v": "Per venire quaggiù tra le lacrime,"
+    },
+    {
+      "t": "l",
+      "v": "il tuo amore è incredibile,"
+    },
+    {
+      "t": "l",
+      "v": "ma sei sceso giù dal Paradiso."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Grazie, che sei venuto quaggiù a condividere."
+    },
+    {
+      "t": "l",
+      "v": "Grazie, per il tuo amore che non ha più limiti."
+    },
+    {
+      "t": "l",
+      "v": "Tu bambino sei qui in questa grotta"
+    },
+    {
+      "t": "l",
+      "v": "E tu resti a tremare, resti a tremare, a tremare come noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "Dio infinito, Dio vicino"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei bambino, tu sei bambino,"
+    },
+    {
+      "t": "l",
+      "v": "nel Natale è il nostro destino."
+    },
+    {
+      "t": "l",
+      "v": "Tu padrone dei cieli e dei popoli,"
+    },
+    {
+      "t": "l",
+      "v": "tu l’altissimo Dio degli eserciti,"
+    },
+    {
+      "t": "l",
+      "v": "sei quaggiù tu minuscolo,"
+    },
+    {
+      "t": "l",
+      "v": "sei quaggiù indifeso in mezzo a noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Finale"
+    },
+    {
+      "t": "l",
+      "v": "Grazie, grazie!"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "tutto-e-possibile",
+  "title": "Tutto È Possibile",
+  "sub": "",
+  "category": "Finale",
+  "categories": [
+    "Finale"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Tutto È Possibile  Strofa 1  Questo è il luogo che Dio ha scelto per te  Questo è il tempo pensato per te  Quella che vedi è la strada che Lui traccerà  Quello che senti l'amore che mai finirà  Ritornello  E andremo e annunceremo che  in Lui tutto è possibile  E andremo e annunceremo che  Nulla ci può vincere  Perché abbiamo udito le sue parole  Perché abbiam veduto vite cambiare  Perché abbiamo visto l'amore vincere  Sì, abbiamo visto l'amore vincere!  Strofa 2  Questo è il momento che Dio ha atteso per te  Questo è il sogno che ha fatto su te  Quella che vedi è la strada tracciata per te  Quello che senti, l'amore che ti accompagnerà  Ritornello  Strofa 3  Questo è il tempo che Dio ha scelto per te  Questo è il sogno che ha fatto su te",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il luogo che Dio ha scelto per te"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il tempo pensato per te"
+    },
+    {
+      "t": "l",
+      "v": "Quella che vedi è la strada che Lui traccerà"
+    },
+    {
+      "t": "l",
+      "v": "Quello che senti l'amore che mai finirà"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "E andremo e annunceremo che"
+    },
+    {
+      "t": "l",
+      "v": "in Lui tutto è possibile"
+    },
+    {
+      "t": "l",
+      "v": "E andremo e annunceremo che"
+    },
+    {
+      "t": "l",
+      "v": "Nulla ci può vincere"
+    },
+    {
+      "t": "l",
+      "v": "Perché abbiamo udito le sue parole"
+    },
+    {
+      "t": "l",
+      "v": "Perché abbiam veduto vite cambiare"
+    },
+    {
+      "t": "l",
+      "v": "Perché abbiamo visto l'amore vincere"
+    },
+    {
+      "t": "l",
+      "v": "Sì, abbiamo visto l'amore vincere!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il momento che Dio ha atteso per te"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il sogno che ha fatto su te"
+    },
+    {
+      "t": "l",
+      "v": "Quella che vedi è la strada tracciata per te"
+    },
+    {
+      "t": "l",
+      "v": "Quello che senti, l'amore che ti accompagnerà"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il tempo che Dio ha scelto per te"
+    },
+    {
+      "t": "l",
+      "v": "Questo è il sogno che ha fatto su te"
+    }
+  ]
+}

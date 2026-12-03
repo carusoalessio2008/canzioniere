@@ -1,0 +1,105 @@
+{
+  "id": "tutta-la-vita-e-un-dono",
+  "title": "Tutta La Vita È Un Dono",
+  "sub": "",
+  "category": "Finale",
+  "categories": [
+    "Finale"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Tutta La Vita È Un Dono  Strofa 1  Tutta la vita è un dono, per ogni uomo;  tutta la vita è un dono, in ogni momento;  tutta la vita è un dono, canta per lei, canta per lei.  Ritornello  Corri corri a perdifiato contro la corrente che trascina,  infrangi la marea di chi ti porta in giù, distruggi le barriere  dell'indifferenza, sorridi a chi non sa che la vita non si ferma mai.  Strofa 2  Tutta la vita è un dono, non la sciupare;  tutta la vita è un dono, non la bruciare;  tutta la vita è un dono, vivi per lei, vivi per lei.  Ritornello  Strofa 3  Anche nei giorni tristi, la vita è amore;  anche nelle bufere, la vita è amore;  la vita è sempre un dono che Dio ci dà, che Dio ci dà.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Tutta la vita è un dono, per ogni uomo;"
+    },
+    {
+      "t": "l",
+      "v": "tutta la vita è un dono, in ogni momento;"
+    },
+    {
+      "t": "l",
+      "v": "tutta la vita è un dono, canta per lei, canta per lei."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Corri corri a perdifiato contro la corrente che trascina,"
+    },
+    {
+      "t": "l",
+      "v": "infrangi la marea di chi ti porta in giù, distruggi le barriere"
+    },
+    {
+      "t": "l",
+      "v": "dell'indifferenza, sorridi a chi non sa che la vita non si ferma mai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Tutta la vita è un dono, non la sciupare;"
+    },
+    {
+      "t": "l",
+      "v": "tutta la vita è un dono, non la bruciare;"
+    },
+    {
+      "t": "l",
+      "v": "tutta la vita è un dono, vivi per lei, vivi per lei."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Anche nei giorni tristi, la vita è amore;"
+    },
+    {
+      "t": "l",
+      "v": "anche nelle bufere, la vita è amore;"
+    },
+    {
+      "t": "l",
+      "v": "la vita è sempre un dono che Dio ci dà, che Dio ci dà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

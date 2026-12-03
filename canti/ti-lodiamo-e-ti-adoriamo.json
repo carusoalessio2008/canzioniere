@@ -1,0 +1,61 @@
+{
+  "id": "ti-lodiamo-e-ti-adoriamo",
+  "title": "Ti Lodiamo E Ti Adoriamo",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "MI",
+    "mode": "minore"
+  },
+  "search": "Ti Lodiamo E Ti Adoriamo  Strofa 1  Ti lodiamo e t’adoriamo, Cristo Signor,  ti lodiamo e t’adoriamo, Cristo Signor.  Strofa 2  Custodiscimi, mia forza sei tu.  Custodiscimi, mia gioia Gesù.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": " MI-        SI-     DO    MI-"
+    },
+    {
+      "t": "l",
+      "v": "Ti lodiamo e t’adoriamo, Cristo Signor,"
+    },
+    {
+      "t": "c",
+      "v": "      MI-        SI-   DO   MI-"
+    },
+    {
+      "t": "l",
+      "v": "ti lodiamo e t’adoriamo, Cristo Signor."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "MI-  LA- RE    SOL     LA-"
+    },
+    {
+      "t": "l",
+      "v": "Custodiscimi, mia forza sei tu."
+    },
+    {
+      "t": "c",
+      "v": "  MI- LA- RE     DO    MI-"
+    },
+    {
+      "t": "l",
+      "v": "Custodiscimi, mia gioia Gesù."
+    }
+  ]
+}

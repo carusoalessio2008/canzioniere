@@ -1,0 +1,160 @@
+{
+  "id": "verbum-panis",
+  "title": "Verbum Panis",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Verbum Panis  Strofa 1  Prima del tempo prima ancora che la terra  cominciasse a vivere il Verbo era presso Dio.  Venne nel mondo e per non abbandonarci  in questo viaggio ci lasciò tutto se stesso come pane.  Acclamazione  Verbum caro factum est  Verbum panis factum est  Verbum caro factum est  Verbum panis factum est  Ritornello  Qui spezzi ancora il pane in mezzo a noi  e chiunque mangerà non avrà più fame.  Qui vive la tua chiesa intorno a te  dove ognuno troverà la sua vera casa.  Acclamazione  Verbum caro factum est  Verbum panis factum est  Verbum caro factum est  Verbum panis factum est  Strofa 2  Prima del tempo quando l’universo fu creato  dall’oscurità il Verbo era presso Dio.  Venne nel mondo nella sua misericordia  Dio ha mandato il Figlio suo tutto se stesso come pane.  Ritornello x2  Acclamazione  Verbum caro factum est  Verbum panis factum est  Verbum caro factum est  Verbum panis factum est",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Prima del tempo prima ancora che la terra"
+    },
+    {
+      "t": "l",
+      "v": "cominciasse a vivere il Verbo era presso Dio."
+    },
+    {
+      "t": "l",
+      "v": "Venne nel mondo e per non abbandonarci"
+    },
+    {
+      "t": "l",
+      "v": "in questo viaggio ci lasciò tutto se stesso come pane."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Acclamazione"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Qui spezzi ancora il pane in mezzo a noi"
+    },
+    {
+      "t": "l",
+      "v": "e chiunque mangerà non avrà più fame."
+    },
+    {
+      "t": "l",
+      "v": "Qui vive la tua chiesa intorno a te"
+    },
+    {
+      "t": "l",
+      "v": "dove ognuno troverà la sua vera casa."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Acclamazione"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Prima del tempo quando l’universo fu creato"
+    },
+    {
+      "t": "l",
+      "v": "dall’oscurità il Verbo era presso Dio."
+    },
+    {
+      "t": "l",
+      "v": "Venne nel mondo nella sua misericordia"
+    },
+    {
+      "t": "l",
+      "v": "Dio ha mandato il Figlio suo tutto se stesso come pane."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Acclamazione"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum caro factum est"
+    },
+    {
+      "t": "l",
+      "v": "Verbum panis factum est"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "vivere-la-vita",
+  "title": "Vivere La Vita",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Vivere La Vita  Strofa 1  Vivere la vita,  con le gioie e coi dolori di ogni giorno,  è quello che Dio vuole da te.  Vivere la vita  e inabissarti nell’amore è il tuo destino,  è quello che Dio vuole da te.  Fare insieme agli altri la tua strada verso Lui,  correre con i fratelli tuoi  Scoprirai allora il cielo dentro di te,  una scia di luce lascerai.  Strofa 2  Vivere la vita  è l’avventura più stupenda dell’amore,  è quello che Dio vuole da te.  Vivere la vita  e generare ogni momento il Paradiso,  è quello che Dio vuole da te.  Vivere perchè ritorni al mondo l’unità,  perchè Dio sta nei fratelli tuoi…  Scoprirai allora il cielo dentro di te,  una scia di luce lascerai.  Strofa 3  Vivere perchè ritorni al mondo l’unità,  perchè Dio sta nei fratelli tuoi  Scoprirai allora il cielo dentro di te,  una scia di luce lascerai,  una scia di luce lascerai.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Vivere la vita,"
+    },
+    {
+      "t": "l",
+      "v": "con le gioie e coi dolori di ogni giorno,"
+    },
+    {
+      "t": "l",
+      "v": "è quello che Dio vuole da te."
+    },
+    {
+      "t": "l",
+      "v": "Vivere la vita"
+    },
+    {
+      "t": "l",
+      "v": "e inabissarti nell’amore è il tuo destino,"
+    },
+    {
+      "t": "l",
+      "v": "è quello che Dio vuole da te."
+    },
+    {
+      "t": "l",
+      "v": "Fare insieme agli altri la tua strada verso Lui,"
+    },
+    {
+      "t": "l",
+      "v": "correre con i fratelli tuoi"
+    },
+    {
+      "t": "l",
+      "v": "Scoprirai allora il cielo dentro di te,"
+    },
+    {
+      "t": "l",
+      "v": "una scia di luce lascerai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Vivere la vita"
+    },
+    {
+      "t": "l",
+      "v": "è l’avventura più stupenda dell’amore,"
+    },
+    {
+      "t": "l",
+      "v": "è quello che Dio vuole da te."
+    },
+    {
+      "t": "l",
+      "v": "Vivere la vita"
+    },
+    {
+      "t": "l",
+      "v": "e generare ogni momento il Paradiso,"
+    },
+    {
+      "t": "l",
+      "v": "è quello che Dio vuole da te."
+    },
+    {
+      "t": "l",
+      "v": "Vivere perchè ritorni al mondo l’unità,"
+    },
+    {
+      "t": "l",
+      "v": "perchè Dio sta nei fratelli tuoi…"
+    },
+    {
+      "t": "l",
+      "v": "Scoprirai allora il cielo dentro di te,"
+    },
+    {
+      "t": "l",
+      "v": "una scia di luce lascerai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Vivere perchè ritorni al mondo l’unità,"
+    },
+    {
+      "t": "l",
+      "v": "perchè Dio sta nei fratelli tuoi"
+    },
+    {
+      "t": "l",
+      "v": "Scoprirai allora il cielo dentro di te,"
+    },
+    {
+      "t": "l",
+      "v": "una scia di luce lascerai,"
+    },
+    {
+      "t": "l",
+      "v": "una scia di luce lascerai."
+    }
+  ]
+}

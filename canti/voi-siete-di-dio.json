@@ -1,0 +1,79 @@
+{
+  "id": "voi-siete-di-dio",
+  "title": "Voi Siete Di Dio",
+  "sub": "",
+  "category": "Finale",
+  "categories": [
+    "Finale"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Voi Siete Di Dio  Strofa 1  Tutte le stelle della notte le nebulose, le comete  il sole su una ragnatela è tutto vostro e voi siete di Dio.  Strofa 2  Tutte le rose della vita il grano, i prati, i fili d’erba  il mare, i fiumi, le montagne è tutto vostro e voi siete di Dio.  Strofa 3  Tutte le musiche e le danze i grattacieli, le astronavi  i quadri, i libri, le culture è tutto vostro e voi siete di Dio.  Strofa 4  Tutte le volte che perdono quando sorrido e quando piango  quando mi accorgo di chi sono è tutto vostro e voi siete di Dio,  è tutto nostro e noi siamo di Dio.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Tutte le stelle della notte le nebulose, le comete"
+    },
+    {
+      "t": "l",
+      "v": "il sole su una ragnatela è tutto vostro e voi siete di Dio."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Tutte le rose della vita il grano, i prati, i fili d’erba"
+    },
+    {
+      "t": "l",
+      "v": "il mare, i fiumi, le montagne è tutto vostro e voi siete di Dio."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Tutte le musiche e le danze i grattacieli, le astronavi"
+    },
+    {
+      "t": "l",
+      "v": "i quadri, i libri, le culture è tutto vostro e voi siete di Dio."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "l",
+      "v": "Tutte le volte che perdono quando sorrido e quando piango"
+    },
+    {
+      "t": "l",
+      "v": "quando mi accorgo di chi sono è tutto vostro e voi siete di Dio,"
+    },
+    {
+      "t": "l",
+      "v": "è tutto nostro e noi siamo di Dio."
+    }
+  ]
+}

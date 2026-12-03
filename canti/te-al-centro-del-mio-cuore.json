@@ -1,0 +1,146 @@
+{
+  "id": "te-al-centro-del-mio-cuore",
+  "title": "Te Al Centro Del Mio Cuore",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "MI",
+    "mode": "minore"
+  },
+  "search": "Te Al Centro Del Mio Cuore  Strofa 1  Ho bisogno d’incontrarti nel mio cuore,  di trovare te, di stare insieme a te:  unico riferimento del mio andare,  unica ragione tu, unico sostegno tu,  al centro del mio cuore ci sei solo tu.  Strofa 2  Anche il cielo gira intorno e non ha pace,  ma c’è un punto fermo, è quella stella là,  la stella polare è fissa ed è la sola,  la stella polare tu, la stella sicura tu,  al centro del mio cuore ci sei solo tu.  Ritornello  Tutto ruota attorno a te, in funzione di te  e poi non importa il “come” il “dove” e il “se”.  Strofa 3  Che tu splenda sempre al centro del mio cuore,  il significato allora sarai tu:  quello che farò sarà soltanto amore,  unico sostegno tu, la stella polare tu,  al centro del mio cuore ci sei solo tu.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": " MI-                          SOL"
+    },
+    {
+      "t": "l",
+      "v": "Ho bisogno d’incontrarti nel mio cuore,"
+    },
+    {
+      "t": "c",
+      "v": " SI-                       DO"
+    },
+    {
+      "t": "l",
+      "v": "di trovare te, di stare insieme a te:"
+    },
+    {
+      "t": "c",
+      "v": "  LA-                      MI-"
+    },
+    {
+      "t": "l",
+      "v": "unico riferimento del mio andare,"
+    },
+    {
+      "t": "c",
+      "v": "DO          RE SI-           MI-"
+    },
+    {
+      "t": "l",
+      "v": "unica ragione tu, unico sostegno tu,"
+    },
+    {
+      "t": "c",
+      "v": "DO                 RE        SOL"
+    },
+    {
+      "t": "l",
+      "v": "al centro del mio cuore ci sei solo tu."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Anche il cielo gira intorno e non ha pace,"
+    },
+    {
+      "t": "l",
+      "v": "ma c’è un punto fermo, è quella stella là,"
+    },
+    {
+      "t": "l",
+      "v": "la stella polare è fissa ed è la sola,"
+    },
+    {
+      "t": "l",
+      "v": "la stella polare tu, la stella sicura tu,"
+    },
+    {
+      "t": "l",
+      "v": "al centro del mio cuore ci sei solo tu."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "      SI-          DO           SI- MI-"
+    },
+    {
+      "t": "l",
+      "v": "Tutto ruota attorno a te, in funzione di te"
+    },
+    {
+      "t": "c",
+      "v": "     SI-            DO            RE"
+    },
+    {
+      "t": "l",
+      "v": "e poi non importa il “come” il “dove” e il “se”."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Che tu splenda sempre al centro del mio cuore,"
+    },
+    {
+      "t": "l",
+      "v": "il significato allora sarai tu:"
+    },
+    {
+      "t": "l",
+      "v": "quello che farò sarà soltanto amore,"
+    },
+    {
+      "t": "l",
+      "v": "unico sostegno tu, la stella polare tu,"
+    },
+    {
+      "t": "l",
+      "v": "al centro del mio cuore ci sei solo tu."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "vieni-e-seguimi",
+  "title": "Vieni E Seguimi",
+  "sub": "",
+  "category": "Finale",
+  "categories": [
+    "Finale"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Vieni E Seguimi  Strofa 1  Lascia che il mondo vada per la sua strada,  lascia che l'uomo ritorni alla sua casa;  lascia che la gente accumuli la sua fortuna:  ma tu, tu vieni e seguimi, tu, vieni e seguimi.  Strofa 2  Lascia che la barca in mare spieghi la vela,  lascia che trovi affetto chi segue il cuore;  lascia che dall'albero cadano i frutti maturi:  ma tu, tu vieni e seguimi, tu, vieni e seguimi.  Ritornello x2  E sarai luce per gli uomini  e sarai sale della terra;  e nel mondo deserto aprirai  una strada nuova.  Strofa 3  E per questa strada va', va',  e non voltarti indietro, va'  e non voltarti indietro.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Lascia che il mondo vada per la sua strada,"
+    },
+    {
+      "t": "l",
+      "v": "lascia che l'uomo ritorni alla sua casa;"
+    },
+    {
+      "t": "l",
+      "v": "lascia che la gente accumuli la sua fortuna:"
+    },
+    {
+      "t": "l",
+      "v": "ma tu, tu vieni e seguimi, tu, vieni e seguimi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Lascia che la barca in mare spieghi la vela,"
+    },
+    {
+      "t": "l",
+      "v": "lascia che trovi affetto chi segue il cuore;"
+    },
+    {
+      "t": "l",
+      "v": "lascia che dall'albero cadano i frutti maturi:"
+    },
+    {
+      "t": "l",
+      "v": "ma tu, tu vieni e seguimi, tu, vieni e seguimi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "l",
+      "v": "E sarai luce per gli uomini"
+    },
+    {
+      "t": "l",
+      "v": "e sarai sale della terra;"
+    },
+    {
+      "t": "l",
+      "v": "e nel mondo deserto aprirai"
+    },
+    {
+      "t": "l",
+      "v": "una strada nuova."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "E per questa strada va', va',"
+    },
+    {
+      "t": "l",
+      "v": "e non voltarti indietro, va'"
+    },
+    {
+      "t": "l",
+      "v": "e non voltarti indietro."
+    }
+  ]
+}

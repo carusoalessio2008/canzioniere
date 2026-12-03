@@ -1,0 +1,144 @@
+{
+  "id": "ti-lodero-ti-adorero-ti-cantero",
+  "title": "Ti Loderò, Ti Adorerò, Ti Canterò",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Ti Loderò, Ti Adorerò, Ti Canterò  Strofa 1  Vivi nel mio cuore  Da quando ti ho incontrato  Sei con me, o Gesù  Accresci la mia fede  Perché io possa amare  Come te, o Gesù  Per sempre io ti dirò il mio grazie  E in eterno canterò  Ritornello  Ti loderò, ti adorerò  Ti canterò che sei il mio Re  Ti loderò, ti adorerò  Benedirò soltanto te  Chi è pari a te Signor  Eterno amore sei  Mio Salvator risorto per me  Ti adorerò, ti canterò  che sei il mio Re  Ti loderò, ti adorerò  Benedirò soltanto te  Strofa 2  Nasce in me, Signore  Il canto della gioia  Grande sei, o Gesù  Guidami nel mondo  Se il buio è più profondo  Splendi tu, o Gesù  Per sempre io ti dirò il mio grazie  E in eterno canterò",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Vivi nel mio cuore"
+    },
+    {
+      "t": "l",
+      "v": "Da quando ti ho incontrato"
+    },
+    {
+      "t": "l",
+      "v": "Sei con me, o Gesù"
+    },
+    {
+      "t": "l",
+      "v": "Accresci la mia fede"
+    },
+    {
+      "t": "l",
+      "v": "Perché io possa amare"
+    },
+    {
+      "t": "l",
+      "v": "Come te, o Gesù"
+    },
+    {
+      "t": "l",
+      "v": "Per sempre io ti dirò il mio grazie"
+    },
+    {
+      "t": "l",
+      "v": "E in eterno canterò"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Ti loderò, ti adorerò"
+    },
+    {
+      "t": "l",
+      "v": "Ti canterò che sei il mio Re"
+    },
+    {
+      "t": "l",
+      "v": "Ti loderò, ti adorerò"
+    },
+    {
+      "t": "l",
+      "v": "Benedirò soltanto te"
+    },
+    {
+      "t": "l",
+      "v": "Chi è pari a te Signor"
+    },
+    {
+      "t": "l",
+      "v": "Eterno amore sei"
+    },
+    {
+      "t": "l",
+      "v": "Mio Salvator risorto per me"
+    },
+    {
+      "t": "l",
+      "v": "Ti adorerò, ti canterò"
+    },
+    {
+      "t": "l",
+      "v": "che sei il mio Re"
+    },
+    {
+      "t": "l",
+      "v": "Ti loderò, ti adorerò"
+    },
+    {
+      "t": "l",
+      "v": "Benedirò soltanto te"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Nasce in me, Signore"
+    },
+    {
+      "t": "l",
+      "v": "Il canto della gioia"
+    },
+    {
+      "t": "l",
+      "v": "Grande sei, o Gesù"
+    },
+    {
+      "t": "l",
+      "v": "Guidami nel mondo"
+    },
+    {
+      "t": "l",
+      "v": "Se il buio è più profondo"
+    },
+    {
+      "t": "l",
+      "v": "Splendi tu, o Gesù"
+    },
+    {
+      "t": "l",
+      "v": "Per sempre io ti dirò il mio grazie"
+    },
+    {
+      "t": "l",
+      "v": "E in eterno canterò"
+    }
+  ]
+}
