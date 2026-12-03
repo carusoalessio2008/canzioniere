@@ -1,0 +1,67 @@
+{
+  "id": "santa-maria-del-cammino",
+  "title": "Santa Maria Del Cammino",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Santa Maria Del Cammino  Strofa 1  Mentre trascorre la vita solo tu non sei mai;  Santa Maria del cammino sempre sarà con te.  Ritornello  Vieni, o Madre, in mezzo a noi, vieni Maria quaggiù.  Cammineremo insieme a te verso la libertà.  Strofa 2  Quando qualcuno ti dice: \"Nulla mai cambierà\",  lotta per un mondo nuovo, lotta per la verità!  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Mentre trascorre la vita solo tu non sei mai;"
+    },
+    {
+      "t": "l",
+      "v": "Santa Maria del cammino sempre sarà con te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Vieni, o Madre, in mezzo a noi, vieni Maria quaggiù."
+    },
+    {
+      "t": "l",
+      "v": "Cammineremo insieme a te verso la libertà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Quando qualcuno ti dice: \"Nulla mai cambierà\","
+    },
+    {
+      "t": "l",
+      "v": "lotta per un mondo nuovo, lotta per la verità!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

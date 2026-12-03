@@ -1,0 +1,91 @@
+{
+  "id": "se-maccogli",
+  "title": "Se M'Accogli",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Se M'Accogli  Strofa 1  Tra le mani non ho niente: spero che mi accoglierai.  Chiedo solo di restare accanto a te.  Sono ricco solamente dell'amore che mi dai:  è per quelli che non l'hanno avuto mai.  Ritornello  Se m'accogli, mio Signore, altro non ti chiederò  e per sempre la tua strada la mia strada resterà.  Nella gioia, nel dolore, fino a quando tu vorrai  con la mano nella tua camminerò.  Strofa 2  Io ti prego con il cuore, so che tu mi ascolterai  rendi forte la mia fede più che mai.  Tieni accesa la mia la luce fino al giorno che tu sai,  con i miei fratelli incontro a te verrò.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Tra le mani non ho niente: spero che mi accoglierai."
+    },
+    {
+      "t": "l",
+      "v": "Chiedo solo di restare accanto a te."
+    },
+    {
+      "t": "l",
+      "v": "Sono ricco solamente dell'amore che mi dai:"
+    },
+    {
+      "t": "l",
+      "v": "è per quelli che non l'hanno avuto mai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Se m'accogli, mio Signore, altro non ti chiederò"
+    },
+    {
+      "t": "l",
+      "v": "e per sempre la tua strada la mia strada resterà."
+    },
+    {
+      "t": "l",
+      "v": "Nella gioia, nel dolore, fino a quando tu vorrai"
+    },
+    {
+      "t": "l",
+      "v": "con la mano nella tua camminerò."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Io ti prego con il cuore, so che tu mi ascolterai"
+    },
+    {
+      "t": "l",
+      "v": "rendi forte la mia fede più che mai."
+    },
+    {
+      "t": "l",
+      "v": "Tieni accesa la mia la luce fino al giorno che tu sai,"
+    },
+    {
+      "t": "l",
+      "v": "con i miei fratelli incontro a te verrò."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

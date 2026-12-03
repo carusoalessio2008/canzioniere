@@ -1,0 +1,91 @@
+{
+  "id": "servire-e-regnare",
+  "title": "Servire È Regnare",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Servire È Regnare  Strofa 1  Guardiamo a te che sei Maestro e Signore:  Chinato a terra stai, ci mostri che l’amore  È cingersi il grembiule, sapersi inginocchiare,  Ci insegni che amare è servire.  Ritornello  Fa’ che impariamo, Signore, da Te,  Che il più grande è chi più sa servire,  Chi s’abbassa e chi si sa piegare,  Perché grande è soltanto l’amore.  Strofa 2  E ti vediamo poi, Maestro e Signore,  Che lavi i piedi a noi che siamo tue creature  E cinto del grembiule, che è il manto tuo regale,  Ci insegni che servire è regnare.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Guardiamo a te che sei Maestro e Signore:"
+    },
+    {
+      "t": "l",
+      "v": "Chinato a terra stai, ci mostri che l’amore"
+    },
+    {
+      "t": "l",
+      "v": "È cingersi il grembiule, sapersi inginocchiare,"
+    },
+    {
+      "t": "l",
+      "v": "Ci insegni che amare è servire."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Fa’ che impariamo, Signore, da Te,"
+    },
+    {
+      "t": "l",
+      "v": "Che il più grande è chi più sa servire,"
+    },
+    {
+      "t": "l",
+      "v": "Chi s’abbassa e chi si sa piegare,"
+    },
+    {
+      "t": "l",
+      "v": "Perché grande è soltanto l’amore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "E ti vediamo poi, Maestro e Signore,"
+    },
+    {
+      "t": "l",
+      "v": "Che lavi i piedi a noi che siamo tue creature"
+    },
+    {
+      "t": "l",
+      "v": "E cinto del grembiule, che è il manto tuo regale,"
+    },
+    {
+      "t": "l",
+      "v": "Ci insegni che servire è regnare."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

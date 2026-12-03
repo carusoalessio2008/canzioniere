@@ -1,0 +1,131 @@
+{
+  "id": "servo-per-amore",
+  "title": "Servo Per Amore",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "SI",
+    "mode": "minore"
+  },
+  "search": "Servo Per Amore  Strofa 1  Una notte di sudore sulla barca in mezzo al mare  e mentre il cielo si imbianca già, tu guardi le tue reti vuote.  Ma la voce che ti chiama un altro mare ti mostrerà  e sulle rive di ogni cuore, le tue reti getterai.  Ritornello  Offri la vita tua come Maria  ai piedi della croce  e sarai servo di ogni uomo,  servo per amore,  sacerdote dell'umanità.  Strofa 2  Avanzavi nel silenzio fra le lacrime e speravi  che il seme sparso davanti a Te cadesse sulla buona terra.  Ora il cuore tuo è in festa perché il grano biondeggia ormai,  è maturato sotto il sole, puoi riporlo nei granai.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "     SI-               SI-             RE"
+    },
+    {
+      "t": "l",
+      "v": "Una notte di sudore sulla barca in mezzo al mare"
+    },
+    {
+      "t": "c",
+      "v": "           LA           FA#-        SOL       SI-"
+    },
+    {
+      "t": "l",
+      "v": "e mentre il cielo si imbianca già, tu guardi le tue reti vuote."
+    },
+    {
+      "t": "c",
+      "v": "      RE                       LA         RE"
+    },
+    {
+      "t": "l",
+      "v": "Ma la voce che ti chiama un altro mare ti mostrerà"
+    },
+    {
+      "t": "c",
+      "v": "      SOL         RE        MI- SOL RE"
+    },
+    {
+      "t": "l",
+      "v": "e sulle rive di ogni cuore, le tue reti getterai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "SI-         RE         LA"
+    },
+    {
+      "t": "l",
+      "v": "Offri la vita tua come Maria"
+    },
+    {
+      "t": "c",
+      "v": "  FA#-       SOL"
+    },
+    {
+      "t": "l",
+      "v": "ai piedi della croce"
+    },
+    {
+      "t": "c",
+      "v": "SI-    RE         LA"
+    },
+    {
+      "t": "l",
+      "v": "e sarai servo di ogni uomo,"
+    },
+    {
+      "t": "c",
+      "v": "RE       SOL"
+    },
+    {
+      "t": "l",
+      "v": "servo per amore,"
+    },
+    {
+      "t": "c",
+      "v": "RE      MI-     SOL  RE    (SI-)"
+    },
+    {
+      "t": "l",
+      "v": "sacerdote dell'umanità."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Avanzavi nel silenzio fra le lacrime e speravi"
+    },
+    {
+      "t": "l",
+      "v": "che il seme sparso davanti a Te cadesse sulla buona terra."
+    },
+    {
+      "t": "l",
+      "v": "Ora il cuore tuo è in festa perché il grano biondeggia ormai,"
+    },
+    {
+      "t": "l",
+      "v": "è maturato sotto il sole, puoi riporlo nei granai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

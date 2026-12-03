@@ -1,0 +1,68 @@
+{
+  "id": "spirito-di-dio",
+  "title": "Spirito Di Dio",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Spirito Di Dio  Strofa 1  Spirito di Dio riempimi;  Spirito di Dio battezzami;  Spirito di Dio consacrami,  vieni ad abitare dentro me.  Strofa 2  Spirito di Dio guariscimi;  Spirito di Dio rinnovami;  Spirito di Dio consacrami,  vieni ad abitare dentro me.  Strofa 3",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio riempimi;"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio battezzami;"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio consacrami,"
+    },
+    {
+      "t": "l",
+      "v": "vieni ad abitare dentro me."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio guariscimi;"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio rinnovami;"
+    },
+    {
+      "t": "l",
+      "v": "Spirito di Dio consacrami,"
+    },
+    {
+      "t": "l",
+      "v": "vieni ad abitare dentro me."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    }
+  ]
+}

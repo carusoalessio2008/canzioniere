@@ -1,0 +1,244 @@
+{
+  "id": "resurrezione-da-fare-in-do",
+  "title": "Resurrezione",
+  "sub": "da fare in DO",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "RE",
+    "mode": "maggiore"
+  },
+  "search": "Resurrezione  da fare in DO  Intro  Strofa 1  Che gioia ci hai dato, Signore del cielo  Signore del grande universo!  Che gioia ci hai dato, vestito di luce  vestito di gloria infinita,  vestito di gloria infinita!  Interludio  Strofa 2  Vederti risorto, vederti Signore,  il cuore sta per impazzire!  Tu sei ritornato, Tu sei qui tra noi  e adesso Ti avremo per sempre,  e adesso Ti avremo per sempre.  Interludio  Strofa 3  Chi cercate, donne, quaggiù,  Chi cercate, donne, quaggiù?  Quello che era morto non e qui:  e risorto, si! come aveva detto anche a voi,  voi gridate a tutti che  è risorto Lui,  a tutti che  è risorto Lui!  Strofa 4  Tu hai vinto il mondo, Gesù,  liberiamo la felicità!  E la morte, no, non esiste più, l'hai vinta Tu  hai salvato tutti noi,  uomini con Te, tutti noi,  uomini con Te.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "RE SOL RE SOL"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "     RE       SOL    RE       SOL"
+    },
+    {
+      "t": "l",
+      "v": "Che gioia ci hai dato, Signore del cielo"
+    },
+    {
+      "t": "c",
+      "v": " RE        SOL     LA4 LA"
+    },
+    {
+      "t": "l",
+      "v": "Signore del grande universo!"
+    },
+    {
+      "t": "c",
+      "v": "     RE       SOL    RE     SOL"
+    },
+    {
+      "t": "l",
+      "v": "Che gioia ci hai dato, vestito di luce"
+    },
+    {
+      "t": "c",
+      "v": "   RE   LA    SI- SOL"
+    },
+    {
+      "t": "l",
+      "v": "vestito di gloria infinita,"
+    },
+    {
+      "t": "c",
+      "v": "   RE  LA     SOL RE"
+    },
+    {
+      "t": "l",
+      "v": "vestito di gloria infinita!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Interludio"
+    },
+    {
+      "t": "c",
+      "v": "SOL RE SOL"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "   RE      SOL   RE     SOL"
+    },
+    {
+      "t": "l",
+      "v": "Vederti risorto, vederti Signore,"
+    },
+    {
+      "t": "c",
+      "v": " RE      SOL   LA4 LA"
+    },
+    {
+      "t": "l",
+      "v": "il cuore sta per impazzire!"
+    },
+    {
+      "t": "c",
+      "v": "   RE     SOL    RE       SOL"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei ritornato, Tu sei qui tra noi"
+    },
+    {
+      "t": "c",
+      "v": "   RE   LA           SI- SOL"
+    },
+    {
+      "t": "l",
+      "v": "e adesso Ti avremo per sempre,"
+    },
+    {
+      "t": "c",
+      "v": "    RE   LA           SOL RE"
+    },
+    {
+      "t": "l",
+      "v": "e adesso Ti avremo per sempre."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Interludio"
+    },
+    {
+      "t": "c",
+      "v": "SOL RE SOL"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "c",
+      "v": "RE             SOL       RE"
+    },
+    {
+      "t": "l",
+      "v": "     Chi cercate, donne, quaggiù,"
+    },
+    {
+      "t": "c",
+      "v": "            SOL        RE"
+    },
+    {
+      "t": "l",
+      "v": "Chi cercate, donne, quaggiù?"
+    },
+    {
+      "t": "c",
+      "v": "              SOL       LA4  LA"
+    },
+    {
+      "t": "l",
+      "v": "Quello che era morto non e qui:"
+    },
+    {
+      "t": "c",
+      "v": "   RE            SOL       RE"
+    },
+    {
+      "t": "l",
+      "v": "e risorto, si! come aveva detto anche a voi,"
+    },
+    {
+      "t": "c",
+      "v": "SOL         RE    LA"
+    },
+    {
+      "t": "l",
+      "v": "voi gridate a tutti che"
+    },
+    {
+      "t": "c",
+      "v": "SI-     SOL"
+    },
+    {
+      "t": "l",
+      "v": "è risorto Lui,"
+    },
+    {
+      "t": "c",
+      "v": "RE       LA"
+    },
+    {
+      "t": "l",
+      "v": "a tutti che"
+    },
+    {
+      "t": "c",
+      "v": "    SOL RE"
+    },
+    {
+      "t": "l",
+      "v": "è risorto Lui!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "l",
+      "v": "Tu hai vinto il mondo, Gesù,"
+    },
+    {
+      "t": "l",
+      "v": "liberiamo la felicità!"
+    },
+    {
+      "t": "l",
+      "v": "E la morte, no, non esiste più, l'hai vinta Tu"
+    },
+    {
+      "t": "l",
+      "v": "hai salvato tutti noi,"
+    },
+    {
+      "t": "l",
+      "v": "uomini con Te, tutti noi,"
+    },
+    {
+      "t": "l",
+      "v": "uomini con Te."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "scusa-signore",
+  "title": "Scusa Signore",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "RE",
+    "mode": "maggiore"
+  },
+  "search": "Scusa Signore  Strofa 1  Scusa, Signore, se bussiamo alla porta del tuo cuore siamo noi.  Scusa, Signore, se chiediamo, mendicanti dell’amore, un ristoro da te.  Ritornello  Così la foglia quando è stanca cade giù,  ma poi la terra ha una vita sempre in più;  così la gente quando è stanca vuole Te,  e Tu, Signore, hai una vita  sempre in più, sempre in più.  Strofa 2  Scusa, Signore, se entriamo nella reggia della luce siamo noi.  Scusa, Signore, se sediamo alla mensa del tuo Corpo per saziarci di Te.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "RE     LA           RE        SOL        RE          LA"
+    },
+    {
+      "t": "l",
+      "v": "Scusa, Signore, se bussiamo alla porta del tuo cuore siamo noi."
+    },
+    {
+      "t": "c",
+      "v": "RE     LA            RE        SOL          RE       LA    RE"
+    },
+    {
+      "t": "l",
+      "v": "Scusa, Signore, se chiediamo, mendicanti dell’amore, un ristoro da te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "  RE  MI-            SOL        RE"
+    },
+    {
+      "t": "l",
+      "v": "Così la foglia quando è stanca cade giù,"
+    },
+    {
+      "t": "c",
+      "v": "   SI-   FA#-       SOL          LA"
+    },
+    {
+      "t": "l",
+      "v": "ma poi la terra ha una vita sempre in più;"
+    },
+    {
+      "t": "c",
+      "v": " RE    MI-            SOL       RE"
+    },
+    {
+      "t": "l",
+      "v": "così la gente quando è stanca vuole Te,"
+    },
+    {
+      "t": "c",
+      "v": " SI- FA#-           SOL"
+    },
+    {
+      "t": "l",
+      "v": "e Tu, Signore, hai una vita"
+    },
+    {
+      "t": "c",
+      "v": "          LA           RE"
+    },
+    {
+      "t": "l",
+      "v": "sempre in più, sempre in più."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Scusa, Signore, se entriamo nella reggia della luce siamo noi."
+    },
+    {
+      "t": "l",
+      "v": "Scusa, Signore, se sediamo alla mensa del tuo Corpo per saziarci di Te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

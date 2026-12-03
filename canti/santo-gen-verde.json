@@ -1,0 +1,124 @@
+{
+  "id": "santo-gen-verde",
+  "title": "Santo",
+  "sub": "Gen Verde",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Santo  Gen Verde  Strofa 1  Santo, santo, santo.  Santo, santo, santo.  Strofa 2  Il Signore Dio dell'universo.  Il Signore Dio dell'universo.  I cieli e la terra sono pieni della tua gloria.  Strofa 3  Osanna, osanna nell'alto dei cieli.  Osanna, osanna nell'alto dei cieli.  Strofa 4  Santo, santo, santo.  Santo, santo, santo.  Strofa 5  Benedetto colui che viene nel nome del Signore.  Benedetto colui che viene nel nome del Signore.  Strofa 6  Osanna, osanna nell'alto dei cieli.  Osanna, osanna nell'alto dei cieli.  Strofa 7  Santo, santo, santo.  Santo, santo, santo.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Il Signore Dio dell'universo."
+    },
+    {
+      "t": "l",
+      "v": "Il Signore Dio dell'universo."
+    },
+    {
+      "t": "l",
+      "v": "I cieli e la terra sono pieni della tua gloria."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Osanna, osanna nell'alto dei cieli."
+    },
+    {
+      "t": "l",
+      "v": "Osanna, osanna nell'alto dei cieli."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 5"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto colui che viene nel nome del Signore."
+    },
+    {
+      "t": "l",
+      "v": "Benedetto colui che viene nel nome del Signore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 6"
+    },
+    {
+      "t": "l",
+      "v": "Osanna, osanna nell'alto dei cieli."
+    },
+    {
+      "t": "l",
+      "v": "Osanna, osanna nell'alto dei cieli."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 7"
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    },
+    {
+      "t": "l",
+      "v": "Santo, santo, santo."
+    }
+  ]
+}

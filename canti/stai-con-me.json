@@ -1,0 +1,205 @@
+{
+  "id": "stai-con-me",
+  "title": "Stai Con Me",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Stai Con Me  Intro  Strofa 1  Stai con me, proteggimi  Coprimi con le tue ali, o Dio  Ritornello  Quando la tempesta arriverà  Volerò più in alto insieme a te  Nelle avversità sarai con me  Ed io saprò che tu sei il mio Re  Strofa 2  Il cuore mio riposa in te  Io vivrò in pace e verità  Ritornello  Quando la tempesta arriverà  Volerò più in alto insieme a te  Nelle avversità sarai con me  Ed io saprò che tu sei il mio Re  Ritornello  Quando la tempesta arriverà  Volerò più in alto insieme a te  Nelle avversità sarai con me  Ed io saprò che tu sei il mio Re  Ed io saprò che tu sei il mio Re  Ed io saprò che tu sei il mio Re",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "DO SOL LA-"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "DO     LA-   FA RE SOL"
+    },
+    {
+      "t": "l",
+      "v": "Stai con me, proteggimi"
+    },
+    {
+      "t": "c",
+      "v": "DO    FA     RE-     SOL  DO"
+    },
+    {
+      "t": "l",
+      "v": "Coprimi con le tue ali, o Dio"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "          FA     SOL    DO"
+    },
+    {
+      "t": "l",
+      "v": "Quando la tempesta arriverà"
+    },
+    {
+      "t": "c",
+      "v": "           FA    SOL    LA-"
+    },
+    {
+      "t": "l",
+      "v": "Volerò più in alto insieme a te"
+    },
+    {
+      "t": "c",
+      "v": "          FA  SOL      DO"
+    },
+    {
+      "t": "l",
+      "v": "Nelle avversità sarai con me"
+    },
+    {
+      "t": "c",
+      "v": "        FA      SOL      DO"
+    },
+    {
+      "t": "l",
+      "v": "Ed io saprò che tu sei il mio Re"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "       LA- FA RE SOL"
+    },
+    {
+      "t": "l",
+      "v": "Il cuore mio riposa in te"
+    },
+    {
+      "t": "c",
+      "v": "DO   FA RE-       SOL  DO"
+    },
+    {
+      "t": "l",
+      "v": "Io vivrò in pace e verità"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "          FA      SOL   DO"
+    },
+    {
+      "t": "l",
+      "v": "Quando la tempesta arriverà"
+    },
+    {
+      "t": "c",
+      "v": "           FA    SOL    LA-"
+    },
+    {
+      "t": "l",
+      "v": "Volerò più in alto insieme a te"
+    },
+    {
+      "t": "c",
+      "v": "           FA    SOL    LA-"
+    },
+    {
+      "t": "l",
+      "v": "Nelle avversità sarai con me"
+    },
+    {
+      "t": "c",
+      "v": "       FA       SOL      DO"
+    },
+    {
+      "t": "l",
+      "v": "Ed io saprò che tu sei il mio Re"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "          FA      SOL   DO"
+    },
+    {
+      "t": "l",
+      "v": "Quando la tempesta arriverà"
+    },
+    {
+      "t": "c",
+      "v": "           FA    SOL    LA-"
+    },
+    {
+      "t": "l",
+      "v": "Volerò più in alto insieme a te"
+    },
+    {
+      "t": "c",
+      "v": "           FA    SOL    LA-"
+    },
+    {
+      "t": "l",
+      "v": "Nelle avversità sarai con me"
+    },
+    {
+      "t": "c",
+      "v": "DO     FA       SOL      LA-"
+    },
+    {
+      "t": "l",
+      "v": "Ed io saprò che tu sei il mio Re"
+    },
+    {
+      "t": "c",
+      "v": "DO     FA       SOL      LA-"
+    },
+    {
+      "t": "l",
+      "v": "Ed io saprò che tu sei il mio Re"
+    },
+    {
+      "t": "c",
+      "v": "DO     FA       SOL      DO"
+    },
+    {
+      "t": "l",
+      "v": "Ed io saprò che tu sei il mio Re"
+    }
+  ]
+}

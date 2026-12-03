@@ -1,0 +1,75 @@
+{
+  "id": "signore-fa-di-me-un-tuo-strumento",
+  "title": "Signore Fa Di Me Un Tuo Strumento",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Signore Fa Di Me Un Tuo Strumento  Ritornello  Signore fa di me uno strumento  della Tua pace, del Tuo amore.  Signore fa di me uno strumento  della Tua pace, del Tuo amore.  Strofa 1  Dove c’è l’odio, ch’io porti l’amore,  dov’è l’offesa, ch’io porti il perdono.  Ritornello  Strofa 2  Dov’è tristezza, ch’io porti la gioia,  dov’è l’errore, ch’io porti la verità.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Signore fa di me uno strumento"
+    },
+    {
+      "t": "l",
+      "v": "della Tua pace, del Tuo amore."
+    },
+    {
+      "t": "l",
+      "v": "Signore fa di me uno strumento"
+    },
+    {
+      "t": "l",
+      "v": "della Tua pace, del Tuo amore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Dove c’è l’odio, ch’io porti l’amore,"
+    },
+    {
+      "t": "l",
+      "v": "dov’è l’offesa, ch’io porti il perdono."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Dov’è tristezza, ch’io porti la gioia,"
+    },
+    {
+      "t": "l",
+      "v": "dov’è l’errore, ch’io porti la verità."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "resta-qui-con-noi",
+  "title": "Resta Qui Con Noi",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Resta Qui Con Noi  Strofa 1  Le ombre si distendono e scende ormai la sera  E s'allontanano dietro ai monti i riflessi  Di un giorno che non finirà  Di un giorno che ora correrà sempre  Perché sappiamo che una nuova vita  Da Te è partita e mai più si fermerà  Ritornello  Resta qui con noi il sole scende già  Resta qui con noi Signore è sera ormai  Resta qui con noi il sole scende già  Se Tu sei fra noi la notte non verrà  Strofa 2  S'allarga verso il mare il Tuo cerchio d'onda  Che il vento spingerà fino a quando giungerà  Ai confini di ogni cuore alle porte dell'amore vero  Come una fiamma che dove passa brucia  Così il Tuo amore tutto il mondo invaderà  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Le ombre si distendono e scende ormai la sera"
+    },
+    {
+      "t": "l",
+      "v": "E s'allontanano dietro ai monti i riflessi"
+    },
+    {
+      "t": "l",
+      "v": "Di un giorno che non finirà"
+    },
+    {
+      "t": "l",
+      "v": "Di un giorno che ora correrà sempre"
+    },
+    {
+      "t": "l",
+      "v": "Perché sappiamo che una nuova vita"
+    },
+    {
+      "t": "l",
+      "v": "Da Te è partita e mai più si fermerà"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Resta qui con noi il sole scende già"
+    },
+    {
+      "t": "l",
+      "v": "Resta qui con noi Signore è sera ormai"
+    },
+    {
+      "t": "l",
+      "v": "Resta qui con noi il sole scende già"
+    },
+    {
+      "t": "l",
+      "v": "Se Tu sei fra noi la notte non verrà"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "S'allarga verso il mare il Tuo cerchio d'onda"
+    },
+    {
+      "t": "l",
+      "v": "Che il vento spingerà fino a quando giungerà"
+    },
+    {
+      "t": "l",
+      "v": "Ai confini di ogni cuore alle porte dell'amore vero"
+    },
+    {
+      "t": "l",
+      "v": "Come una fiamma che dove passa brucia"
+    },
+    {
+      "t": "l",
+      "v": "Così il Tuo amore tutto il mondo invaderà"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

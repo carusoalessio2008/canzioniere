@@ -1,0 +1,153 @@
+{
+  "id": "spirito-santo-dolce-presenza",
+  "title": "Spirito Santo Dolce Presenza",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Spirito Santo Dolce Presenza  Strofa 1  Spirito Santo, dolce presenza  vieni a fonderci con la tua volontà.  Consolatore, luce del cuore,  soffia la tua vita dentro noi,  inebriaci di te, del tuo amore.  Ritornello  Spirito Santo, Spirito di Gesù,  adesso Tu manda a noi ad infiammare la terra.  Spirito Santo, rendici uno in Te,  usaci come vuoi, con la Tua grazia.  Strofa 2  Spirito Santo, testimone celeste,  donaci sapienza e verità.  Promessa del Padre, sorgente di grazia  vieni a dimorare dentro noi,  inebriaci di te, del tuo amore.  Ritornello  Strofa 3  Scendi su di noi, scendi su di noi, tu che sei l'Eterno.  Scendi su di noi, scendi su di noi, tu che sei l'Eterno.  Scendi su di noi, scendi su di noi, tu che sei l'Eterno.  Scendi su di noi, scendi su di noi, tu che sei l'Eterno.  L'Eterno  Strofa 4  Spirito Santo, Spirito di Gesù,  muoviti dentro noi per rinnovare la terra.  Spirito Santo, rendici uno in Te,  usaci come vuoi, usaci come vuoi.  Spirito Santo.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, dolce presenza"
+    },
+    {
+      "t": "l",
+      "v": "vieni a fonderci con la tua volontà."
+    },
+    {
+      "t": "l",
+      "v": "Consolatore, luce del cuore,"
+    },
+    {
+      "t": "l",
+      "v": "soffia la tua vita dentro noi,"
+    },
+    {
+      "t": "l",
+      "v": "inebriaci di te, del tuo amore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, Spirito di Gesù,"
+    },
+    {
+      "t": "l",
+      "v": "adesso Tu manda a noi ad infiammare la terra."
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, rendici uno in Te,"
+    },
+    {
+      "t": "l",
+      "v": "usaci come vuoi, con la Tua grazia."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, testimone celeste,"
+    },
+    {
+      "t": "l",
+      "v": "donaci sapienza e verità."
+    },
+    {
+      "t": "l",
+      "v": "Promessa del Padre, sorgente di grazia"
+    },
+    {
+      "t": "l",
+      "v": "vieni a dimorare dentro noi,"
+    },
+    {
+      "t": "l",
+      "v": "inebriaci di te, del tuo amore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Scendi su di noi, scendi su di noi, tu che sei l'Eterno."
+    },
+    {
+      "t": "l",
+      "v": "Scendi su di noi, scendi su di noi, tu che sei l'Eterno."
+    },
+    {
+      "t": "l",
+      "v": "Scendi su di noi, scendi su di noi, tu che sei l'Eterno."
+    },
+    {
+      "t": "l",
+      "v": "Scendi su di noi, scendi su di noi, tu che sei l'Eterno."
+    },
+    {
+      "t": "l",
+      "v": "L'Eterno"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, Spirito di Gesù,"
+    },
+    {
+      "t": "l",
+      "v": "muoviti dentro noi per rinnovare la terra."
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo, rendici uno in Te,"
+    },
+    {
+      "t": "l",
+      "v": "usaci come vuoi, usaci come vuoi."
+    },
+    {
+      "t": "l",
+      "v": "Spirito Santo."
+    }
+  ]
+}
