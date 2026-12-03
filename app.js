@@ -359,9 +359,13 @@ function renderSongView() {
   document.getElementById('transpose-display').innerText = state.transpose > 0 ? `+${state.transpose}` : state.transpose;
 
   const badgesContainer = document.getElementById('song-badges');
-  badgesContainer.innerHTML = (s.categories || []).map(c => 
+  const catBadges = (s.categories || []).map(c => 
     `<span class="px-2.5 py-0.5 rounded-md theme-subtle theme-text-secondary text-[11px] font-semibold uppercase tracking-wide">${c}</span>`
   ).join('');
+  const capoBadge = s.capo 
+    ? `<span class="px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 text-[11px] font-bold uppercase tracking-wide">Capotasto ${s.capo}°</span>` 
+    : '';
+  badgesContainer.innerHTML = catBadges + capoBadge;
 
   renderSongBody();
 }
