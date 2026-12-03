@@ -19,8 +19,16 @@
       "v": "Strofa 1"
     },
     {
+      "t": "c",
+      "v": "     RE       LA"
+    },
+    {
       "t": "l",
       "v": "Il Signore è la luce"
+    },
+    {
+      "t": "c",
+      "v": "     SOL    RE"
     },
     {
       "t": "l",
@@ -34,16 +42,32 @@
       "v": "Ritornello"
     },
     {
+      "t": "c",
+      "v": "      FA#- SI-"
+    },
+    {
       "t": "l",
       "v": "Gloria! Gloria!"
+    },
+    {
+      "t": "c",
+      "v": "  MI-      LA   RE"
     },
     {
       "t": "l",
       "v": "Cantiamo al Signore"
     },
     {
+      "t": "c",
+      "v": "      FA#- SI-"
+    },
+    {
       "t": "l",
       "v": "Gloria! Gloria!"
+    },
+    {
+      "t": "c",
+      "v": "  MI-      LA   RE"
     },
     {
       "t": "l",
@@ -57,8 +81,16 @@
       "v": "Strofa 2"
     },
     {
+      "t": "c",
+      "v": "      RE      LA"
+    },
+    {
       "t": "l",
       "v": "Il Signore è la vita"
+    },
+    {
+      "t": "c",
+      "v": "      SOL     RE"
     },
     {
       "t": "l",

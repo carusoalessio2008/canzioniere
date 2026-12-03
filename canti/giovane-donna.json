@@ -12,19 +12,43 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Giovane Donna  Strofa 1  Giovane donna, attesa dell’umanità, un desiderio d’amore e pura libertà.  Il Dio lontano è qui vicino a Te, voce silenzio, annuncio di verità.  Ritornello  Ave Maria, Ave Maria!  Strofa 2  Dio t’ha prescelta qual madre piena di bellezza,  ed il suo amore ti avvolgerà con la suo ombra.  Grembo di Dio, venuto sulla terra, Tu sarai madre di un uomo nuovo.  Ritornello",
+  "search": "Giovane Donna  Strofa 1  Giovane donna, attesa dell’umanità,  un desiderio d’amore e pura libertà.  Il Dio lontano è qui vicino a Te,  voce silenzio, annuncio di verità.  Ritornello  Ave Maria, Ave Maria!  Ave Maria, Ave Maria!  Strofa 2  Dio t’ha prescelta qual madre piena di bellezza,  ed il suo amore ti avvolgerà con la suo ombra.  Grembo di Dio, venuto sulla terra, Tu sarai madre di un uomo nuovo.  Ritornello",
   "lines": [
     {
       "t": "h",
       "v": "Strofa 1"
     },
     {
-      "t": "l",
-      "v": "Giovane donna, attesa dell’umanità, un desiderio d’amore e pura libertà."
+      "t": "c",
+      "v": " RE     MI-    SOL          RE"
     },
     {
       "t": "l",
-      "v": "Il Dio lontano è qui vicino a Te, voce silenzio, annuncio di verità."
+      "v": "Giovane donna, attesa dell’umanità,"
+    },
+    {
+      "t": "c",
+      "v": "       MI-     SOL          RE"
+    },
+    {
+      "t": "l",
+      "v": "un desiderio d’amore e pura libertà."
+    },
+    {
+      "t": "c",
+      "v": "      FA#-   SOL        LA"
+    },
+    {
+      "t": "l",
+      "v": "Il Dio lontano è qui vicino a Te,"
+    },
+    {
+      "t": "c",
+      "v": " RE   FA#-       SOL      LA"
+    },
+    {
+      "t": "l",
+      "v": "voce silenzio, annuncio di verità."
     },
     {
       "t": "s"
@@ -32,6 +56,18 @@
     {
       "t": "h",
       "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "RE FA# SI- SOL SOL- RE"
+    },
+    {
+      "t": "l",
+      "v": "Ave Maria, Ave Maria!"
+    },
+    {
+      "t": "c",
+      "v": "RE FA# SI- SOL SOL- RE"
     },
     {
       "t": "l",

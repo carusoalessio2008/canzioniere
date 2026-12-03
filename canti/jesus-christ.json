@@ -12,8 +12,19 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Jesus Christ  Ritornello  Jesus Christ, you are my life  Halleluja, Halleluja  Jesus Christ, you are my life  You are my life, Halleluja  Strofa 1  Tu sei via, sei verità  Tu sei la nostra vita  Camminando insieme a te  Vivremo in te per sempre  Ritornello  Strofa 2  Ci accogli nell'unità  Riuniti nell'amore  Nella gioia dinanzi a te  Cantando la tua gloria  Ritornello  Strofa 3  Nella gioia camminerem  Portando il tuo Vangelo  Testimoni di carità  Figli di Dio nel mondo  Ritornello",
+  "search": "Jesus Christ  Intro  Ritornello  Jesus Christ, you are my life  Halleluja, Halleluja  Jesus Christ, you are my life  You are my life, Halleluja  Strofa 1  Tu sei via, sei verità  Tu sei la nostra vita  Camminando insieme a te  Vivremo in te per sempre  Ritornello  Strofa 2  Ci accogli nell'unità  Riuniti nell'amore  Nella gioia dinanzi a te  Cantando la tua gloria  Ritornello  Strofa 3  Nella gioia camminerem  Portando il tuo Vangelo  Testimoni di carità  Figli di Dio nel mondo  Ritornello",
   "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "RE- LA- FA SOL"
+    },
+    {
+      "t": "s"
+    },
     {
       "t": "h",
       "v": "Ritornello"

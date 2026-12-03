@@ -12,19 +12,38 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Gloria  Gen Verde  Ritornello  Gloria, gloria a Dio! Gloria, gloria nell’alto dei cieli.  Pace in terra agli uomini amati dal Signor. Gloria!  Strofa 1  Noi ti lodiamo, ti benediciamo, ti adoriamo, glorifichiamo te,  ti rendiamo grazie per la tua immensa gloria!  Signore Dio, gloria! Re del cielo, gloria!  Dio Padre, Dio onnipotente, gloria!  Ritornello  Strofa 2  Signore, Figlio unigenito, Gesù Cristo,  Signore, Agnello di Dio, Figlio del Padre.  Tu che togli i peccati del mondo, abbi pietà di noi;  Tu che togli i peccati del mondo, accogli la nostra supplica;  Tu che siedi alla destra del Padre, abbi pietà di noi!  Ritornello  Strofa 3  Perché Tu solo il Santo, il Signore,  Tu l’Altissimo, Cristo Gesù.  Con lo Spirito Santo nella gloria del Padre!  Ritornello",
+  "search": "Gloria  Gen Verde  Intro  Ritornello  Gloria, gloria a Dio! Gloria, gloria nell’alto dei cieli.  Pace in terra agli uomini amati dal Signor.      Gloria!  Strofa 1  Noi ti lodiamo, ti benediciamo, ti adoriamo, glorifichiamo te,  ti rendiamo grazie per la tua immensa gloria!  Signore Dio, gloria!       Re del cielo, gloria!  Dio Padre, Dio onnipotente, gloria!  Ritornello  Strofa 2  Signore, Figlio unigenito, Gesù Cristo,  Signore, Agnello di Dio, Figlio del Padre.  Tu che togli i peccati del mondo, abbi pietà di noi;  Tu che togli i peccati del mondo, accogli la nostra supplica;  Tu che siedi alla destra del Padre, abbi pietà di noi!  Ritornello  Strofa 3  Perché Tu solo il Santo, il Signore,  Tu solo l’Altissimo, Cristo Gesù.  Con lo Spirito Santo nella gloria del Padre!  Ritornello",
   "lines": [
     {
       "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "MI RE LA SI"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
       "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "MI     LA  DO#-   SI    MI        LA DO#- SI"
     },
     {
       "t": "l",
       "v": "Gloria, gloria a Dio! Gloria, gloria nell’alto dei cieli."
     },
     {
+      "t": "c",
+      "v": "MI     LA     DO#- SI MI    LA   MI LA MI LA MI"
+    },
+    {
       "t": "l",
-      "v": "Pace in terra agli uomini amati dal Signor. Gloria!"
+      "v": "Pace in terra agli uomini amati dal Signor.      Gloria!"
     },
     {
       "t": "s"
@@ -34,16 +53,32 @@
       "v": "Strofa 1"
     },
     {
+      "t": "c",
+      "v": "   LA  MI   FA#-     MI      LA    MI   RE        MI"
+    },
+    {
       "t": "l",
       "v": "Noi ti lodiamo, ti benediciamo, ti adoriamo, glorifichiamo te,"
+    },
+    {
+      "t": "c",
+      "v": "LA  MI     FA#-       MI         RE  SI"
     },
     {
       "t": "l",
       "v": "ti rendiamo grazie per la tua immensa gloria!"
     },
     {
+      "t": "c",
+      "v": "  LA    MI  FA#- MI LA     MI  RE  MI"
+    },
+    {
       "t": "l",
-      "v": "Signore Dio, gloria! Re del cielo, gloria!"
+      "v": "Signore Dio, gloria!       Re del cielo, gloria!"
+    },
+    {
+      "t": "c",
+      "v": "LA  MI   FA#-     MI    RE  SI \"(CORTO)\""
     },
     {
       "t": "l",
@@ -64,20 +99,40 @@
       "v": "Strofa 2"
     },
     {
+      "t": "c",
+      "v": " MI             RE    LA     MI"
+    },
+    {
       "t": "l",
       "v": "Signore, Figlio unigenito, Gesù Cristo,"
+    },
+    {
+      "t": "c",
+      "v": " MI              RE  LA          MI"
     },
     {
       "t": "l",
       "v": "Signore, Agnello di Dio, Figlio del Padre."
     },
     {
+      "t": "c",
+      "v": " MI           RE             LA          MI"
+    },
+    {
       "t": "l",
       "v": "Tu che togli i peccati del mondo, abbi pietà di noi;"
     },
     {
+      "t": "c",
+      "v": " MI           RE             LA              MI"
+    },
+    {
       "t": "l",
       "v": "Tu che togli i peccati del mondo, accogli la nostra supplica;"
+    },
+    {
+      "t": "c",
+      "v": " MI            RE             LA          SI \"(LUNGO)\""
     },
     {
       "t": "l",
@@ -98,12 +153,24 @@
       "v": "Strofa 3"
     },
     {
+      "t": "c",
+      "v": "   LA     MI    FA#-    MI"
+    },
+    {
       "t": "l",
       "v": "Perché Tu solo il Santo, il Signore,"
     },
     {
+      "t": "c",
+      "v": "    LA    MI    RE    MI"
+    },
+    {
       "t": "l",
-      "v": "Tu l’Altissimo, Cristo Gesù."
+      "v": "Tu solo l’Altissimo, Cristo Gesù."
+    },
+    {
+      "t": "c",
+      "v": "LA    MI     FA#-      MI      RE SI \"(CORTO)\""
     },
     {
       "t": "l",
