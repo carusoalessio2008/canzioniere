@@ -1,0 +1,254 @@
+{
+  "id": "rallegriamoci",
+  "title": "Rallegriamoci",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Rallegriamoci  Intro x2  Strofa 1  Rallegriamoci, non c'è spazio  Alla tristezza in questo giorno  Rallegriamoci, è la vita  Che distrugge ogni paura  Strofa 2  Rallegriamoci, che si compie  In questo giorno ogni promessa  Rallegriamoci, ogni uomo  Lo vedrà, la salvezza di Dio  Ritornello x2  Gloria a te, Emmanuele  Gloria a te figlio di Dio  Gloria a te, Cristo Signore  Che nasci per noi  E torna la gioia!  Strofa 3  Rallegriamoci, egli viene  A liberarci da ogni male  Rallegriamoci, è il momento  Di gustare il suo perdono  Strofa 4  Rallegriamoci, con coraggio  Riceviamo la sua vita  Rallegriamoci, perché  è giunta in mezzo a noi  La presenza di Dio  Ritornello  Strofa 5  Rallegriamoci, tutti i popoli  del mondo lo vedranno  Rallegriamoci, nel Signore  è la nostra dignità  Strofa 6  Rallegriamoci, nella luce  Del suo regno in cui viviamo  Rallegriamoci, siamo tempio  Vivo suo, siamo chiesa di Dio",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro x2"
+    },
+    {
+      "t": "c",
+      "v": "DO | SOL FA |"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "     DO      SOL     FA"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, non c'è spazio"
+    },
+    {
+      "t": "c",
+      "v": "       DO             SOL"
+    },
+    {
+      "t": "l",
+      "v": "Alla tristezza in questo giorno"
+    },
+    {
+      "t": "c",
+      "v": "     DO     SOL   FA"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, è la vita"
+    },
+    {
+      "t": "c",
+      "v": "        DO        SOL"
+    },
+    {
+      "t": "l",
+      "v": "Che distrugge ogni paura"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "    LA-      FA"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, che si compie"
+    },
+    {
+      "t": "c",
+      "v": "           DO         SOL"
+    },
+    {
+      "t": "l",
+      "v": "In questo giorno ogni promessa"
+    },
+    {
+      "t": "c",
+      "v": "     LA-    FA   DO"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, ogni uomo"
+    },
+    {
+      "t": "c",
+      "v": "    SOL                 DO DO"
+    },
+    {
+      "t": "l",
+      "v": "Lo vedrà, la salvezza di Dio"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "c",
+      "v": "       DO       FA  SOL"
+    },
+    {
+      "t": "l",
+      "v": "Gloria a te, Emmanuele"
+    },
+    {
+      "t": "c",
+      "v": "       DO       FA SOL"
+    },
+    {
+      "t": "l",
+      "v": "Gloria a te figlio di Dio"
+    },
+    {
+      "t": "c",
+      "v": "       LA-         FA"
+    },
+    {
+      "t": "l",
+      "v": "Gloria a te, Cristo Signore"
+    },
+    {
+      "t": "c",
+      "v": "             DO"
+    },
+    {
+      "t": "l",
+      "v": "Che nasci per noi"
+    },
+    {
+      "t": "c",
+      "v": "          SOL   (DO DO)"
+    },
+    {
+      "t": "l",
+      "v": "E torna la gioia!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, egli viene"
+    },
+    {
+      "t": "l",
+      "v": "A liberarci da ogni male"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, è il momento"
+    },
+    {
+      "t": "l",
+      "v": "Di gustare il suo perdono"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, con coraggio"
+    },
+    {
+      "t": "l",
+      "v": "Riceviamo la sua vita"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, perché"
+    },
+    {
+      "t": "l",
+      "v": "è giunta in mezzo a noi"
+    },
+    {
+      "t": "l",
+      "v": "La presenza di Dio"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 5"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, tutti i popoli"
+    },
+    {
+      "t": "l",
+      "v": "del mondo lo vedranno"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, nel Signore"
+    },
+    {
+      "t": "l",
+      "v": "è la nostra dignità"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 6"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, nella luce"
+    },
+    {
+      "t": "l",
+      "v": "Del suo regno in cui viviamo"
+    },
+    {
+      "t": "l",
+      "v": "Rallegriamoci, siamo tempio"
+    },
+    {
+      "t": "l",
+      "v": "Vivo suo, siamo chiesa di Dio"
+    }
+  ]
+}

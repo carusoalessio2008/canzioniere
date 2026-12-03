@@ -1,0 +1,230 @@
+{
+  "id": "popoli-tutti",
+  "title": "Popoli Tutti",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "LA",
+    "mode": "maggiore"
+  },
+  "search": "Popoli Tutti  Intro  Strofa 1  Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare  Il tuo grande amor per me  Mia roccia tu sei, pace e conforto mi dai  Con tutto il cuore e le mie forze sempre io ti ado - re - rò  Ritornello  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Strofa 2  Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare  Il tuo grande amor per me  Mia roccia tu sei, pace e conforto mi dai  Con tutto il cuore e le mie forze sempre io ti ado - re - rò  Ritornello  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Non c'è promessa, non c'è fedeltà che in te  Non c'è promessa, non c'è fedeltà che in te",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "LA MI LA MI"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "LA     MI       FA#-  MI   RE         LA     RE      LA"
+    },
+    {
+      "t": "l",
+      "v": "Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare"
+    },
+    {
+      "t": "c",
+      "v": " FA#-       SOL  RE MI4 MI"
+    },
+    {
+      "t": "l",
+      "v": "Il tuo grande amor per me"
+    },
+    {
+      "t": "c",
+      "v": "LA       MI     FA#-     MI      RE"
+    },
+    {
+      "t": "l",
+      "v": "Mia roccia tu sei, pace e conforto mi dai"
+    },
+    {
+      "t": "c",
+      "v": "            LA  RE      LA   FA#-      SOL  RE MI4 MI"
+    },
+    {
+      "t": "l",
+      "v": "Con tutto il cuore e le mie forze sempre io ti ado - re - rò"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "LA    FA#-      RE      MI   LA       FA#-     RE      MI"
+    },
+    {
+      "t": "l",
+      "v": "Popoli tutti acclamate al Signore gloria e potenza cantiamo al re"
+    },
+    {
+      "t": "c",
+      "v": "FA#-          RE                MI  FA#- MI"
+    },
+    {
+      "t": "l",
+      "v": "Mari e monti si prostrino a te al tuo nome, o Signore"
+    },
+    {
+      "t": "c",
+      "v": "LA      FA#-     RE       MI    LA       FA#-     RE      MI"
+    },
+    {
+      "t": "l",
+      "v": "Canto di gioia per quello che fai per sempre Signore con te resterò"
+    },
+    {
+      "t": "c",
+      "v": "FA#-                 RE         MI7  LA MI LA MI"
+    },
+    {
+      "t": "l",
+      "v": "Non c'è promessa, non c'è fedeltà che in te"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "LA     MI       FA#-  MI   RE         LA     RE      LA"
+    },
+    {
+      "t": "l",
+      "v": "Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare"
+    },
+    {
+      "t": "c",
+      "v": " FA#-       SOL  RE MI4 MI"
+    },
+    {
+      "t": "l",
+      "v": "Il tuo grande amor per me"
+    },
+    {
+      "t": "c",
+      "v": "LA       MI     FA#-     MI      RE"
+    },
+    {
+      "t": "l",
+      "v": "Mia roccia tu sei, pace e conforto mi dai"
+    },
+    {
+      "t": "c",
+      "v": "            LA  RE      LA   FA#-      SOL  RE MI4 MI"
+    },
+    {
+      "t": "l",
+      "v": "Con tutto il cuore e le mie forze sempre io ti ado - re - rò"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "LA    FA#-      RE      MI   LA       FA#-     RE      MI"
+    },
+    {
+      "t": "l",
+      "v": "Popoli tutti acclamate al Signore gloria e potenza cantiamo al re"
+    },
+    {
+      "t": "c",
+      "v": "FA#-          RE                MI  FA#- MI"
+    },
+    {
+      "t": "l",
+      "v": "Mari e monti si prostrino a te al tuo nome, o Signore"
+    },
+    {
+      "t": "c",
+      "v": "SI     SOL#-   MI        FA#   SI       SOL#-    MI   FA#"
+    },
+    {
+      "t": "l",
+      "v": "Canto di gioia per quello che fai per sempre Signore con te resterò"
+    },
+    {
+      "t": "c",
+      "v": "SOL#-                MI       FA#   SI"
+    },
+    {
+      "t": "l",
+      "v": "Non c'è promessa, non c'è fedeltà che in te"
+    },
+    {
+      "t": "c",
+      "v": "SI    SOL#-     MI      FA#   SI      SOL#-    MI     FA#"
+    },
+    {
+      "t": "l",
+      "v": "Popoli tutti acclamate al Signore gloria e potenza cantiamo al re"
+    },
+    {
+      "t": "c",
+      "v": "SOL#-         MI                FA# SOL#- FA#"
+    },
+    {
+      "t": "l",
+      "v": "Mari e monti si prostrino a te al tuo nome, o Signore"
+    },
+    {
+      "t": "c",
+      "v": "SI     SOL#-   MI        FA#   SI       SOL#-    MI   FA#"
+    },
+    {
+      "t": "l",
+      "v": "Canto di gioia per quello che fai per sempre Signore con te resterò"
+    },
+    {
+      "t": "c",
+      "v": "SOL#-                MI       FA#"
+    },
+    {
+      "t": "l",
+      "v": "Non c'è promessa, non c'è fedeltà che in te"
+    },
+    {
+      "t": "c",
+      "v": "SOL#-                MI       FA#"
+    },
+    {
+      "t": "l",
+      "v": "Non c'è promessa, non c'è fedeltà che in te"
+    },
+    {
+      "t": "c",
+      "v": "SOL#-                MI       FA#   SI"
+    },
+    {
+      "t": "l",
+      "v": "Non c'è promessa, non c'è fedeltà che in te"
+    }
+  ]
+}

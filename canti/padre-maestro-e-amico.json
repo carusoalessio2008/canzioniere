@@ -12,11 +12,93 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Padre, Maestro E Amico  Strofa 1",
+  "search": "Padre, Maestro E Amico  Strofa 1  Padre, di molte genti  Padre, il nostro grido ascolta  è il canto della vita.  Quella perenne giovinezza  che tu portavi in cuore  perché non doni a noi?  Ritornello  Padre, maestro ed amico,  noi giovani del mondo  guardiamo ancora te.  Apri il nostro cuore a Cristo,  sostieni il nostro impegno  in questa società.  Strofa 2  Festa, con te la vita è festa,  con te la vita è canto:  è fremito di gioia.  Oggi tra noi ancora è vivo  l’amore che nutrivi per tutti i figli tuoi.",
   "lines": [
     {
       "t": "h",
       "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Padre, di molte genti"
+    },
+    {
+      "t": "l",
+      "v": "Padre, il nostro grido ascolta"
+    },
+    {
+      "t": "l",
+      "v": "è il canto della vita."
+    },
+    {
+      "t": "l",
+      "v": "Quella perenne giovinezza"
+    },
+    {
+      "t": "l",
+      "v": "che tu portavi in cuore"
+    },
+    {
+      "t": "l",
+      "v": "perché non doni a noi?"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Padre, maestro ed amico,"
+    },
+    {
+      "t": "l",
+      "v": "noi giovani del mondo"
+    },
+    {
+      "t": "l",
+      "v": "guardiamo ancora te."
+    },
+    {
+      "t": "l",
+      "v": "Apri il nostro cuore a Cristo,"
+    },
+    {
+      "t": "l",
+      "v": "sostieni il nostro impegno"
+    },
+    {
+      "t": "l",
+      "v": "in questa società."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Festa, con te la vita è festa,"
+    },
+    {
+      "t": "l",
+      "v": "con te la vita è canto:"
+    },
+    {
+      "t": "l",
+      "v": "è fremito di gioia."
+    },
+    {
+      "t": "l",
+      "v": "Oggi tra noi ancora è vivo"
+    },
+    {
+      "t": "l",
+      "v": "l’amore che nutrivi per tutti i figli tuoi."
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "id": "re-dei-re",
+  "title": "Re Dei Re",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Re Dei Re  Strofa 1  Hai sollevato il nostri volti dalla polvere  Le nostre colpe hai portato su di te  Signore ti sei fatto uomo in tutto come noi  Per amore  Ritornello  Figlio dell'Altissimo,  povero tra i poveri  Vieni a dimorare tra noi  Dio dell'impossibile,  Re di tutti i secoli  Vieni nella tua maestà  Re dei re, i popoli ti acclamano  I cieli ti proclamano Re dei re  Luce degli uomini, regna col tuo amore tra noi, noi, noi, noi  Strofa 2  Ci hai riscattati dalla stretta delle tenebre  Perché potessimo glorificare te  Hai riversato in noi la vita del tuo Spirito  Per amore  Ritornello  Strofa 3  Tua è la gloria per sempre  Tua è la gloria per sempre  Gloria, gloria  Gloria, gloria  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Hai sollevato il nostri volti dalla polvere"
+    },
+    {
+      "t": "l",
+      "v": "Le nostre colpe hai portato su di te"
+    },
+    {
+      "t": "l",
+      "v": "Signore ti sei fatto uomo in tutto come noi"
+    },
+    {
+      "t": "l",
+      "v": "Per amore"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Figlio dell'Altissimo,"
+    },
+    {
+      "t": "l",
+      "v": "povero tra i poveri"
+    },
+    {
+      "t": "l",
+      "v": "Vieni a dimorare tra noi"
+    },
+    {
+      "t": "l",
+      "v": "Dio dell'impossibile,"
+    },
+    {
+      "t": "l",
+      "v": "Re di tutti i secoli"
+    },
+    {
+      "t": "l",
+      "v": "Vieni nella tua maestà"
+    },
+    {
+      "t": "l",
+      "v": "Re dei re, i popoli ti acclamano"
+    },
+    {
+      "t": "l",
+      "v": "I cieli ti proclamano Re dei re"
+    },
+    {
+      "t": "l",
+      "v": "Luce degli uomini, regna col tuo amore tra noi, noi, noi, noi"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Ci hai riscattati dalla stretta delle tenebre"
+    },
+    {
+      "t": "l",
+      "v": "Perché potessimo glorificare te"
+    },
+    {
+      "t": "l",
+      "v": "Hai riversato in noi la vita del tuo Spirito"
+    },
+    {
+      "t": "l",
+      "v": "Per amore"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Tua è la gloria per sempre"
+    },
+    {
+      "t": "l",
+      "v": "Tua è la gloria per sempre"
+    },
+    {
+      "t": "l",
+      "v": "Gloria, gloria"
+    },
+    {
+      "t": "l",
+      "v": "Gloria, gloria"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

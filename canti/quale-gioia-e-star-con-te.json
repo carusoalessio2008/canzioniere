@@ -1,0 +1,111 @@
+{
+  "id": "quale-gioia-e-star-con-te",
+  "title": "Quale Gioia È Star Con Te",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": 2,
+  "compactRepeats": true,
+  "key": {
+    "note": "RE",
+    "mode": "maggiore"
+  },
+  "search": "Quale Gioia È Star Con Te  Strofa 1  Ogni volta che Ti cerco, ogni volta che Ti invoco,  sempre mi accogli, Signor. Grandi sono i Tuoi prodigi,  Tu sei buono verso tutti, Santo, Tu regni tra noi.  Ritornello  Quale gioia è star con Te, Gesù, vivo e vicino;  bello è dar lode a Te: Tu sei il Signor.  Quale dono è aver creduto in Te, che non mi abbandoni;  io per sempre abiterò la Tua casa, mio Re.  Strofa 2  Hai guarito il mio dolore, hai cambiato questo cuore:  oggi rinasco, Signor. Grandi sono i Tuoi prodigi,  Tu sei buono verso tutti, Santo, Tu regni tra noi.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "RE                   MI-"
+    },
+    {
+      "t": "l",
+      "v": "Ogni volta che Ti cerco, ogni volta che Ti invoco,"
+    },
+    {
+      "t": "c",
+      "v": "RE       SI-       LA   SI-"
+    },
+    {
+      "t": "l",
+      "v": "sempre mi accogli, Signor. Grandi sono i Tuoi prodigi,"
+    },
+    {
+      "t": "c",
+      "v": "SOL                   RE       SOL    LA"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei buono verso tutti, Santo, Tu regni tra noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "       RE          LA       MI-   SI-"
+    },
+    {
+      "t": "l",
+      "v": "Quale gioia è star con Te, Gesù, vivo e vicino;"
+    },
+    {
+      "t": "c",
+      "v": "RE       LA        SOL      LA"
+    },
+    {
+      "t": "l",
+      "v": "bello è dar lode a Te: Tu sei il Signor."
+    },
+    {
+      "t": "c",
+      "v": "       RE           LA       MI-           SI-"
+    },
+    {
+      "t": "l",
+      "v": "Quale dono è aver creduto in Te, che non mi abbandoni;"
+    },
+    {
+      "t": "c",
+      "v": "RE             LA  SOL    LA      RE"
+    },
+    {
+      "t": "l",
+      "v": "io per sempre abiterò la Tua casa, mio Re."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Hai guarito il mio dolore, hai cambiato questo cuore:"
+    },
+    {
+      "t": "l",
+      "v": "oggi rinasco, Signor. Grandi sono i Tuoi prodigi,"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei buono verso tutti, Santo, Tu regni tra noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "questa-e-la-mia-fede",
+  "title": "Questa È La Mia Fede",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Questa È La Mia Fede  Ritornello x2  Questa è la mia fede, proclamarti mio re,  unico Dio, grande Signore.  Questa è la speranza, so che risorgerò  e in Te dimorerò.  Strofa 1  Canterò la gioia di esser figlio, canterò  che Tu non abbandoni, non tradisci mai.  Dammi sempre la tua grazia e in Te dimorerò  per adorarti, per servirti in verità, mio Re.  Ritornello  Strofa 2  Canterò che solo Tu sei vita e verità,  che sei salvezza, che sei vera libertà.  Io porrò la mia fiducia in Te che sei la via,  camminerò nella tua santa volontà, mio Re.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "l",
+      "v": "Questa è la mia fede, proclamarti mio re,"
+    },
+    {
+      "t": "l",
+      "v": "unico Dio, grande Signore."
+    },
+    {
+      "t": "l",
+      "v": "Questa è la speranza, so che risorgerò"
+    },
+    {
+      "t": "l",
+      "v": "e in Te dimorerò."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Canterò la gioia di esser figlio, canterò"
+    },
+    {
+      "t": "l",
+      "v": "che Tu non abbandoni, non tradisci mai."
+    },
+    {
+      "t": "l",
+      "v": "Dammi sempre la tua grazia e in Te dimorerò"
+    },
+    {
+      "t": "l",
+      "v": "per adorarti, per servirti in verità, mio Re."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Canterò che solo Tu sei vita e verità,"
+    },
+    {
+      "t": "l",
+      "v": "che sei salvezza, che sei vera libertà."
+    },
+    {
+      "t": "l",
+      "v": "Io porrò la mia fiducia in Te che sei la via,"
+    },
+    {
+      "t": "l",
+      "v": "camminerò nella tua santa volontà, mio Re."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

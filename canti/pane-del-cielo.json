@@ -1,0 +1,91 @@
+{
+  "id": "pane-del-cielo",
+  "title": "Pane Del Cielo",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Pane Del Cielo  Ritornello x2  Pane del cielo sei tu, Gesù  Via d'amore Tu ci fai come te  Strofa 1  No, non è rimasta fredda la terra Tu sei rimasto con noi per nutrirci di te  Pane di vita ed infiammare col tuo amore tutta l'umanità  Ritornello  Strofa 2  Sì, il cielo è qui su questa terra Tu sei rimasto con noi ma ci porti con te  Nella tua casa dove vivremo insieme a te tutta l'eternità",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "c",
+      "v": "DO       MI- FA      DO"
+    },
+    {
+      "t": "l",
+      "v": "Pane del cielo sei tu, Gesù"
+    },
+    {
+      "t": "c",
+      "v": "LA-     RE- FA          DO"
+    },
+    {
+      "t": "l",
+      "v": "Via d'amore Tu ci fai come te"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "FA       RE-             SOL MI-     FA       DO FA          DO"
+    },
+    {
+      "t": "l",
+      "v": "No, non è rimasta fredda la terra Tu sei rimasto con noi per nutrirci di te"
+    },
+    {
+      "t": "c",
+      "v": "LA-    SOL FA       SOL         MI-  SOL   FA   DO"
+    },
+    {
+      "t": "l",
+      "v": "Pane di vita ed infiammare col tuo amore tutta l'umanità"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "FA        RE-          SOL MI-     FA       DO FA           DO"
+    },
+    {
+      "t": "l",
+      "v": "Sì, il cielo è qui su questa terra Tu sei rimasto con noi ma ci porti con te"
+    },
+    {
+      "t": "c",
+      "v": "LA-      SOL FA     SOL          MI- SOL   FA   DO"
+    },
+    {
+      "t": "l",
+      "v": "Nella tua casa dove vivremo insieme a te tutta l'eternità"
+    }
+  ]
+}

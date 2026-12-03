@@ -1,0 +1,87 @@
+{
+  "id": "pane-di-vita",
+  "title": "Pane Di Vita",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Pane Di Vita  Strofa 1  Pane di vita sei, spezzato per tutti noi  chi ne mangia per sempre in Te vivrà  Veniamo al Tuo Santo altare, mensa del Tuo Amore.  Come pane, vieni in mezzo a noi  Ritornello x2  Il Tuo Corpo ci sazierà, il Tuo Sangue ci salverà  perché Signor, Tu sei morto per amore  e ti offri oggi per noi.  Strofa 2  Fonte di vita sei, immensa carità.  Il Tuo Sangue ci dona l’eternità  Veniamo al Tuo Santo altare, mensa del Tuo Amore.  Come vino, vieni in mezzo a noi  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Pane di vita sei, spezzato per tutti noi"
+    },
+    {
+      "t": "l",
+      "v": "chi ne mangia per sempre in Te vivrà"
+    },
+    {
+      "t": "l",
+      "v": "Veniamo al Tuo Santo altare, mensa del Tuo Amore."
+    },
+    {
+      "t": "l",
+      "v": "Come pane, vieni in mezzo a noi"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "l",
+      "v": "Il Tuo Corpo ci sazierà, il Tuo Sangue ci salverà"
+    },
+    {
+      "t": "l",
+      "v": "perché Signor, Tu sei morto per amore"
+    },
+    {
+      "t": "l",
+      "v": "e ti offri oggi per noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Fonte di vita sei, immensa carità."
+    },
+    {
+      "t": "l",
+      "v": "Il Tuo Sangue ci dona l’eternità"
+    },
+    {
+      "t": "l",
+      "v": "Veniamo al Tuo Santo altare, mensa del Tuo Amore."
+    },
+    {
+      "t": "l",
+      "v": "Come vino, vieni in mezzo a noi"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}
