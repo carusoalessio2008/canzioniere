@@ -1,0 +1,188 @@
+{
+  "id": "mani",
+  "title": "Mani",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Mani  Strofa 1  Vorrei che le parole mutassero in preghiera  e rivederti o Padre che dipingevi il cielo  Sapessi quante volte guardando questo mondo  vorrei che tu tornassi a ritoccare il cuore.  Vorrei che le mie mani avessero la forza  per sostenere chi non può camminare  Vorrei che questo cuore che esplode in sentimenti  diventasse culla per chi non ha più madre  Ritornello  Mani, prendi queste mie mani,  fanne vita, fanne amore  braccia aperte per ricevere... chi è solo  Cuore, prendi questo mio cuore,  fa che si spalanchi al mondo  germogliando per quegli occhi  che non sanno pianger più.  Strofa 2  Sei tu lo spazio che desidero da sempre,  so che mi stringerai e mi terrai la mano.  Fa che le mie strade si perdano nel buio  ed io cammini dove cammineresti Tu.  Tu soffio della vita prendi la mia giovinezza  con le contraddizioni e le falsità  Strumento fa che sia per annunciare il Regno  a chi per queste vie Tu chiami Beati",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "  DO          FA    SOL          DO"
+    },
+    {
+      "t": "l",
+      "v": "Vorrei che le parole mutassero in preghiera"
+    },
+    {
+      "t": "c",
+      "v": "       FA     LA-      FA      SOL"
+    },
+    {
+      "t": "l",
+      "v": "e rivederti o Padre che dipingevi il cielo"
+    },
+    {
+      "t": "c",
+      "v": "   DO        FA           SOL       DO"
+    },
+    {
+      "t": "l",
+      "v": "Sapessi quante volte guardando questo mondo"
+    },
+    {
+      "t": "c",
+      "v": "   FA           LA-  SOL         DO  DO"
+    },
+    {
+      "t": "l",
+      "v": "vorrei che tu tornassi a ritoccare il cuore."
+    },
+    {
+      "t": "c",
+      "v": " LA-            MI-       FA     DO"
+    },
+    {
+      "t": "l",
+      "v": "Vorrei che le mie mani avessero la forza"
+    },
+    {
+      "t": "c",
+      "v": "    FA       RE         SOL       SOL"
+    },
+    {
+      "t": "l",
+      "v": "per sostenere chi non può camminare"
+    },
+    {
+      "t": "c",
+      "v": " LA-             MI-      FA             DO"
+    },
+    {
+      "t": "l",
+      "v": "Vorrei che questo cuore che esplode in sentimenti"
+    },
+    {
+      "t": "c",
+      "v": "FA         DO      FA            SOL  SOL"
+    },
+    {
+      "t": "l",
+      "v": "diventasse culla per chi non ha più madre"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": " DO                    SOL"
+    },
+    {
+      "t": "l",
+      "v": "Mani, prendi queste mie mani,"
+    },
+    {
+      "t": "c",
+      "v": "                FA"
+    },
+    {
+      "t": "l",
+      "v": "fanne vita, fanne amore"
+    },
+    {
+      "t": "c",
+      "v": "                  LA-  SOL"
+    },
+    {
+      "t": "l",
+      "v": "braccia aperte per ricevere... chi è solo"
+    },
+    {
+      "t": "c",
+      "v": "  DO                    SOL"
+    },
+    {
+      "t": "l",
+      "v": "Cuore, prendi questo mio cuore,"
+    },
+    {
+      "t": "c",
+      "v": "                     FA"
+    },
+    {
+      "t": "l",
+      "v": "fa che si spalanchi al mondo"
+    },
+    {
+      "t": "c",
+      "v": "                        LA-"
+    },
+    {
+      "t": "l",
+      "v": "germogliando per quegli occhi"
+    },
+    {
+      "t": "c",
+      "v": "         SOL         FA FA DO"
+    },
+    {
+      "t": "l",
+      "v": "che non sanno pianger più."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Sei tu lo spazio che desidero da sempre,"
+    },
+    {
+      "t": "l",
+      "v": "so che mi stringerai e mi terrai la mano."
+    },
+    {
+      "t": "l",
+      "v": "Fa che le mie strade si perdano nel buio"
+    },
+    {
+      "t": "l",
+      "v": "ed io cammini dove cammineresti Tu."
+    },
+    {
+      "t": "l",
+      "v": "Tu soffio della vita prendi la mia giovinezza"
+    },
+    {
+      "t": "l",
+      "v": "con le contraddizioni e le falsità"
+    },
+    {
+      "t": "l",
+      "v": "Strumento fa che sia per annunciare il Regno"
+    },
+    {
+      "t": "l",
+      "v": "a chi per queste vie Tu chiami Beati"
+    }
+  ]
+}

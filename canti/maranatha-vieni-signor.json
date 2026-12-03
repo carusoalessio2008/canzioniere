@@ -1,0 +1,68 @@
+{
+  "id": "maranatha-vieni-signor",
+  "title": "Maranathà, Vieni Signor",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Maranathà, Vieni Signor  Ritornello  Maranathà vieni Signor  Verso te Gesù le mani noi leviam  Maranathà vieni Signor  Prendici con te e salvaci Signor  Strofa 1  Guardo verso le montagne, guardo verso le montagne  donde mi verrà il soccorso, donde mi verrà il soccorso  Il soccorso vien da Dio, il soccorso vien da Dio  che ha creato il mondo intero, che ha creato il mondo intero!  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Maranathà vieni Signor"
+    },
+    {
+      "t": "l",
+      "v": "Verso te Gesù le mani noi leviam"
+    },
+    {
+      "t": "l",
+      "v": "Maranathà vieni Signor"
+    },
+    {
+      "t": "l",
+      "v": "Prendici con te e salvaci Signor"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Guardo verso le montagne, guardo verso le montagne"
+    },
+    {
+      "t": "l",
+      "v": "donde mi verrà il soccorso, donde mi verrà il soccorso"
+    },
+    {
+      "t": "l",
+      "v": "Il soccorso vien da Dio, il soccorso vien da Dio"
+    },
+    {
+      "t": "l",
+      "v": "che ha creato il mondo intero, che ha creato il mondo intero!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

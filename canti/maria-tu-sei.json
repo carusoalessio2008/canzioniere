@@ -1,0 +1,115 @@
+{
+  "id": "maria-tu-sei",
+  "title": "Maria Tu Sei",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Maria Tu Sei  Strofa 1  Maria tu sei la vita per me,  sei la speranza, la gioia,  l’amore, tutto sei.  Maria tu sai, quello che vuoi,  sai con che forza d’amore in cielo mi porterai.  Ritornello  Maria ti do  il mio cuore per sempre se vuoi  tu dammi l’amore che non passa mai.  Rimani con me  e andiamo nel mondo insieme  la tua presenza sarà  goccia di paradiso per l’umanità.  Strofa 2  Maria con te sempre vivrò,  in ogni momento  giocando, cantando, ti amerò.  Seguendo i tuoi passi  in te io avrò  la luce che illumina i giorni e le notti dell’anima.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Maria tu sei la vita per me,"
+    },
+    {
+      "t": "l",
+      "v": "sei la speranza, la gioia,"
+    },
+    {
+      "t": "l",
+      "v": "l’amore, tutto sei."
+    },
+    {
+      "t": "l",
+      "v": "Maria tu sai, quello che vuoi,"
+    },
+    {
+      "t": "l",
+      "v": "sai con che forza d’amore in cielo mi porterai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Maria ti do"
+    },
+    {
+      "t": "l",
+      "v": "il mio cuore per sempre se vuoi"
+    },
+    {
+      "t": "l",
+      "v": "tu dammi l’amore che non passa mai."
+    },
+    {
+      "t": "l",
+      "v": "Rimani con me"
+    },
+    {
+      "t": "l",
+      "v": "e andiamo nel mondo insieme"
+    },
+    {
+      "t": "l",
+      "v": "la tua presenza sarà"
+    },
+    {
+      "t": "l",
+      "v": "goccia di paradiso per l’umanità."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Maria con te sempre vivrò,"
+    },
+    {
+      "t": "l",
+      "v": "in ogni momento"
+    },
+    {
+      "t": "l",
+      "v": "giocando, cantando, ti amerò."
+    },
+    {
+      "t": "l",
+      "v": "Seguendo i tuoi passi"
+    },
+    {
+      "t": "l",
+      "v": "in te io avrò"
+    },
+    {
+      "t": "l",
+      "v": "la luce che illumina i giorni e le notti dell’anima."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

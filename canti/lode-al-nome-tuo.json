@@ -1,0 +1,152 @@
+{
+  "id": "lode-al-nome-tuo",
+  "title": "Lode Al Nome Tuo",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Lode Al Nome Tuo  Strofa 1  Lode al nome tuo, dalle terre più floride  Dove tutto sembra vivere, lode al nome tuo  Lode al nome tuo, dalle terre più aride  Dove tutto sembra sterile, lode al nome tuo.  Ritornello  Tornerò a lodarti sempre, per ogni dono tuo  E quando scenderà la notte sempre io dirò  Benedetto il nome del Signor, lode al nome tuo  Benedetto il nome del Signor, il glorioso nome di Gesù  Strofa 2  Lode al nome tuo, quando il sole splende su di me,  Quando tutto è incantevole, lode al nome tuo  Lode al nome tuo, quando io sto davanti a te,  Con il cuore triste e fragile, lode al nome tuo.  Ritornello  Strofa 3  Tu doni e porti via, tu doni e porti via.  Ma sempre sceglierò di benedire te.  Ritornello  Tornerò a lodarti sempre, per ogni dono tuo  E quando scenderà la notte sempre io dirò  Benedetto il nome del Signor, lode al nome tuo  Benedetto il nome del Signor, lode al nome tuo  Benedetto il nome del Signor, lode al nome tuo  Benedetto il nome del Signor, il glorioso nome di Gesù  Strofa 4 (X3)  Tu doni e porti via, tu doni e porti via.  Ma sempre sceglierò di benedire te. (x3)",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Lode al nome tuo, dalle terre più floride"
+    },
+    {
+      "t": "l",
+      "v": "Dove tutto sembra vivere, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Lode al nome tuo, dalle terre più aride"
+    },
+    {
+      "t": "l",
+      "v": "Dove tutto sembra sterile, lode al nome tuo."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Tornerò a lodarti sempre, per ogni dono tuo"
+    },
+    {
+      "t": "l",
+      "v": "E quando scenderà la notte sempre io dirò"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, il glorioso nome di Gesù"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Lode al nome tuo, quando il sole splende su di me,"
+    },
+    {
+      "t": "l",
+      "v": "Quando tutto è incantevole, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Lode al nome tuo, quando io sto davanti a te,"
+    },
+    {
+      "t": "l",
+      "v": "Con il cuore triste e fragile, lode al nome tuo."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Tu doni e porti via, tu doni e porti via."
+    },
+    {
+      "t": "l",
+      "v": "Ma sempre sceglierò di benedire te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Tornerò a lodarti sempre, per ogni dono tuo"
+    },
+    {
+      "t": "l",
+      "v": "E quando scenderà la notte sempre io dirò"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, lode al nome tuo"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto il nome del Signor, il glorioso nome di Gesù"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4 (X3)"
+    },
+    {
+      "t": "l",
+      "v": "Tu doni e porti via, tu doni e porti via."
+    },
+    {
+      "t": "l",
+      "v": "Ma sempre sceglierò di benedire te. (x3)"
+    }
+  ]
+}

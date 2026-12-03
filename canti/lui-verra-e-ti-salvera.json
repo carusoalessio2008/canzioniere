@@ -1,0 +1,173 @@
+{
+  "id": "lui-verra-e-ti-salvera",
+  "title": "Lui Verrà E Ti Salverà",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Lui Verrà E Ti Salverà  Strofa 1  A chi è nell’angoscia tu dirai: non devi temere,  il tuo Signore è qui, con la forza sua,  quando invochi il suo nome. Lui ti salverà.  Ritornello  Lui verrà e ti salverà, Dio verrà e ti salverà,  di a chi è smarrito che certo Lui tornerà.  Dio verrà e ti salverà.  Lui verrà e ti salverà, Dio verrà e ti salverà,  alza i tuoi occhi a Lui, presto ritornerà,  Lui verrà e ti salverà.  Strofa 2  A chi ha il cuore ferito tu dirai: confida in Dio,  il tuo Signore è qui con il suo grande amore,  quando invochi il Suo nome. Lui ti salverà.  Ritornello  Strofa 3  Egli è il rifugio nelle avversità,  dalla tempesta ti riparerà.  È il tuo baluardo e ti difenderà,  la forza sua Lui ti darà.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "DO  SOL     LA-   FA    DO    SOL  FA  SOL"
+    },
+    {
+      "t": "l",
+      "v": "A chi è nell’angoscia tu dirai: non devi temere,"
+    },
+    {
+      "t": "c",
+      "v": "DO   SOL     LA-       FA    DO"
+    },
+    {
+      "t": "l",
+      "v": "il tuo Signore è qui, con la forza sua,"
+    },
+    {
+      "t": "c",
+      "v": "       SOL          FA        SOL DO"
+    },
+    {
+      "t": "l",
+      "v": "quando invochi il suo nome. Lui ti salverà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "DO        FA SOL DO          FA SOL LA-"
+    },
+    {
+      "t": "l",
+      "v": "Lui verrà e ti salverà, Dio verrà e ti salverà,"
+    },
+    {
+      "t": "c",
+      "v": "         FA                  SOL"
+    },
+    {
+      "t": "l",
+      "v": "di a chi è smarrito che certo Lui tornerà."
+    },
+    {
+      "t": "c",
+      "v": "          FA SOL DO"
+    },
+    {
+      "t": "l",
+      "v": "Dio verrà e ti salverà."
+    },
+    {
+      "t": "c",
+      "v": "DO        FA SOL DO          FA SOL LA-"
+    },
+    {
+      "t": "l",
+      "v": "Lui verrà e ti salverà, Dio verrà e ti salverà,"
+    },
+    {
+      "t": "c",
+      "v": "        FA                 SOL"
+    },
+    {
+      "t": "l",
+      "v": "alza i tuoi occhi a Lui, presto ritornerà,"
+    },
+    {
+      "t": "c",
+      "v": "          FA SOL DO"
+    },
+    {
+      "t": "l",
+      "v": "Lui verrà e ti salverà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "A chi ha il cuore ferito tu dirai: confida in Dio,"
+    },
+    {
+      "t": "l",
+      "v": "il tuo Signore è qui con il suo grande amore,"
+    },
+    {
+      "t": "l",
+      "v": "quando invochi il Suo nome. Lui ti salverà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "c",
+      "v": "        LA-        SOL DO"
+    },
+    {
+      "t": "l",
+      "v": "Egli è il rifugio nelle avversità,"
+    },
+    {
+      "t": "c",
+      "v": "                 RE-"
+    },
+    {
+      "t": "l",
+      "v": "dalla tempesta ti riparerà."
+    },
+    {
+      "t": "c",
+      "v": "MI-                   FA"
+    },
+    {
+      "t": "l",
+      "v": "È il tuo baluardo e ti difenderà,"
+    },
+    {
+      "t": "c",
+      "v": "   RE-           SOL SOL#"
+    },
+    {
+      "t": "l",
+      "v": "la forza sua Lui ti darà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

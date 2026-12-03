@@ -1,0 +1,122 @@
+{
+  "id": "manda-il-tuo-spirito",
+  "title": "Manda Il Tuo Spirito",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Manda Il Tuo Spirito  Ritornello x2  Manda il Tuo Spirito,  Manda il Tuo Spirito,  Manda il Tuo Spirito,  Signore su di noi.  Strofa 1  La Tua presenza noi invochiamo,  per esser come Tu ci vuoi.  Manda il tuo Spirito, Signore, su di noi.  Impareremo ad amare,  proprio come ami Tu.  Un sol corpo e un solo spirito saremo.  Un sol corpo e un solo spirito saremo.  Ritornello  Strofa 2  La Tua sapienza noi invochiamo,  sorgente eterna del Tuo amore.  Dono radioso che dà luce ai figli tuoi.  Nel tuo amore confidiamo,  la Tua grazia ci farà.  Chiesa unita e Santa per l'eternità,  Chiesa unita e Santa per l'eternità.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "l",
+      "v": "Manda il Tuo Spirito,"
+    },
+    {
+      "t": "l",
+      "v": "Manda il Tuo Spirito,"
+    },
+    {
+      "t": "l",
+      "v": "Manda il Tuo Spirito,"
+    },
+    {
+      "t": "l",
+      "v": "Signore su di noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "La Tua presenza noi invochiamo,"
+    },
+    {
+      "t": "l",
+      "v": "per esser come Tu ci vuoi."
+    },
+    {
+      "t": "l",
+      "v": "Manda il tuo Spirito, Signore, su di noi."
+    },
+    {
+      "t": "l",
+      "v": "Impareremo ad amare,"
+    },
+    {
+      "t": "l",
+      "v": "proprio come ami Tu."
+    },
+    {
+      "t": "l",
+      "v": "Un sol corpo e un solo spirito saremo."
+    },
+    {
+      "t": "l",
+      "v": "Un sol corpo e un solo spirito saremo."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "La Tua sapienza noi invochiamo,"
+    },
+    {
+      "t": "l",
+      "v": "sorgente eterna del Tuo amore."
+    },
+    {
+      "t": "l",
+      "v": "Dono radioso che dà luce ai figli tuoi."
+    },
+    {
+      "t": "l",
+      "v": "Nel tuo amore confidiamo,"
+    },
+    {
+      "t": "l",
+      "v": "la Tua grazia ci farà."
+    },
+    {
+      "t": "l",
+      "v": "Chiesa unita e Santa per l'eternità,"
+    },
+    {
+      "t": "l",
+      "v": "Chiesa unita e Santa per l'eternità."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}
