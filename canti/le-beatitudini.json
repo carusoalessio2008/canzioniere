@@ -1,0 +1,104 @@
+{
+  "id": "le-beatitudini",
+  "title": "Le Beatitudini",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Le Beatitudini  Strofa 1  Dove due o tre sono uniti nel mio nome,  io sarò con loro, pregherò con loro,  amerò con loro perché il mondo creda a Te,  o Padre, conoscere il tuo amore, avere vita con Te.  Strofa 2  Voi che ora siete miei discepoli nel mondo,  siate testimoni di un amore immenso,  date prova di quella speranza  che c'è in voi coraggio! Vi guiderò  per sempre, io rimango con voi.  Strofa 3  Ogni beatitudine vi attende nel mio nome,  se sarete uniti, se sarete pace,  se sarete uniti perché voi vedrete Dio che è Pace  in Lui la nostra vita gioia piena sarà!",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": " DO       SOL       LA-         FA"
+    },
+    {
+      "t": "l",
+      "v": "Dove due o tre sono uniti nel mio nome,"
+    },
+    {
+      "t": "c",
+      "v": "     SOL    DO       FA     SOL"
+    },
+    {
+      "t": "l",
+      "v": "io sarò con loro, pregherò con loro,"
+    },
+    {
+      "t": "c",
+      "v": "MI         LA-        DO           FA"
+    },
+    {
+      "t": "l",
+      "v": "amerò con loro perché il mondo creda a Te,"
+    },
+    {
+      "t": "c",
+      "v": "     SOL   DO            LA-     FA     SOL DO SOL"
+    },
+    {
+      "t": "l",
+      "v": "o Padre, conoscere il tuo amore, avere vita con Te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Voi che ora siete miei discepoli nel mondo,"
+    },
+    {
+      "t": "l",
+      "v": "siate testimoni di un amore immenso,"
+    },
+    {
+      "t": "l",
+      "v": "date prova di quella speranza"
+    },
+    {
+      "t": "l",
+      "v": "che c'è in voi coraggio! Vi guiderò"
+    },
+    {
+      "t": "l",
+      "v": "per sempre, io rimango con voi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "Ogni beatitudine vi attende nel mio nome,"
+    },
+    {
+      "t": "l",
+      "v": "se sarete uniti, se sarete pace,"
+    },
+    {
+      "t": "l",
+      "v": "se sarete uniti perché voi vedrete Dio che è Pace"
+    },
+    {
+      "t": "l",
+      "v": "in Lui la nostra vita gioia piena sarà!"
+    }
+  ]
+}
