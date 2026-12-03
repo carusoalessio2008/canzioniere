@@ -1,0 +1,84 @@
+{
+  "id": "musica-di-festa",
+  "title": "Musica Di Festa",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Musica Di Festa  Strofa 1  Cantate al Signore un cantico nuovo,  splende la sua gloria!  Grande la sua forza, grande la sua pace,  grande la sua santità.  Ritornello  In tutta la terra popoli del mondo  gridate la sua fedeltà.  Musica di festa, musica di lode,  musica di libertà.  Strofa 2  Agli occhi del mondo ha manifestato  la sua salvezza!  Per questo si canti, per questo si danzi,  per questo si celebri.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Cantate al Signore un cantico nuovo,"
+    },
+    {
+      "t": "l",
+      "v": "splende la sua gloria!"
+    },
+    {
+      "t": "l",
+      "v": "Grande la sua forza, grande la sua pace,"
+    },
+    {
+      "t": "l",
+      "v": "grande la sua santità."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "In tutta la terra popoli del mondo"
+    },
+    {
+      "t": "l",
+      "v": "gridate la sua fedeltà."
+    },
+    {
+      "t": "l",
+      "v": "Musica di festa, musica di lode,"
+    },
+    {
+      "t": "l",
+      "v": "musica di libertà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Agli occhi del mondo ha manifestato"
+    },
+    {
+      "t": "l",
+      "v": "la sua salvezza!"
+    },
+    {
+      "t": "l",
+      "v": "Per questo si canti, per questo si danzi,"
+    },
+    {
+      "t": "l",
+      "v": "per questo si celebri."
+    }
+  ]
+}

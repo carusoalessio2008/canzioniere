@@ -1,0 +1,114 @@
+{
+  "id": "le-tue-meraviglie",
+  "title": "Le Tue Meraviglie",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Le Tue Meraviglie  Ritornello  Ora lascia, o Signore, che io vada in pace  Perché ho visto le tue meraviglie  Il tuo popolo in festa per le strade correrà  A portare le tue meraviglie  Strofa 1  La tua presenza ha riempito d'amore  Le nostre vite, le nostre giornate  In te una sola anima  Un solo cuore siamo noi  Con te la luce risplende  Splende più chiara che mai  Ritornello  Strofa 2  La tua presenza ha inondato d'amore  Le nostre vite, le nostre giornate  Fra la tua gente resterai  Per sempre vivo in mezzo a noi  Fino ai confini del tempo  Così ci accompagnerai  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Ora lascia, o Signore, che io vada in pace"
+    },
+    {
+      "t": "l",
+      "v": "Perché ho visto le tue meraviglie"
+    },
+    {
+      "t": "l",
+      "v": "Il tuo popolo in festa per le strade correrà"
+    },
+    {
+      "t": "l",
+      "v": "A portare le tue meraviglie"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "La tua presenza ha riempito d'amore"
+    },
+    {
+      "t": "l",
+      "v": "Le nostre vite, le nostre giornate"
+    },
+    {
+      "t": "l",
+      "v": "In te una sola anima"
+    },
+    {
+      "t": "l",
+      "v": "Un solo cuore siamo noi"
+    },
+    {
+      "t": "l",
+      "v": "Con te la luce risplende"
+    },
+    {
+      "t": "l",
+      "v": "Splende più chiara che mai"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "La tua presenza ha inondato d'amore"
+    },
+    {
+      "t": "l",
+      "v": "Le nostre vite, le nostre giornate"
+    },
+    {
+      "t": "l",
+      "v": "Fra la tua gente resterai"
+    },
+    {
+      "t": "l",
+      "v": "Per sempre vivo in mezzo a noi"
+    },
+    {
+      "t": "l",
+      "v": "Fino ai confini del tempo"
+    },
+    {
+      "t": "l",
+      "v": "Così ci accompagnerai"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}
