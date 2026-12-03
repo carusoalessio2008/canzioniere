@@ -1,0 +1,107 @@
+{
+  "id": "pace-sia-pace-a-voi",
+  "title": "Pace Sia Pace A Voi",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Pace Sia Pace A Voi  Ritornello  \"Pace sia, pace a voi\":  la tua pace sarà sulla terra com'è nei cieli.  \"Pace sia, pace a voi\":  la tua pace sarà gioia nei nostri occhi, nei cuori.  \"Pace sia, pace a voi\":  la tua pace sarà luce limpida nei pensieri.  \"Pace sia, pace a voi\":  la tua pace sarà una casa per tutti.  Strofa 1  \"Pace a voi\": sia il tuo dono visibile.  \"Pace a voi\": la tua eredità.  \"Pace a voi\": come un canto all'unisono  che sale dalle nostre città.  Ritornello  Strofa 2  \"Pace a voi\": sia un'impronta nei secoli.  \"Pace a voi\": segno d'unità.  \"Pace a voi\": sia l'abbraccio tra i popoli,  la tua promessa all'umanità.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "\"Pace sia, pace a voi\":"
+    },
+    {
+      "t": "l",
+      "v": "la tua pace sarà sulla terra com'è nei cieli."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace sia, pace a voi\":"
+    },
+    {
+      "t": "l",
+      "v": "la tua pace sarà gioia nei nostri occhi, nei cuori."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace sia, pace a voi\":"
+    },
+    {
+      "t": "l",
+      "v": "la tua pace sarà luce limpida nei pensieri."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace sia, pace a voi\":"
+    },
+    {
+      "t": "l",
+      "v": "la tua pace sarà una casa per tutti."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": sia il tuo dono visibile."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": la tua eredità."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": come un canto all'unisono"
+    },
+    {
+      "t": "l",
+      "v": "che sale dalle nostre città."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": sia un'impronta nei secoli."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": segno d'unità."
+    },
+    {
+      "t": "l",
+      "v": "\"Pace a voi\": sia l'abbraccio tra i popoli,"
+    },
+    {
+      "t": "l",
+      "v": "la tua promessa all'umanità."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "osanna-al-figlio-di-david",
+  "title": "Osanna Al Figlio Di David",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "SOL",
+    "mode": "maggiore"
+  },
+  "search": "Osanna Al Figlio Di David  Intro  Ritornello x2  Osanna al Figlio di David, Osanna al Redentor!  Strofa 1  Apritevi o porte eterne: avanzi il re della gloria.  Adori cielo e terra l'eterno suo poter.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "SOL RE SOL MI- LA- RE SOL"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "c",
+      "v": "SOL      RE     SOL MI-  LA     RE   SOL"
+    },
+    {
+      "t": "l",
+      "v": "Osanna al Figlio di David, Osanna al Redentor!"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "SOL       RE   SOL   DO     RE      SOL"
+    },
+    {
+      "t": "l",
+      "v": "Apritevi o porte eterne: avanzi il re della gloria."
+    },
+    {
+      "t": "c",
+      "v": " RE   LA-   MI-    DO   RE    SOL"
+    },
+    {
+      "t": "l",
+      "v": "Adori cielo e terra l'eterno suo poter."
+    }
+  ]
+}

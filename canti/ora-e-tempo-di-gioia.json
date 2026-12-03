@@ -1,0 +1,67 @@
+{
+  "id": "ora-e-tempo-di-gioia",
+  "title": "Ora È Tempo Di Gioia",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Ora È Tempo Di Gioia  Strofa 1  L'eco torna d'antiche valli, la sua voce non porta più  ricordo di sommesse lacrime di esili in terre lontane.  Ritornello  Ora è tempo di gioia non ve ne accorgete?  Ecco, faccio una cosa nuova, nel deserto una strada aprirò.  Strofa 2  Come l'onda che sulla sabbia copre le orme e poi passa e va,  così nel tempo si cancellano le ombre scure del lungo inverno.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "L'eco torna d'antiche valli, la sua voce non porta più"
+    },
+    {
+      "t": "l",
+      "v": "ricordo di sommesse lacrime di esili in terre lontane."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Ora è tempo di gioia non ve ne accorgete?"
+    },
+    {
+      "t": "l",
+      "v": "Ecco, faccio una cosa nuova, nel deserto una strada aprirò."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Come l'onda che sulla sabbia copre le orme e poi passa e va,"
+    },
+    {
+      "t": "l",
+      "v": "così nel tempo si cancellano le ombre scure del lungo inverno."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

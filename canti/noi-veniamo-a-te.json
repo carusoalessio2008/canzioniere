@@ -1,0 +1,74 @@
+{
+  "id": "noi-veniamo-a-te",
+  "title": "Noi Veniamo A Te",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Noi Veniamo A Te  Ritornello  Noi veniamo a Te, ti seguiamo, Signor, solo Tu hai parole di vita  E rinascerà dall'incontro con Te una nuova umanità  Strofa 1  Tu, maestro degli uomini. Tu ci chiami all'ascolto  E rinnovi con noi l'alleanza d'amore infinito  Ritornello  Strofa 2  Tu, speranza degli uomini, Tu ci apri alla vita  E rinnovi per noi la promessa del mondo futuro  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Noi veniamo a Te, ti seguiamo, Signor, solo Tu hai parole di vita"
+    },
+    {
+      "t": "l",
+      "v": "E rinascerà dall'incontro con Te una nuova umanità"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Tu, maestro degli uomini. Tu ci chiami all'ascolto"
+    },
+    {
+      "t": "l",
+      "v": "E rinnovi con noi l'alleanza d'amore infinito"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Tu, speranza degli uomini, Tu ci apri alla vita"
+    },
+    {
+      "t": "l",
+      "v": "E rinnovi per noi la promessa del mondo futuro"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

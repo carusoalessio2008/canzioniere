@@ -1,0 +1,76 @@
+{
+  "id": "non-cercate-tra-i-morti",
+  "title": "Non Cercate Tra I Morti",
+  "sub": "",
+  "category": "Canti vari",
+  "categories": [
+    "Canti vari"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Non Cercate Tra I Morti  Ritornello  Non cercate tra i morti Chi la morte annientò,  è tornata a cantare la vita in Colui che ci amò.  È risorto il Signore, oggi è vivo per noi,  Cristo porta la pace e l'amore, Egli è sempre con noi.  Strofa 1  Andavano le donne al sepolcro,  piangevano, ed era mattino,  venivano ad ungere il corpo  sepolto dentro il giardino.  Trovarono vuota la tomba che aveva accolto il Signore,  sentirono canti di angeli e grande ne fu lo stupore.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Non cercate tra i morti Chi la morte annientò,"
+    },
+    {
+      "t": "l",
+      "v": "è tornata a cantare la vita in Colui che ci amò."
+    },
+    {
+      "t": "l",
+      "v": "È risorto il Signore, oggi è vivo per noi,"
+    },
+    {
+      "t": "l",
+      "v": "Cristo porta la pace e l'amore, Egli è sempre con noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Andavano le donne al sepolcro,"
+    },
+    {
+      "t": "l",
+      "v": "piangevano, ed era mattino,"
+    },
+    {
+      "t": "l",
+      "v": "venivano ad ungere il corpo"
+    },
+    {
+      "t": "l",
+      "v": "sepolto dentro il giardino."
+    },
+    {
+      "t": "l",
+      "v": "Trovarono vuota la tomba che aveva accolto il Signore,"
+    },
+    {
+      "t": "l",
+      "v": "sentirono canti di angeli e grande ne fu lo stupore."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}
