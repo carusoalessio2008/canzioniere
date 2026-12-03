@@ -1,7 +1,8 @@
 /**
  * Canzoniere Sant'Osvaldo e San Paolo - Core Logic
  * Supporta formato "sections" e "lines" (t: h/c/l/s), accordi minori con "-",
- * e ignora qualsiasi indicazione racchiusa tra virgolette "..." durante la trasposizione.
+ * ignora qualsiasi indicazione racchiusa tra virgolette "..." durante la trasposizione,
+ * e gestisce segnalazioni errori su Firestore.
  */
 
 const STORAGE_KEYS = {
@@ -412,19 +413,13 @@ function transpose(delta) {
 }
 
 function transposeLine(line, semitones) {
-  // Separa qualsiasi indicazione racchiusa tra virgolette "..." per non trasporla mai
   const parts = line.split(/("[^"]*")/g);
-
-  // Usa lookbehind (?<=...) invece di catturare il carattere precedente, così non "mangia"
-  // lo spazio prima dell'accordo successivo quando due accordi sono separati da un solo spazio!
   const chordTokenRegex = /(?<=^|[\s(\[|])((?:SOL#?|SOLb|DO#?|RE[b#]?|MI|FA#?|LA[b#]?|SI[b]?|Sol#?|Solb|Do#?|Re[b#]?|Mi|Fa#?|La[b#]?|Si[b]?|[A-G][#b]?)(?:[-m]|maj|min|dim|aug|sus|add|7|9|11|13|6|5|4|2)*)(\/(?:SOL#?|SOLb|DO#?|RE[b#]?|MI|FA#?|LA[b#]?|SI[b]?|Sol#?|Solb|Do#?|Re[b#]?|Mi|Fa#?|La[b#]?|Si[b]?|[A-G][#b]?))?(?=$|[\s)\].,;|])(\s*)/g;
-
   const useFlats = [-1, -2, -3, -5, -7, 4, 5, 10].includes(semitones);
 
   return parts.map((segment, index) => {
-    // Gli indici dispari sono i testi racchiusi tra "..." -> rimangono identici (tolte le virgolette se preferisci, o con le virgolette)
     if (index % 2 === 1) {
-      return segment.slice(1, -1); // Mostra il testo pulito senza le virgolette (es. "lungo" -> lungo)
+      return segment.slice(1, -1);
     }
 
     if (semitones === 0) return segment;
@@ -916,6 +911,56 @@ async function importSharedSetlist(id) {
   }
 }
 
+/* --- SEGNALAZIONE ERRORI --- */
+
+function openReportModal() {
+  if (!state.currentSong) return;
+  document.getElementById('report-song-name').innerText = `Canto: ${state.currentSong.title}`;
+  document.getElementById('report-details').value = '';
+  document.getElementById('report-modal').classList.remove('hidden');
+}
+
+function closeReportModal() {
+  document.getElementById('report-modal').classList.add('hidden');
+}
+
+async function submitSongReport() {
+  if (!state.currentSong) return;
+  const type = document.getElementById('report-type').value;
+  const details = document.getElementById('report-details').value.trim();
+
+  if (!details) {
+    showToast("Scrivi brevemente qual è l'errore", "error");
+    return;
+  }
+
+  const reportId = 'rep_' + Date.now();
+  const payload = {
+    id: reportId,
+    songSlug: state.currentSong.slug,
+    songTitle: state.currentSong.title,
+    type,
+    details,
+    resolved: false,
+    createdAt: Date.now()
+  };
+
+  const fb = await waitForFirebase();
+  if (!fb) {
+    showToast("Cloud non disponibile, riprova più tardi", "error");
+    return;
+  }
+
+  try {
+    await fb.setDoc(fb.doc(fb.db, "segnalazioni", reportId), payload);
+    closeReportModal();
+    showToast("Grazie! Segnalazione inviata");
+  } catch (err) {
+    console.error("Errore invio segnalazione:", err);
+    showToast("Errore durante l'invio", "error");
+  }
+}
+
 /* --- UI UTILS & SIDEBAR --- */
 
 function toggleSidebar() {
@@ -971,11 +1016,17 @@ function showToast(msg, type = 'info') {
   }, 2500);
 }
 
-function forceUpdateCache() {
+async function forceUpdateCache() {
   localStorage.removeItem(STORAGE_KEYS.INDEX);
   Object.keys(localStorage).forEach(k => {
     if (k.startsWith(STORAGE_KEYS.SONG_PREFIX)) localStorage.removeItem(k);
   });
+
+  if ('caches' in window) {
+    const cacheNames = await caches.keys();
+    await Promise.all(cacheNames.map(name => caches.delete(name)));
+  }
+
   showToast("Cache svuotata, ricarico...");
   setTimeout(() => window.location.reload(), 800);
 }

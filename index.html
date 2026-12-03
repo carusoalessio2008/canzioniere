@@ -49,7 +49,7 @@
             <p class="text-[11px] text-slate-300 leading-tight truncate">Sant'Osvaldo e San Paolo</p>
           </div>
         </div>
-        <button onclick="toggleSidebar()" title="Chiudi barra laterale" class="p-1.5 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition shrink-0">
+        <button onclick="toggleSidebar()" title="Chiudi barra laterale" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition shrink-0">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 19l-7-7 7-7m8 14l-7-7 7-7"/>
           </svg>
@@ -99,7 +99,7 @@
       <div id="panel-setlists" class="hidden flex-1 flex flex-col overflow-hidden">
         <div class="p-3 theme-surface border-b theme-border shrink-0">
           <div class="flex gap-2">
-            <input type="text" id="new-setlist-name" placeholder="Es. Messa Domenica 10:30" class="theme-input flex-1 px-3 py-1.5 text-sm rounded-lg">
+            <input type="text" id="new-setlist-name" placeholder="Es. Messa Domenica 10:30" class="theme-input flex-1 px-3 py-1.5 text-sm rounded-lg" onkeydown="if(event.key==='Enter') createNewSetlist()">
             <button onclick="createNewSetlist()" class="theme-btn-primary px-3 py-1.5 text-xs font-bold rounded-lg transition shadow-xs">
               + Crea
             </button>
@@ -147,7 +147,7 @@
     <!-- AREA PRINCIPALE -->
     <main class="app-main flex-1 flex flex-col h-full relative w-full">
       
-      <!-- Top Header Globale (Mobile + Desktop per aprire sidebar & tema) -->
+      <!-- Top Header Globale -->
       <header id="main-top-bar" class="h-14 border-b theme-border theme-surface flex items-center justify-between px-4 shrink-0 z-20">
         <div class="flex items-center gap-2.5 min-w-0">
           <button id="btn-open-sidebar" onclick="toggleSidebar()" title="Apri/Chiudi elenco canti" class="theme-btn-icon p-2 -ml-1 rounded-lg">
@@ -163,11 +163,9 @@
 
         <div class="flex items-center gap-1.5">
           <button id="btn-theme-toggle" onclick="toggleTheme()" title="Cambia tema Giorno / Notte" class="theme-btn-icon flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border theme-border text-xs font-semibold">
-            <!-- Icona Sole (mostrata in dark mode) -->
             <svg id="icon-sun" class="hidden w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
             </svg>
-            <!-- Icona Luna (mostrata in light mode) -->
             <svg id="icon-moon" class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
             </svg>
@@ -205,22 +203,28 @@
         </div>
 
         <!-- Toolbar Canto -->
-        <div class="border-b theme-border theme-surface px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5 shrink-0 z-10">
+        <div class="border-b theme-border theme-surface px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 shrink-0 z-10">
           
           <!-- Trasposizione -->
           <div class="flex items-center gap-1 theme-subtle p-1 rounded-lg border theme-border-subtle">
             <button onclick="transpose(-1)" class="w-8 h-8 flex items-center justify-center rounded-md theme-surface shadow-2xs hover:opacity-80 font-bold active:scale-95 transition">-</button>
-            <div class="px-2 text-center min-w-[3.5rem]">
+            <div class="px-2 text-center min-w-[3.2rem]">
               <span class="block text-[9px] uppercase tracking-wider theme-text-muted font-bold">Tono</span>
               <span id="transpose-display" class="text-xs font-bold">0</span>
             </div>
             <button onclick="transpose(1)" class="w-8 h-8 flex items-center justify-center rounded-md theme-surface shadow-2xs hover:opacity-80 font-bold active:scale-95 transition">+</button>
           </div>
 
-          <div class="flex items-center gap-2">
+          <div class="flex items-center gap-1.5 sm:gap-2">
+
+            <!-- Segnala Errore -->
+            <button onclick="openReportModal()" title="Segnala un errore su questo canto" class="theme-btn-icon flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border theme-border text-xs font-semibold hover:text-amber-500">
+              <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              <span class="hidden sm:inline">Segnala</span>
+            </button>
             
             <!-- Modalità Accordi / Libro -->
-            <button id="btn-view-mode" onclick="toggleViewMode()" class="theme-btn-icon flex items-center gap-1.5 px-3 py-1.5 rounded-lg border theme-border text-xs font-semibold" title="Nascondi accordi e impagina su 2 colonne">
+            <button id="btn-view-mode" onclick="toggleViewMode()" class="theme-btn-icon flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg border theme-border text-xs font-semibold" title="Nascondi accordi e impagina su 2 colonne">
               <svg id="icon-chords" class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/></svg>
               <svg id="icon-book" class="hidden w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
               <span id="label-view-mode" class="hidden sm:inline">Accordi</span>
@@ -228,7 +232,7 @@
 
             <!-- Aggiungi a Scaletta -->
             <div class="relative">
-              <button onclick="toggleAddToSetlistMenu()" class="theme-btn-primary flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition shadow-xs">
+              <button onclick="toggleAddToSetlistMenu()" class="theme-btn-primary flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold transition shadow-xs">
                 <span>+ Scaletta</span>
               </button>
               <div id="add-setlist-dropdown" class="hidden absolute right-0 mt-2 w-56 theme-surface rounded-xl shadow-xl border theme-border py-1 z-50">
@@ -239,9 +243,9 @@
 
             <!-- Dimensione Testo -->
             <div class="flex items-center border theme-border rounded-lg overflow-hidden">
-              <button onclick="changeFontSize(-1)" class="theme-btn-icon px-2.5 py-1.5 text-xs font-bold">A-</button>
+              <button onclick="changeFontSize(-1)" class="theme-btn-icon px-2 sm:px-2.5 py-1.5 text-xs font-bold">A-</button>
               <div class="w-px h-4" style="background-color: var(--border-color);"></div>
-              <button onclick="changeFontSize(1)" class="theme-btn-icon px-2.5 py-1.5 text-xs font-bold">A+</button>
+              <button onclick="changeFontSize(1)" class="theme-btn-icon px-2 sm:px-2.5 py-1.5 text-xs font-bold">A+</button>
             </div>
 
           </div>
@@ -267,7 +271,34 @@
     </main>
   </div>
 
- <!-- CONFIGURAZIONE FIREBASE -->
+  <!-- MODALE SEGNALAZIONE ERRORI -->
+  <div id="report-modal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="theme-surface border theme-border rounded-2xl max-w-md w-full p-5 shadow-2xl">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="font-bold text-base">Segnala un errore</h3>
+        <button onclick="closeReportModal()" class="p-1 theme-text-muted hover:opacity-80">✕</button>
+      </div>
+      <p id="report-song-name" class="text-xs font-semibold text-blue-600 dark:text-blue-400 mb-3"></p>
+      
+      <label class="block text-xs font-semibold theme-text-secondary mb-1">Tipo di problema</label>
+      <select id="report-type" class="w-full theme-input rounded-lg px-3 py-2 text-xs mb-3">
+        <option value="Accordi sbagliati o spostati">Accordi sbagliati o spostati</option>
+        <option value="Errore nel testo / parole mancanti">Errore nel testo / parole mancanti</option>
+        <option value="Tonalità / Capo errato">Tonalità / Capo errato</option>
+        <option value="Altro">Altro</option>
+      </select>
+
+      <label class="block text-xs font-semibold theme-text-secondary mb-1">Dettagli (es. strofa o riga)</label>
+      <textarea id="report-details" rows="3" placeholder="Es. Nel ritornello su 'gioia' c'è un SOL invece di MI-..." class="w-full theme-input rounded-lg px-3 py-2 text-xs mb-4"></textarea>
+
+      <div class="flex justify-end gap-2">
+        <button onclick="closeReportModal()" class="px-3.5 py-2 rounded-lg text-xs font-semibold theme-subtle theme-text-secondary">Annulla</button>
+        <button onclick="submitSongReport()" class="px-4 py-2 rounded-lg text-xs font-semibold theme-btn-primary">Invia segnalazione</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIGURAZIONE FIREBASE -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
     import { getFirestore, collection, doc, setDoc, getDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
