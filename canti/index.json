@@ -884,20 +884,6 @@
     "search": "Padre, Maestro E Amico  Strofa 1"
   },
   {
-    "id": "sd",
-    "slug": "sd",
-    "title": "sd",
-    "sub": "",
-    "author": "",
-    "cat": "Canti vari",
-    "category": "Canti vari",
-    "categories": [
-      "Canti vari"
-    ],
-    "file": "sd.json",
-    "search": "sd  Strofa 1"
-  },
-  {
     "id": "e-bello-lodarti",
     "slug": "e-bello-lodarti",
     "title": "È Bello Lodarti",
