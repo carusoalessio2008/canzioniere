@@ -1,0 +1,148 @@
+{
+  "id": "quelli-che-amano-te",
+  "title": "Quelli Che Amano Te",
+  "sub": "",
+  "category": "Offertorio",
+  "categories": [
+    "Offertorio"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "RE",
+    "mode": "maggiore"
+  },
+  "search": "Quelli Che Amano Te  Strofa 1  Ecco il frumento che noi ti portiamo  pane della Madre Terra  E del lavoro e il sudore di tanti,  quelli che amano te  Strofa 2  Portiamo il vino, frutto della vite  sangue della Madre Terra  E del lavoro e la gioia di tanti,  quelli che amano te  Ritornello  Insieme ai doni veniamo noi stessi  Figli di tutta la Terra  Per riscaldarci attorno alla mensa  Che hai preparato per noi  Per riscaldarci attorno alla mensa  Che hai preparato per noi",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "RE          RE     RE       RE"
+    },
+    {
+      "t": "l",
+      "v": "Ecco il frumento che noi ti portiamo"
+    },
+    {
+      "t": "c",
+      "v": " RE     RE       LA  LA"
+    },
+    {
+      "t": "l",
+      "v": "pane della Madre Terra"
+    },
+    {
+      "t": "c",
+      "v": "SOL    RE       MI-     RE"
+    },
+    {
+      "t": "l",
+      "v": "E del lavoro e il sudore di tanti,"
+    },
+    {
+      "t": "c",
+      "v": " SOL     LA    RE RE RE RE"
+    },
+    {
+      "t": "l",
+      "v": "quelli che amano te"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "RE         RE  RE        RE"
+    },
+    {
+      "t": "l",
+      "v": "Portiamo il vino, frutto della vite"
+    },
+    {
+      "t": "c",
+      "v": " RE       RE       LA  LA"
+    },
+    {
+      "t": "l",
+      "v": "sangue della Madre Terra"
+    },
+    {
+      "t": "c",
+      "v": "SOL    RE      MI-     RE"
+    },
+    {
+      "t": "l",
+      "v": "E del lavoro e la gioia di tanti,"
+    },
+    {
+      "t": "c",
+      "v": " SOL     LA    RE RE"
+    },
+    {
+      "t": "l",
+      "v": "quelli che amano te"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": " LA        LA    RE       RE"
+    },
+    {
+      "t": "l",
+      "v": "Insieme ai doni veniamo noi stessi"
+    },
+    {
+      "t": "c",
+      "v": "MI-    MI-    LA  LA"
+    },
+    {
+      "t": "l",
+      "v": "Figli di tutta la Terra"
+    },
+    {
+      "t": "c",
+      "v": "SOL        RE    MI-      RE"
+    },
+    {
+      "t": "l",
+      "v": "Per riscaldarci attorno alla mensa"
+    },
+    {
+      "t": "c",
+      "v": "SOL         LA       RE RE"
+    },
+    {
+      "t": "l",
+      "v": "Che hai preparato per noi"
+    },
+    {
+      "t": "c",
+      "v": "SOL        RE    MI-      RE"
+    },
+    {
+      "t": "l",
+      "v": "Per riscaldarci attorno alla mensa"
+    },
+    {
+      "t": "c",
+      "v": "SOL         LA       RE RE"
+    },
+    {
+      "t": "l",
+      "v": "Che hai preparato per noi"
+    }
+  ]
+}

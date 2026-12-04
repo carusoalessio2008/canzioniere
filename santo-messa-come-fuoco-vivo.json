@@ -1,0 +1,148 @@
+{
+  "id": "santo-messa-come-fuoco-vivo",
+  "title": "Santo",
+  "sub": "Messa Come Fuoco Vivo",
+  "category": "Santo",
+  "categories": [
+    "Santo"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Santo  Messa Come Fuoco Vivo  Intro  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 4  Benedetto Colui che viene, nel nome del Signore  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 6  Santo,    Santo,    Santo.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Intro"
+    },
+    {
+      "t": "c",
+      "v": "LA SI LA SI"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "LA MI DO#- SI FA#-   MI     LA           SI"
+    },
+    {
+      "t": "l",
+      "v": "Santo, Santo,    Santo il Signore, Dio dell’universo"
+    },
+    {
+      "t": "c",
+      "v": "LA MI DO#- SI FA#-    MI        LA          FA#-  MI"
+    },
+    {
+      "t": "l",
+      "v": "Santo, Santo,    i cieli e la terra sono pieni della tua gloria"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "  LA      SI       LA SI"
+    },
+    {
+      "t": "l",
+      "v": "Osanna nell’alto dei cieli"
+    },
+    {
+      "t": "c",
+      "v": "  FA#-             LA SI"
+    },
+    {
+      "t": "l",
+      "v": "Osanna nell’alto dei cieli"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "LA MI DO#- SI FA#-   MI     LA           SI"
+    },
+    {
+      "t": "l",
+      "v": "Santo, Santo,    Santo il Signore, Dio dell’universo"
+    },
+    {
+      "t": "c",
+      "v": "LA MI DO#- SI FA#-    MI        LA          FA#-  MI"
+    },
+    {
+      "t": "l",
+      "v": "Santo, Santo,    i cieli e la terra sono pieni della tua gloria"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 4"
+    },
+    {
+      "t": "c",
+      "v": "SI          LA             MI         SI"
+    },
+    {
+      "t": "l",
+      "v": "Benedetto Colui che viene, nel nome del Signore"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "  LA      SI       LA SI"
+    },
+    {
+      "t": "l",
+      "v": "Osanna nell’alto dei cieli"
+    },
+    {
+      "t": "c",
+      "v": "  FA#-             LA SI"
+    },
+    {
+      "t": "l",
+      "v": "Osanna nell’alto dei cieli"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 6"
+    },
+    {
+      "t": "c",
+      "v": "LA MI    DO#- SI   LA MI"
+    },
+    {
+      "t": "l",
+      "v": "Santo,    Santo,    Santo."
+    }
+  ]
+}

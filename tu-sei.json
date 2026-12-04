@@ -1,0 +1,155 @@
+{
+  "id": "tu-sei",
+  "title": "Tu Sei",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": 2,
+  "compactRepeats": true,
+  "key": {
+    "note": "SOL",
+    "mode": "maggiore"
+  },
+  "search": "Tu Sei  Strofa 1  Tu sei la prima stella del mattino,  tu sei la nostra grande nostalgia,  tu sei il cielo chiaro dopo la paura,  dopo la paura di esserci perduti,  e tornerà la vita in questo mare.  Ritornello  Soffierà, soffierà il vento forte della vita,  soffierà sulle vele e le gonfierà di te.  Soffierà, soffierà il vento forte della vita,  soffierà sulle vele e le gonfierà di te.  Strofa 2  Tu sei l'unico volto della pace,  tu sei la speranza nelle nostre mani,  tu sei il vento nuovo sulle nostre ali,  sulle nostre ali soffierà la vita  e gonfierà le vele di questo mare.  Ritornello",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "   SOL        LA-"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei la prima stella del mattino,"
+    },
+    {
+      "t": "c",
+      "v": "   SI-            DO"
+    },
+    {
+      "t": "l",
+      "v": "tu sei la nostra grande nostalgia,"
+    },
+    {
+      "t": "c",
+      "v": "   SOL      LA-    RE    SOL"
+    },
+    {
+      "t": "l",
+      "v": "tu sei il cielo chiaro dopo la paura,"
+    },
+    {
+      "t": "c",
+      "v": " RE     MI-             DO"
+    },
+    {
+      "t": "l",
+      "v": "dopo la paura di esserci perduti,"
+    },
+    {
+      "t": "c",
+      "v": "  DO     SOL           RE4 RE"
+    },
+    {
+      "t": "l",
+      "v": "e tornerà la vita in questo mare."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "    DO      SOL         RE      MI-"
+    },
+    {
+      "t": "l",
+      "v": "Soffierà, soffierà il vento forte della vita,"
+    },
+    {
+      "t": "c",
+      "v": "    DO       SOL     DO   RE SOL"
+    },
+    {
+      "t": "l",
+      "v": "soffierà sulle vele e le gonfierà di te."
+    },
+    {
+      "t": "c",
+      "v": "   DO     SOL          RE       MI-"
+    },
+    {
+      "t": "l",
+      "v": "Soffierà, soffierà il vento forte della vita,"
+    },
+    {
+      "t": "c",
+      "v": "RE#       SOL       DO   RE  SOL"
+    },
+    {
+      "t": "l",
+      "v": "soffierà sulle vele e le gonfierà di te."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": "   SOL         LA-"
+    },
+    {
+      "t": "l",
+      "v": "Tu sei l'unico volto della pace,"
+    },
+    {
+      "t": "c",
+      "v": "  SI-            DO"
+    },
+    {
+      "t": "l",
+      "v": "tu sei la speranza nelle nostre mani,"
+    },
+    {
+      "t": "c",
+      "v": "   SOL       LA-   RE       SOL"
+    },
+    {
+      "t": "l",
+      "v": "tu sei il vento nuovo sulle nostre ali,"
+    },
+    {
+      "t": "c",
+      "v": "RE         MI-         DO"
+    },
+    {
+      "t": "l",
+      "v": "sulle nostre ali soffierà la vita"
+    },
+    {
+      "t": "c",
+      "v": "DO        SOL          RE4 RE  (SOL)"
+    },
+    {
+      "t": "l",
+      "v": "e gonfierà le vele di questo mare."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    }
+  ]
+}

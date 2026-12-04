@@ -1,0 +1,152 @@
+{
+  "id": "ascolta-il-mio-cuore",
+  "title": "Ascolta Il Mio Cuore",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Ascolta Il Mio Cuore  Strofa 1  Ascolta il mio cuore  rispondi al mio grido  Ti invoco nella mia povertà  custodisci i miei pensieri  Con il tuo immenso amore  rinnova in me la tua fedeltà.  Ritornello  Per te canterò, per te io vivrò  perché sei oltre i confini  Il Signore che vita mi dà  per te danzerò, con te cambierò  Il mio pianto nel canto nuovo  perché vivi in me  Sei risorto e con me resterai.  Strofa 2  Ritorno a te mio Dio accolgo il tuo perdono  La tua misericordia è per me dal profondo della terra  Mi hai chiamato a nuova vita per sempre grazie ti renderò.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "    DO"
+    },
+    {
+      "t": "l",
+      "v": "Ascolta il mio cuore"
+    },
+    {
+      "t": "c",
+      "v": "     FA"
+    },
+    {
+      "t": "l",
+      "v": "rispondi al mio grido"
+    },
+    {
+      "t": "c",
+      "v": "     LA-            SOL"
+    },
+    {
+      "t": "l",
+      "v": "Ti invoco nella mia povertà"
+    },
+    {
+      "t": "c",
+      "v": "       DO"
+    },
+    {
+      "t": "l",
+      "v": "custodisci i miei pensieri"
+    },
+    {
+      "t": "c",
+      "v": "      FA"
+    },
+    {
+      "t": "l",
+      "v": "Con il tuo immenso amore"
+    },
+    {
+      "t": "c",
+      "v": "   LA-               SOL"
+    },
+    {
+      "t": "l",
+      "v": "rinnova in me la tua fedeltà."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "c",
+      "v": "   FA DO SOL    FA DO  SOL"
+    },
+    {
+      "t": "l",
+      "v": "Per te canterò, per te io vivrò"
+    },
+    {
+      "t": "c",
+      "v": "       LA-        FA DO"
+    },
+    {
+      "t": "l",
+      "v": "perché sei oltre i confini"
+    },
+    {
+      "t": "c",
+      "v": "    SIb           SOL"
+    },
+    {
+      "t": "l",
+      "v": "Il Signore che vita mi dà"
+    },
+    {
+      "t": "c",
+      "v": "   FA DO  SOL     FA DO  SOL"
+    },
+    {
+      "t": "l",
+      "v": "per te danzerò, con te cambierò"
+    },
+    {
+      "t": "c",
+      "v": "       LA-          FA DO"
+    },
+    {
+      "t": "l",
+      "v": "Il mio pianto nel canto nuovo"
+    },
+    {
+      "t": "c",
+      "v": "       SIb"
+    },
+    {
+      "t": "l",
+      "v": "perché vivi in me"
+    },
+    {
+      "t": "c",
+      "v": "                       DO FA DO FA"
+    },
+    {
+      "t": "l",
+      "v": "Sei risorto e con me resterai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Ritorno a te mio Dio accolgo il tuo perdono"
+    },
+    {
+      "t": "l",
+      "v": "La tua misericordia è per me dal profondo della terra"
+    },
+    {
+      "t": "l",
+      "v": "Mi hai chiamato a nuova vita per sempre grazie ti renderò."
+    }
+  ]
+}

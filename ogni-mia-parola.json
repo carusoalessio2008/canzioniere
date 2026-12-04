@@ -1,0 +1,117 @@
+{
+  "id": "ogni-mia-parola",
+  "title": "Ogni Mia Parola",
+  "sub": "",
+  "category": "Offertorio",
+  "categories": [
+    "Offertorio"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Ogni Mia Parola  Strofa 1  Come la pioggia e la neve  scendono giù dal cielo  e non vi ritornano  senza irrigare  e far germogliare la terra,  Strofa 2  Così ogni mia Parola  non ritornerà a me  senza operare quanto desidero,  senza aver compiuto  ciò per cui l’avevo mandata,  ogni mia Parola, ogni mia Parola.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "c",
+      "v": "DO       SOL       DO   SOL"
+    },
+    {
+      "t": "l",
+      "v": "Come la pioggia e la neve"
+    },
+    {
+      "t": "c",
+      "v": " DO       FA     SOL"
+    },
+    {
+      "t": "l",
+      "v": "scendono giù dal cielo"
+    },
+    {
+      "t": "c",
+      "v": " LA-     SOL"
+    },
+    {
+      "t": "l",
+      "v": "e non vi ritornano"
+    },
+    {
+      "t": "c",
+      "v": " FA     SOL"
+    },
+    {
+      "t": "l",
+      "v": "senza irrigare"
+    },
+    {
+      "t": "c",
+      "v": "  FA      SOL  FA SOL"
+    },
+    {
+      "t": "l",
+      "v": "e far germogliare la terra,"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "c",
+      "v": " DO           FA"
+    },
+    {
+      "t": "l",
+      "v": "Così ogni mia Parola"
+    },
+    {
+      "t": "c",
+      "v": "     DO      SOL"
+    },
+    {
+      "t": "l",
+      "v": "non ritornerà a me"
+    },
+    {
+      "t": "c",
+      "v": " DO          FA        SOL"
+    },
+    {
+      "t": "l",
+      "v": "senza operare quanto desidero,"
+    },
+    {
+      "t": "c",
+      "v": "LA-              SOL"
+    },
+    {
+      "t": "l",
+      "v": "senza aver compiuto"
+    },
+    {
+      "t": "c",
+      "v": "SOL         FA        DO"
+    },
+    {
+      "t": "l",
+      "v": "ciò per cui l’avevo mandata,"
+    },
+    {
+      "t": "c",
+      "v": "FA       SOL   FA         SOL"
+    },
+    {
+      "t": "l",
+      "v": "ogni mia Parola, ogni mia Parola."
+    }
+  ]
+}
