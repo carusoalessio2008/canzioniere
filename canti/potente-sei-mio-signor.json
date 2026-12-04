@@ -1,0 +1,110 @@
+{
+  "id": "potente-sei-mio-signor",
+  "title": "Potente Sei Mio Signor",
+  "sub": "",
+  "category": "Comunione",
+  "categories": [
+    "Comunione"
+  ],
+  "capo": null,
+  "compactRepeats": true,
+  "key": {
+    "note": "DO",
+    "mode": "maggiore"
+  },
+  "search": "Potente Sei Mio Signor  Strofa 1  Dio di misericordia, amore che non muore,  riempi il mio cuor.  Dio che perdona sempre, Padre di tenerezza,  speranza eterna.  Ritornello  Mio Dio, muovi le montagne, potente sei, mio Signor.  So che mi salverai per sempre, Dio della salvezza.  La morte hai vinto per noi, Tu hai vinto per noi.  Strofa 2  Mi cogli come sono, non guardi ai miei errori,  riempi il mio cuor.  Ti dono la mia vita, mi arrendo a Te, Signore,  speranza eterna.  Ritornello x2  Strofa 3  La Tua luce sempre splenderà.  Gloria, noi contiamo a Gesù, il Signor.  Gloria, la Tua luce sempre splenderà.  Gloria, noi cantiamo a Gesù, il Signor.",
+  "lines": [
+    {
+      "t": "h",
+      "v": "Strofa 1"
+    },
+    {
+      "t": "l",
+      "v": "Dio di misericordia, amore che non muore,"
+    },
+    {
+      "t": "l",
+      "v": "riempi il mio cuor."
+    },
+    {
+      "t": "l",
+      "v": "Dio che perdona sempre, Padre di tenerezza,"
+    },
+    {
+      "t": "l",
+      "v": "speranza eterna."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello"
+    },
+    {
+      "t": "l",
+      "v": "Mio Dio, muovi le montagne, potente sei, mio Signor."
+    },
+    {
+      "t": "l",
+      "v": "So che mi salverai per sempre, Dio della salvezza."
+    },
+    {
+      "t": "l",
+      "v": "La morte hai vinto per noi, Tu hai vinto per noi."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Mi cogli come sono, non guardi ai miei errori,"
+    },
+    {
+      "t": "l",
+      "v": "riempi il mio cuor."
+    },
+    {
+      "t": "l",
+      "v": "Ti dono la mia vita, mi arrendo a Te, Signore,"
+    },
+    {
+      "t": "l",
+      "v": "speranza eterna."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Ritornello x2"
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 3"
+    },
+    {
+      "t": "l",
+      "v": "La Tua luce sempre splenderà."
+    },
+    {
+      "t": "l",
+      "v": "Gloria, noi contiamo a Gesù, il Signor."
+    },
+    {
+      "t": "l",
+      "v": "Gloria, la Tua luce sempre splenderà."
+    },
+    {
+      "t": "l",
+      "v": "Gloria, noi cantiamo a Gesù, il Signor."
+    }
+  ]
+}

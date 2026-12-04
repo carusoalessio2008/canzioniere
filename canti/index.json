@@ -194,7 +194,7 @@
       "Comunione"
     ],
     "file": "ascolta-il-mio-cuore.json",
-    "search": "Ascolta Il Mio Cuore  Strofa 1  Ascolta il mio cuore  rispondi al mio grido  Ti invoco nella mia povertà  custodisci i miei pensieri  Con il tuo immenso amore  rinnova in me la tua fedeltà.  Ritornello  Per te canterò, per te io vivrò  perché sei oltre i confini  Il Signore che vita mi dà  per te danzerò, con te cambierò  Il mio pianto nel canto nuovo  perché vivi in me  Sei risorto e con me resterai."
+    "search": "Ascolta Il Mio Cuore  Strofa 1  Ascolta il mio cuore  rispondi al mio grido  Ti invoco nella mia povertà  custodisci i miei pensieri  Con il tuo immenso amore  rinnova in me la tua fedeltà.  Ritornello  Per te canterò, per te io vivrò  perché sei oltre i confini  Il Signore che vita mi dà  per te danzerò, con te cambierò  Il mio pianto nel canto nuovo  perché vivi in me  Sei risorto e con me resterai.  Strofa 2  Ritorno a te mio Dio accolgo il tuo perdono  La tua misericordia è per me dal profondo della terra  Mi hai chiamato a nuova vita per sempre grazie ti renderò."
   },
   {
     "id": "astro-del-ciel",
@@ -912,20 +912,6 @@
     "search": "Pane Di Vita  Strofa 1  Pane di vita sei, spezzato per tutti noi  chi ne mangia per sempre in Te vivrà  Veniamo al Tuo Santo altare, mensa del Tuo Amore.  Come pane, vieni in mezzo a noi  Ritornello x2  Il Tuo Corpo ci sazierà, il Tuo Sangue ci salverà  perché Signor, Tu sei morto per amore  e ti offri oggi per noi.  Strofa 2  Fonte di vita sei, immensa carità.  Il Tuo Sangue ci dona l’eternità  Veniamo al Tuo Santo altare, mensa del Tuo Amore.  Come vino, vieni in mezzo a noi  Ritornello"
   },
   {
-    "id": "petente-sei-mio-signor",
-    "slug": "petente-sei-mio-signor",
-    "title": "Petente Sei Mio Signor",
-    "sub": "",
-    "author": "",
-    "cat": "Comunione",
-    "category": "Comunione",
-    "categories": [
-      "Comunione"
-    ],
-    "file": "petente-sei-mio-signor.json",
-    "search": "Petente Sei Mio Signor  Strofa 1  Dio di misericordia, amore che non muore,  riempi il mio cuor.  Dio che perdona sempre, Padre di tenerezza,  speranza eterna.  Ritornello  Mio Dio, muovi le montagne, potente sei, mio Signor.  So che mi salverai per sempre, Dio della salvezza.  La morte hai vinto per noi, Tu hai vinto per noi.  Strofa 2  Mi cogli come sono, non guardi ai miei errori,  riempi il mio cuor.  Ti dono la mia vita, mi arrendo a Te, Signore,  speranza eterna.  Ritornello x2  Strofa 3  La Tua luce sempre splenderà.  Gloria, noi contiamo a Gesù, il Signor.  Gloria, la Tua luce sempre splenderà.  Gloria, noi cantiamo a Gesù, il Signor."
-  },
-  {
     "id": "popoli-tutti",
     "slug": "popoli-tutti",
     "title": "Popoli Tutti",
@@ -938,6 +924,20 @@
     ],
     "file": "popoli-tutti.json",
     "search": "Popoli Tutti  Intro  Strofa 1  Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare  Il tuo grande amor per me  Mia roccia tu sei, pace e conforto mi dai  Con tutto il cuore e le mie forze sempre io ti ado - re - rò  Ritornello  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Strofa 2  Mio Dio, Signore, nulla è pari a te ora e per sempre, voglio lodare  Il tuo grande amor per me  Mia roccia tu sei, pace e conforto mi dai  Con tutto il cuore e le mie forze sempre io ti ado - re - rò  Ritornello  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Popoli tutti acclamate al Signore gloria e potenza cantiamo al re  Mari e monti si prostrino a te al tuo nome, o Signore  Canto di gioia per quello che fai per sempre Signore con te resterò  Non c'è promessa, non c'è fedeltà che in te  Non c'è promessa, non c'è fedeltà che in te  Non c'è promessa, non c'è fedeltà che in te"
+  },
+  {
+    "id": "potente-sei-mio-signor",
+    "slug": "potente-sei-mio-signor",
+    "title": "Potente Sei Mio Signor",
+    "sub": "",
+    "author": "",
+    "cat": "Comunione",
+    "category": "Comunione",
+    "categories": [
+      "Comunione"
+    ],
+    "file": "potente-sei-mio-signor.json",
+    "search": "Potente Sei Mio Signor  Strofa 1  Dio di misericordia, amore che non muore,  riempi il mio cuor.  Dio che perdona sempre, Padre di tenerezza,  speranza eterna.  Ritornello  Mio Dio, muovi le montagne, potente sei, mio Signor.  So che mi salverai per sempre, Dio della salvezza.  La morte hai vinto per noi, Tu hai vinto per noi.  Strofa 2  Mi cogli come sono, non guardi ai miei errori,  riempi il mio cuor.  Ti dono la mia vita, mi arrendo a Te, Signore,  speranza eterna.  Ritornello x2  Strofa 3  La Tua luce sempre splenderà.  Gloria, noi contiamo a Gesù, il Signor.  Gloria, la Tua luce sempre splenderà.  Gloria, noi cantiamo a Gesù, il Signor."
   },
   {
     "id": "quale-gioia-e-star-con-te",
@@ -1066,20 +1066,6 @@
     "search": "Santa Maria Del Cammino  Strofa 1  Mentre trascorre la vita solo tu non sei mai;  Santa Maria del cammino sempre sarà con te.  Ritornello  Vieni, o Madre, in mezzo a noi, vieni Maria quaggiù.  Cammineremo insieme a te verso la libertà.  Strofa 2  Quando qualcuno ti dice: \"Nulla mai cambierà\",  lotta per un mondo nuovo, lotta per la verità!  Ritornello"
   },
   {
-    "id": "santo-messa-come-fuoco-vivo",
-    "slug": "santo-messa-come-fuoco-vivo",
-    "title": "Santo",
-    "sub": "Messa Come Fuoco Vivo",
-    "author": "Messa Come Fuoco Vivo",
-    "cat": "Santo",
-    "category": "Santo",
-    "categories": [
-      "Santo"
-    ],
-    "file": "santo-messa-come-fuoco-vivo.json",
-    "search": "Santo  Messa Come Fuoco Vivo  Intro  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 4  Benedetto Colui che viene, nel nome del Signore  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 6  Santo,    Santo,    Santo."
-  },
-  {
     "id": "santo-gen-verde",
     "slug": "santo-gen-verde",
     "title": "Santo",
@@ -1092,6 +1078,20 @@
     ],
     "file": "santo-gen-verde.json",
     "search": "Santo  Gen Verde  Strofa 1  Santo, santo, santo.  Santo, santo, santo.  Strofa 2  Il Signore Dio dell'universo.  Il Signore Dio dell'universo.  I cieli e la terra sono pieni della tua gloria.  Strofa 3  Osanna, osanna nell'alto dei cieli.  Osanna, osanna nell'alto dei cieli.  Strofa 4  Santo, santo, santo.  Santo, santo, santo.  Strofa 5  Benedetto colui che viene nel nome del Signore.  Benedetto colui che viene nel nome del Signore.  Strofa 6  Osanna, osanna nell'alto dei cieli.  Osanna, osanna nell'alto dei cieli.  Strofa 7  Santo, santo, santo.  Santo, santo, santo."
+  },
+  {
+    "id": "santo-messa-come-fuoco-vivo",
+    "slug": "santo-messa-come-fuoco-vivo",
+    "title": "Santo",
+    "sub": "Messa Come Fuoco Vivo",
+    "author": "Messa Come Fuoco Vivo",
+    "cat": "Santo",
+    "category": "Santo",
+    "categories": [
+      "Santo"
+    ],
+    "file": "santo-messa-come-fuoco-vivo.json",
+    "search": "Santo  Messa Come Fuoco Vivo  Intro  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 1  Santo, Santo,    Santo il Signore, Dio dell’universo  Santo, Santo,    i cieli e la terra sono pieni della tua gloria  Strofa 4  Benedetto Colui che viene, nel nome del Signore  Strofa 2  Osanna nell’alto dei cieli  Osanna nell’alto dei cieli  Strofa 6  Santo,    Santo,    Santo."
   },
   {
     "id": "scusa-signore",

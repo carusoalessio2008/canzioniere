@@ -12,7 +12,7 @@
     "note": "DO",
     "mode": "maggiore"
   },
-  "search": "Ascolta Il Mio Cuore  Strofa 1  Ascolta il mio cuore  rispondi al mio grido  Ti invoco nella mia povertà  custodisci i miei pensieri  Con il tuo immenso amore  rinnova in me la tua fedeltà.  Ritornello  Per te canterò, per te io vivrò  perché sei oltre i confini  Il Signore che vita mi dà  per te danzerò, con te cambierò  Il mio pianto nel canto nuovo  perché vivi in me  Sei risorto e con me resterai.",
+  "search": "Ascolta Il Mio Cuore  Strofa 1  Ascolta il mio cuore  rispondi al mio grido  Ti invoco nella mia povertà  custodisci i miei pensieri  Con il tuo immenso amore  rinnova in me la tua fedeltà.  Ritornello  Per te canterò, per te io vivrò  perché sei oltre i confini  Il Signore che vita mi dà  per te danzerò, con te cambierò  Il mio pianto nel canto nuovo  perché vivi in me  Sei risorto e con me resterai.  Strofa 2  Ritorno a te mio Dio accolgo il tuo perdono  La tua misericordia è per me dal profondo della terra  Mi hai chiamato a nuova vita per sempre grazie ti renderò.",
   "lines": [
     {
       "t": "h",
@@ -128,6 +128,25 @@
     {
       "t": "l",
       "v": "Sei risorto e con me resterai."
+    },
+    {
+      "t": "s"
+    },
+    {
+      "t": "h",
+      "v": "Strofa 2"
+    },
+    {
+      "t": "l",
+      "v": "Ritorno a te mio Dio accolgo il tuo perdono"
+    },
+    {
+      "t": "l",
+      "v": "La tua misericordia è per me dal profondo della terra"
+    },
+    {
+      "t": "l",
+      "v": "Mi hai chiamato a nuova vita per sempre grazie ti renderò."
     }
   ]
 }
