@@ -161,7 +161,6 @@ body {
   }
 }
 
-
 /* ==========================================================================
    Lista Canti & Scalette
    ========================================================================== */
@@ -246,7 +245,6 @@ body {
 
 .song-block {
   break-inside: avoid;
-  page-break-inside: avoid;
   margin-bottom: 1.35rem;
   display: block;
   overflow-x: auto;
@@ -271,30 +269,36 @@ body {
   color: var(--text-chorus-label);
 }
 
-/* ==========================================================================
-   Modalità 2 Colonne (Automatica se il canto è lungo, oppure manuale) e Libro
-   ========================================================================== */
-@media (min-width: 768px) {
-  .two-columns #song-content-wrapper,
-  .mode-book #song-content-wrapper {
-    max-width: 1180px;
-  }
-
-  .two-columns .song-text,
-  .mode-book .song-text {
-    column-count: 2;
-    column-gap: 3rem;
-    column-rule: 1px solid var(--border-color);
-  }
+/* Modalità Proiettore / Libro (Senza Accordi, Due Colonne su Desktop) */
+.mode-book .song-scroll-container {
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 4rem;
 }
 
-.two-columns .song-block,
-.mode-book .song-block {
-  margin-bottom: 1.25rem;
+.mode-book .song-text {
+  column-count: 1;
+  column-gap: 3.5rem;
+  column-rule: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 1050px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .mode-book .song-text {
+    column-count: 2;
+  }
 }
 
 .mode-book .chord-line {
   display: none !important;
+}
+.mode-book .song-block {
+  margin-bottom: 1.25rem;
+  break-inside: avoid;
+  overflow-x: visible;
 }
 .mode-book .lyric-line {
   white-space: pre-wrap;
