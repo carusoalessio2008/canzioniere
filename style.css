@@ -1,327 +1,203 @@
-/* ==========================================================================
-   Canzoniere Sant'Osvaldo e San Paolo - Theme & Layout
-   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap');
 
 :root {
   --bg-app: #f8fafc;
   --bg-surface: #ffffff;
   --bg-subtle: #f1f5f9;
-  --bg-hover: #e2e8f0;
-  --bg-header-brand: #0f172a;
-  --bg-active-item: #eff6ff;
-  --bg-setlist-banner: #eff6ff;
-
+  --border-color: #e2e8f0;
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-muted: #94a3b8;
-  --text-chord: #1d4ed8;
-  --text-chorus-label: #2563eb;
+  --text-chord: #2563eb;
+  --accent-primary: #2563eb;
+  --accent-hover: #1d4ed8;
+  --chorus-bg: rgba(37, 99, 235, 0.06);
+  --chorus-border: #3b82f6;
 
-  --border-color: #e2e8f0;
-  --border-subtle: #f1f5f9;
-  --border-active: #2563eb;
-  --border-chorus: #bfdbfe;
-
-  --btn-primary-bg: #0f172a;
-  --btn-primary-text: #ffffff;
-  --btn-primary-hover: #1e293b;
-
-  --shadow-soft: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
-  --sidebar-width: 20rem; /* 320px */
+  /* Variabili dinamiche regolate da fitSongToScreen() */
+  --block-gap: 1.15rem;
+  --chord-top-gap: 0.32em;
+  --lyric-line-height: 1.3;
 }
 
 html.dark {
-  --bg-app: #090d16;
-  --bg-surface: #111827;
-  --bg-subtle: #1e293b;
-  --bg-hover: #334155;
-  --bg-header-brand: #060911;
-  --bg-active-item: rgba(59, 130, 246, 0.14);
-  --bg-setlist-banner: rgba(30, 58, 138, 0.25);
-
-  --text-primary: #f1f5f9;
+  --bg-app: #0f172a;
+  --bg-surface: #1e293b;
+  --bg-subtle: #334155;
+  --border-color: #334155;
+  --text-primary: #f8fafc;
   --text-secondary: #cbd5e1;
   --text-muted: #64748b;
-  --text-chord: #60a5fa;
-  --text-chorus-label: #60a5fa;
-
-  --border-color: #1e293b;
-  --border-subtle: #1e293b;
-  --border-active: #3b82f6;
-  --border-chorus: #1d4ed8;
-
-  --btn-primary-bg: #2563eb;
-  --btn-primary-text: #ffffff;
-  --btn-primary-hover: #1d4ed8;
-
-  --shadow-soft: 0 4px 24px -2px rgba(0, 0, 0, 0.45);
+  --text-chord: #38bdf8;
+  --accent-primary: #3b82f6;
+  --accent-hover: #60a5fa;
+  --chorus-bg: rgba(56, 189, 248, 0.08);
+  --chorus-border: #38bdf8;
 }
 
-/* Base */
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-app);
   color: var(--text-primary);
-  transition: background-color 0.25s ease, color 0.25s ease;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Classi Utility collegate alle variabili tema */
+.theme-app-bg { background-color: var(--bg-app); }
+.theme-surface { background-color: var(--bg-surface); }
+.theme-subtle { background-color: var(--bg-subtle); }
+.theme-border { border-color: var(--border-color); }
+.theme-text-primary { color: var(--text-primary); }
+.theme-text-secondary { color: var(--text-secondary); }
+.theme-text-muted { color: var(--text-muted); }
+
+.theme-btn-primary {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+.theme-btn-primary:hover {
+  background-color: var(--accent-hover);
 }
 
 .font-mono-chord {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* Superfici e Bordi Tematizzati */
-.theme-surface {
-  background-color: var(--bg-surface);
-  color: var(--text-primary);
-  transition: background-color 0.25s ease, border-color 0.25s ease;
+/* Scrollbar sottile */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
 }
 
-.theme-subtle {
-  background-color: var(--bg-subtle);
-  color: var(--text-primary);
+/* Sidebar responsiva */
+#sidebar {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.theme-border {
-  border-color: var(--border-color);
-}
-
-.theme-border-subtle {
-  border-color: var(--border-subtle);
-}
-
-.theme-text-secondary {
-  color: var(--text-secondary);
-}
-
-.theme-text-muted {
-  color: var(--text-muted);
-}
-
-.theme-btn-primary {
-  background-color: var(--btn-primary-bg);
-  color: var(--btn-primary-text);
-}
-.theme-btn-primary:hover {
-  background-color: var(--btn-primary-hover);
-}
-
-.theme-btn-icon {
-  color: var(--text-secondary);
-  background-color: transparent;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-.theme-btn-icon:hover {
-  background-color: var(--bg-subtle);
-  color: var(--text-primary);
-}
-
-/* ==========================================================================
-   Sidebar Collassabile (Mobile + Desktop)
-   ========================================================================== */
-.app-sidebar {
-  width: var(--sidebar-width);
-  background-color: var(--bg-surface);
-  border-right: 1px solid var(--border-color);
-  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s ease;
-}
-
-.app-main {
-  background-color: var(--bg-surface);
-  transition: padding-left 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s ease;
-}
-
-/* Desktop: aperta di default, richiudibile con classe .sidebar-collapsed sul body */
 @media (min-width: 768px) {
-  .app-sidebar {
-    transform: translateX(0);
-  }
-  .app-main {
-    padding-left: var(--sidebar-width);
-  }
-
-  body.sidebar-collapsed .app-sidebar {
-    transform: translateX(-100%);
-  }
-  body.sidebar-collapsed .app-main {
-    padding-left: 0;
+  body.sidebar-collapsed #sidebar {
+    margin-left: -320px;
   }
 }
 
-/* Mobile: chiusa di default, apribile con classe .sidebar-open-mobile sul body */
 @media (max-width: 767px) {
-  .app-sidebar {
+  #sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 40;
     transform: translateX(-100%);
   }
-  .app-main {
-    padding-left: 0;
-  }
-
-  body.sidebar-open-mobile .app-sidebar {
+  body.sidebar-open-mobile #sidebar {
     transform: translateX(0);
   }
 }
 
-/* ==========================================================================
-   Lista Canti & Scalette
-   ========================================================================== */
+/* Elementi lista canti e scalette */
 .song-list-item {
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-color);
   transition: background-color 0.15s ease;
 }
 .song-list-item:hover {
-  background-color: var(--bg-subtle);
+  background-color: rgba(148, 163, 184, 0.1);
 }
 .song-list-item.is-active {
-  background-color: var(--bg-active-item);
-  border-left: 4px solid var(--border-active);
+  background-color: rgba(59, 130, 246, 0.14);
+  border-left: 3px solid var(--accent-primary);
 }
 
 .setlist-card {
-  background-color: var(--bg-surface);
+  background-color: var(--bg-subtle);
   border: 1px solid var(--border-color);
-  box-shadow: var(--shadow-soft);
-  transition: border-color 0.15s ease, transform 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 .setlist-card:hover {
-  border-color: var(--border-active);
+  border-color: var(--accent-primary);
 }
 
-/* Input di ricerca e scalette */
-.theme-input {
-  background-color: var(--bg-subtle);
-  color: var(--text-primary);
-  border: 1px solid transparent;
-  transition: all 0.2s ease;
-}
-.theme-input::placeholder {
-  color: var(--text-muted);
-}
-.theme-input:focus {
-  background-color: var(--bg-surface);
-  border-color: var(--border-active);
-  outline: none;
-}
-
-/* ==========================================================================
-   Visualizzazione Canto, Accordi e Modalità Libro
-   ========================================================================== */
-#view-song {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  overflow: hidden;
-}
-#view-song.hidden {
-  display: none !important;
-}
-
-.song-scroll-container {
-  flex-grow: 1;
-  overflow-y: auto;
-  padding: 1.75rem 1.5rem 6rem 1.5rem;
-}
-
-.song-text {
-  line-height: 1.6;
+/* Formattazione Canti: Accordi sopra il testo */
+.song-line {
+  display: block;
+  margin-bottom: 0;
 }
 
 .chord-line {
   color: var(--text-chord);
   font-weight: 700;
-  min-height: 1.25em;
+  min-height: 1.15em;
   white-space: pre;
-  line-height: 1.1;
-  margin-top: 0.4em;
-  margin-bottom: 0.1em;
+  line-height: 1.05;
+  margin-top: var(--chord-top-gap);
+  margin-bottom: 0.08em;
 }
 
 .lyric-line {
   color: var(--text-primary);
-  min-height: 1.25em;
-  white-space: pre;
-  line-height: 1.35;
-  margin-bottom: 0.1em;
+  min-height: 1.15em;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: var(--lyric-line-height);
+  margin-bottom: 0.05em;
 }
 
+/* Blocchi strofa / ritornello */
 .song-block {
   break-inside: avoid;
   page-break-inside: avoid;
-  margin-bottom: 1.35rem;
+  margin-bottom: var(--block-gap);
   display: block;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
 
 .song-block.is-chorus {
+  border-left: 3px solid var(--chorus-border);
   padding-left: 0.85rem;
-  border-left: 3px solid var(--border-chorus);
-}
-
-/* Toglie la striscia laterale e l'indentazione se il ritornello contiene solo il titolo */
-.song-block.is-chorus:has(> .section-label:only-child) {
-  padding-left: 0;
-  border-left: none;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+  background-color: var(--chorus-bg);
+  border-radius: 0 0.5rem 0.5rem 0;
 }
 
 .section-label {
   color: var(--text-muted);
 }
 .section-label.is-chorus {
-  color: var(--text-chorus-label);
+  color: var(--text-chord);
 }
 
-/* ==========================================================================
-   Modalità 2 Colonne (Automatica se il canto è lungo, oppure manuale) e Libro
-   ========================================================================== */
-@media (min-width: 768px) {
-  .two-columns #song-content-wrapper,
-  .mode-book #song-content-wrapper {
-    max-width: 1180px;
-  }
-
-  .two-columns .song-text,
-  .mode-book .song-text {
-    column-count: 2;
-    column-gap: 3rem;
-    column-rule: 1px solid var(--border-color);
-  }
-}
-
-.two-columns .song-block,
-.mode-book .song-block {
-  margin-bottom: 1.25rem;
-}
-
+/* Modalità Libro (nasconde accordi) */
 .mode-book .chord-line {
   display: none !important;
 }
 .mode-book .lyric-line {
-  white-space: pre-wrap;
-  line-height: 1.55;
-  margin-bottom: 0.25rem;
-}
-.mode-book .section-label {
-  margin-top: 0.2rem;
-  margin-bottom: 0.25rem;
-  font-size: 0.8em;
+  margin-bottom: 0.25em;
 }
 
-/* Ottimizzazione Mobile (Smartphone) */
-@media (max-width: 640px) {
-  .song-scroll-container {
-    padding: 1.15rem 0.85rem 5rem 0.85rem;
-  }
-
-  .song-block.is-chorus {
-    padding-left: 0.6rem;
-  }
-
-  .song-text {
-    font-size: 0.88rem;
+/* Modalità 2 Colonne su Tablet / Desktop */
+@media (min-width: 768px) {
+  .two-columns #song-body {
+    column-count: 2;
+    column-gap: 2.25rem;
+    column-rule: 1px solid var(--border-color);
   }
 }
 
-/* Utility */
+/* Nasconde scrollbar barra categorie */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -330,7 +206,26 @@ body {
   scrollbar-width: none;
 }
 
-#toast-container {
-  pointer-events: none;
-  z-index: 9999;
+/* Stampa / PDF */
+@media print {
+  #sidebar, #song-toolbar, #mobile-header, #setlist-nav-bar {
+    display: none !important;
+  }
+  body, #main-content, #song-scroll-container {
+    background: #ffffff !important;
+    color: #000000 !important;
+    overflow: visible !important;
+    height: auto !important;
+    position: static !important;
+  }
+  .chord-line {
+    color: #000000 !important;
+  }
+  .lyric-line {
+    color: #000000 !important;
+  }
+  .song-block.is-chorus {
+    background: transparent !important;
+    border-left: 2px solid #000000 !important;
+  }
 }

@@ -1,6 +1,6 @@
 /**
  * Canzoniere Sant'Osvaldo e San Paolo - Core Logic
- * - Funzionamento 100% offline con pre-download automatico di tutti i canti in background
+ * - Funzionamento 100% offline con doppia persistenza (localStorage + Service Worker Cache API)
  * - Adattamento automatico (Fit-to-Screen) con 2 colonne + spaziatura dinamica per suonare live senza scroll
  * - Auto-Scroll mani libere con velocità regolabile per canti lunghissimi
  * - Trasposizione accordi (ignora indicazioni tra virgolette "...")
@@ -8,8 +8,8 @@
  */
 
 const STORAGE_KEYS = {
-  INDEX: 'canzoniere_sosp_index_v2',
-  SONG_PREFIX: 'canzoniere_sosp_song_v2_',
+  INDEX: 'canzoniere_sosp_index_v3',
+  SONG_PREFIX: 'canzoniere_sosp_song_v3_',
   SETLISTS: 'canzoniere_sosp_setlists_v1',
   DELETED_SETLISTS: 'canzoniere_sosp_deleted_v1',
   THEME: 'canzoniere_sosp_theme'
@@ -69,6 +69,7 @@ const ENG_TO_IT_TITLE = {
 };
 
 document.addEventListener('DOMContentLoaded', async () => {
+  cleanupLegacyStorage();
   initTheme();
   filterCategory('all');
   updateOfflineBadge();
@@ -121,6 +122,35 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 });
 
+/* --- PULIZIA VECCHIE CHIAVI STORAGE (EVITA QUOTA EXCEEDED SU IPAD) --- */
+
+function cleanupLegacyStorage() {
+  try {
+    Object.keys(localStorage).forEach(k => {
+      if (
+        k.startsWith('canzoniere_sosp_song_v1_') ||
+        k.startsWith('canzoniere_sosp_song_v2_') ||
+        k === 'canzoniere_sosp_index_v1' ||
+        k === 'canzoniere_sosp_index_v2'
+      ) {
+        localStorage.removeItem(k);
+      }
+    });
+  } catch (e) {
+    console.warn("Errore pulizia storage:", e);
+  }
+}
+
+function safeSetLocalStorage(key, value) {
+  try {
+    localStorage.setItem(key, value);
+    return true;
+  } catch (e) {
+    console.warn("Memoria localStorage piena, uso fallback Cache API:", e);
+    return false;
+  }
+}
+
 /* --- TEMA GIORNO / NOTTE --- */
 
 function initTheme() {
@@ -130,7 +160,7 @@ function initTheme() {
 
 function toggleTheme() {
   const isDark = document.documentElement.classList.toggle('dark');
-  localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
+  safeSetLocalStorage(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
   updateThemeButtonUI(isDark);
   filterCategory(state.currentCategory);
   switchSidebarTab(document.getElementById('panel-songs').classList.contains('hidden') ? 'setlists' : 'songs');
@@ -162,16 +192,9 @@ async function loadSongsIndex() {
     filterSongs();
   }
 
-  if (!navigator.onLine) {
-    updateOfflineBadge();
-    if (!cached) {
-      document.getElementById('song-list').innerHTML = `<div class="p-4 text-center text-red-500 text-xs">Nessuna connessione e nessun dato salvato in locale. Apri l'app almeno una volta online.</div>`;
-    }
-    return;
-  }
-
   try {
-    const res = await fetch('canti/index.json?t=' + Date.now());
+    const fetchUrl = navigator.onLine ? `canti/index.json?t=${Date.now()}` : 'canti/index.json';
+    const res = await fetch(fetchUrl);
     if (!res.ok) throw new Error("Errore fetch index");
     let freshData = await res.json();
 
@@ -191,19 +214,22 @@ async function loadSongsIndex() {
 
     const indexChanged = JSON.stringify(freshData) !== cached;
     state.songsIndex = freshData;
-    localStorage.setItem(STORAGE_KEYS.INDEX, JSON.stringify(freshData));
+    safeSetLocalStorage(STORAGE_KEYS.INDEX, JSON.stringify(freshData));
     filterSongs();
 
-    if (indexChanged && cached) {
-      showToast("Elenco canti aggiornato");
+    if (navigator.onLine) {
+      if (indexChanged && cached) {
+        showToast("Elenco canti aggiornato");
+      }
+      await prefetchAllSongsForOffline(freshData, indexChanged);
+    } else {
+      updateOfflineBadge();
     }
-
-    await prefetchAllSongsForOffline(freshData, indexChanged);
   } catch (err) {
     console.warn("Modalità offline per indice:", err);
     updateOfflineBadge();
     if (!cached) {
-      document.getElementById('song-list').innerHTML = `<div class="p-4 text-center text-red-500 text-xs">Impossibile caricare canti/index.json. Verifica la connessione al primo avvio.</div>`;
+      document.getElementById('song-list').innerHTML = `<div class="p-4 text-center text-red-500 text-xs">Nessuna connessione e nessun dato salvato in locale. Apri l'app almeno una volta online.</div>`;
     }
   }
 }
@@ -223,7 +249,7 @@ async function prefetchAllSongsForOffline(songsList, forceRefresh = false) {
 
   const statusEl = document.getElementById('connection-status');
   let downloaded = 0;
-  const batchSize = 8;
+  const batchSize = 6;
 
   for (let i = 0; i < missing.length; i += batchSize) {
     if (!navigator.onLine) break;
@@ -231,10 +257,11 @@ async function prefetchAllSongsForOffline(songsList, forceRefresh = false) {
     await Promise.all(
       batch.map(async (song) => {
         try {
-          const res = await fetch(`canti/${song.file}?t=${Date.now()}`);
+          // Chiamata pulita senza query string per coerenza con la Cache API del Service Worker
+          const res = await fetch(`canti/${song.file}`, { cache: 'reload' });
           if (res.ok) {
             const data = await res.json();
-            localStorage.setItem(STORAGE_KEYS.SONG_PREFIX + song.slug, JSON.stringify(data));
+            safeSetLocalStorage(STORAGE_KEYS.SONG_PREFIX + song.slug, JSON.stringify(data));
             downloaded++;
           }
         } catch (e) {
@@ -347,23 +374,30 @@ async function loadSong(meta) {
   const cacheKey = STORAGE_KEYS.SONG_PREFIX + meta.slug;
   let songData = null;
 
+  // 1. Legge subito da localStorage se presente
   const cached = localStorage.getItem(cacheKey);
-  if (cached) songData = JSON.parse(cached);
-
-  if (navigator.onLine) {
+  if (cached) {
     try {
-      const res = await fetch(`canti/${meta.file}?t=${Date.now()}`);
-      if (res.ok) {
-        songData = await res.json();
-        localStorage.setItem(cacheKey, JSON.stringify(songData));
-      }
+      songData = JSON.parse(cached);
     } catch (e) {
-      console.log("Uso versione offline per", meta.slug);
+      localStorage.removeItem(cacheKey);
     }
   }
 
+  // 2. Se online aggiorna; se offline e non in localStorage, legge dalla Cache API del Service Worker
+  try {
+    const url = navigator.onLine ? `canti/${meta.file}?t=${Date.now()}` : `canti/${meta.file}`;
+    const res = await fetch(url);
+    if (res.ok) {
+      songData = await res.json();
+      safeSetLocalStorage(cacheKey, JSON.stringify(songData));
+    }
+  } catch (e) {
+    console.log("Uso versione offline per", meta.slug);
+  }
+
   if (!songData) {
-    showToast("Canto non disponibile offline", "error");
+    showToast("Canto non disponibile offline. Collegati a internet 5 secondi per salvarlo.", "error");
     return;
   }
 
@@ -757,7 +791,7 @@ function markSetlistAsDeletedLocally(id) {
   const deleted = getDeletedSetlistIds();
   if (!deleted.includes(id)) {
     deleted.push(id);
-    localStorage.setItem(STORAGE_KEYS.DELETED_SETLISTS, JSON.stringify(deleted));
+    safeSetLocalStorage(STORAGE_KEYS.DELETED_SETLISTS, JSON.stringify(deleted));
   }
 }
 
@@ -781,7 +815,7 @@ function loadLocalSetlists() {
 }
 
 function saveLocalSetlists() {
-  localStorage.setItem(STORAGE_KEYS.SETLISTS, JSON.stringify(state.setlists));
+  safeSetLocalStorage(STORAGE_KEYS.SETLISTS, JSON.stringify(state.setlists));
   updateSetlistBadge();
 }
 
