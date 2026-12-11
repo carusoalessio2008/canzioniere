@@ -222,6 +222,12 @@
               <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
               <span class="hidden sm:inline">Segnala</span>
             </button>
+
+            <!-- Toggle 1 / 2 Colonne (Tablet / Desktop) -->
+            <button id="btn-columns" onclick="toggleColumns()" class="hidden md:flex theme-btn-icon items-center gap-1.5 px-2.5 py-1.5 rounded-lg border theme-border text-xs font-semibold" title="Dividi il canto su 2 colonne">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 4v16M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6z"/></svg>
+              <span id="label-columns">2 Col</span>
+            </button>
             
             <!-- Modalità Accordi / Libro -->
             <button id="btn-view-mode" onclick="toggleViewMode()" class="theme-btn-icon flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg border theme-border text-xs font-semibold" title="Nascondi accordi e impagina su 2 colonne">

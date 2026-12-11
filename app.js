@@ -2,6 +2,7 @@
  * Canzoniere Sant'Osvaldo e San Paolo - Core Logic
  * Supporta formato "sections" e "lines" (t: h/c/l/s), accordi minori con "-",
  * ignora qualsiasi indicazione racchiusa tra virgolette "..." durante la trasposizione,
+ * impagina automaticamente su 2 colonne su tablet/desktop quando il canto supera lo schermo,
  * e gestisce segnalazioni errori su Firestore.
  */
 
@@ -22,6 +23,8 @@ let state = {
   transpose: 0,
   fontSize: 16,
   viewMode: 'chords',
+  twoColumns: false,
+  manualColumnsOverride: null,
   setlists: {},
   activeSetlistId: null,
   activeSetlistIndex: -1
@@ -86,6 +89,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     state.searchQuery = e.target.value;
     document.getElementById('clear-search').classList.toggle('hidden', !state.searchQuery);
     filterSongs();
+  });
+
+  window.addEventListener('resize', () => {
+    if (state.currentSong && state.manualColumnsOverride === null) {
+      autoFitColumns();
+    }
   });
 
   if (window.fb) {
@@ -277,6 +286,7 @@ async function loadSong(meta) {
     author: (normalizedData.author || normalizedData.sub || meta.author || '').trim()
   };
   state.transpose = 0;
+  state.manualColumnsOverride = null;
   
   const url = new URL(window.location);
   url.searchParams.set('canto', meta.slug);
@@ -345,7 +355,7 @@ function normalizeSongFormat(data) {
   return { ...data, sections };
 }
 
-/* --- VISUALIZZAZIONE E TRASPOSIZIONE --- */
+/* --- VISUALIZZAZIONE, COLONNE AUTOMATICHE E TRASPOSIZIONE --- */
 
 function renderSongView() {
   document.getElementById('view-welcome').classList.add('hidden');
@@ -406,6 +416,46 @@ function renderSongBody() {
   }).join('');
 
   container.innerHTML = html;
+
+  if (state.manualColumnsOverride === null) {
+    requestAnimationFrame(autoFitColumns);
+  }
+}
+
+function applyColumnsState(enabled) {
+  state.twoColumns = enabled;
+  const container = document.getElementById('view-song');
+  const btn = document.getElementById('btn-columns');
+  const label = document.getElementById('label-columns');
+
+  container.classList.toggle('two-columns', enabled);
+  if (btn && label) {
+    btn.classList.toggle('theme-btn-primary', enabled);
+    label.innerText = enabled ? '1 Col' : '2 Col';
+  }
+}
+
+function autoFitColumns() {
+  if (window.innerWidth < 768) {
+    applyColumnsState(false);
+    return;
+  }
+
+  const scrollBox = document.getElementById('song-scroll-container');
+  if (!scrollBox) return;
+
+  // Misura prima su 1 colonna per capire se il canto supera l'altezza visibile
+  applyColumnsState(false);
+  const overflows = scrollBox.scrollHeight > scrollBox.clientHeight + 24;
+  if (overflows) {
+    applyColumnsState(true);
+  }
+}
+
+function toggleColumns() {
+  const next = !state.twoColumns;
+  state.manualColumnsOverride = next;
+  applyColumnsState(next);
 }
 
 function transpose(delta) {
@@ -477,6 +527,9 @@ function transposeNote(note, semitones, useFlats = false) {
 function changeFontSize(delta) {
   state.fontSize = Math.max(12, Math.min(28, state.fontSize + delta));
   document.getElementById('song-body').style.fontSize = `${state.fontSize}px`;
+  if (state.manualColumnsOverride === null) {
+    requestAnimationFrame(autoFitColumns);
+  }
 }
 
 function toggleViewMode() {
@@ -498,6 +551,9 @@ function toggleViewMode() {
     btnLabel.innerText = 'Accordi';
     iconChords.classList.remove('hidden');
     iconBook.classList.add('hidden');
+    if (state.manualColumnsOverride === null) {
+      requestAnimationFrame(autoFitColumns);
+    }
   }
 }
 
@@ -974,6 +1030,9 @@ function toggleSidebar() {
     bd.classList.toggle('hidden', !isOpen);
   } else {
     document.body.classList.toggle('sidebar-collapsed');
+    if (state.currentSong && state.manualColumnsOverride === null) {
+      setTimeout(autoFitColumns, 320);
+    }
   }
 }
 
