@@ -28,7 +28,7 @@
 
   --shadow-soft: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
   --sidebar-width: 20rem; /* 320px */
-  --safe-top: max(env(safe-area-inset-top), 24px);
+  --safe-top: max(env(safe-area-inset-top), 40px);
 }
 
 html.dark {
