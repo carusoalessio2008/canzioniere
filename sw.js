@@ -1,4 +1,4 @@
-const CACHE_NAME = 'canzoniere-sosp-v4';
+const CACHE_NAME = 'canzoniere-sosp-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -28,31 +28,28 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Ignora richieste POST o chiamate API Firebase
+  // Ignora richieste POST o chiamate API Firebase (gestite tramite localStorage)
   if (event.request.method !== 'GET' || url.hostname.includes('firestore.googleapis.com')) {
     return;
   }
 
-  // File locali e canti JSON: normalizza la chiave di cache rimuovendo ?t=...
+  // Strategia Network-First con fallback immediato su Cache per file locali e canti
   if (url.origin === self.location.origin) {
-    const cleanUrl = new URL(url.origin + url.pathname);
-    const cacheKeyRequest = new Request(cleanUrl.toString());
-
     event.respondWith(
       fetch(event.request)
         .then((response) => {
           if (response && response.status === 200) {
             const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(cacheKeyRequest, clone));
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
           }
           return response;
         })
-        .catch(() => caches.match(cacheKeyRequest, { ignoreSearch: true }))
+        .catch(() => caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }
 
-  // Risorse esterne (Tailwind CDN, Google Fonts): Cache-First
+  // Strategia Cache-First per risorse esterne (Tailwind CDN, Google Fonts)
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
