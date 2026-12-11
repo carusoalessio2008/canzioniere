@@ -1,13 +1,14 @@
 /**
  * Canzoniere Sant'Osvaldo e San Paolo - Core Logic
- * Supporta formato "sections" e "lines" (t: h/c/l/s), accordi minori con "-",
- * ignora qualsiasi indicazione racchiusa tra virgolette "..." durante la trasposizione,
- * e gestisce segnalazioni errori su Firestore.
+ * - Aggiornamento automatico offline (localStorage + Cache API Service Worker)
+ * - Divisione automatica su 2 colonne su tablet/desktop senza pulsanti extra
+ * - Trasposizione accordi (ignora indicazioni tra virgolette "...")
+ * - Gestione scalette e segnalazione errori su Firestore
  */
 
 const STORAGE_KEYS = {
-  INDEX: 'canzoniere_sosp_index_v2',
-  SONG_PREFIX: 'canzoniere_sosp_song_v2_',
+  INDEX: 'canzoniere_sosp_index_v3',
+  SONG_PREFIX: 'canzoniere_sosp_song_v3_',
   SETLISTS: 'canzoniere_sosp_setlists_v1',
   DELETED_SETLISTS: 'canzoniere_sosp_deleted_v1',
   THEME: 'canzoniere_sosp_theme'
@@ -61,8 +62,10 @@ const ENG_TO_IT_TITLE = {
 };
 
 document.addEventListener('DOMContentLoaded', async () => {
+  cleanupLegacyStorage();
   initTheme();
   filterCategory('all');
+  updateStatusBadge();
 
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(err => console.log('SW:', err));
@@ -88,12 +91,51 @@ document.addEventListener('DOMContentLoaded', async () => {
     filterSongs();
   });
 
+  window.addEventListener('online', () => {
+    updateStatusBadge();
+    loadSongsIndex();
+    if (window.fb) initFirebaseSync();
+  });
+
+  window.addEventListener('offline', () => {
+    updateStatusBadge();
+    showToast("Sei offline: tutti i canti salvati sono pronti");
+  });
+
   if (window.fb) {
     initFirebaseSync();
   } else {
     window.addEventListener('firebase-ready', initFirebaseSync, { once: true });
   }
 });
+
+/* --- PULIZIA E SALVATAGGIO SICURO --- */
+
+function cleanupLegacyStorage() {
+  try {
+    Object.keys(localStorage).forEach(k => {
+      if (
+        k.startsWith('canzoniere_sosp_song_v1_') ||
+        k.startsWith('canzoniere_sosp_song_v2_') ||
+        k === 'canzoniere_sosp_index_v1' ||
+        k === 'canzoniere_sosp_index_v2'
+      ) {
+        localStorage.removeItem(k);
+      }
+    });
+  } catch (e) {
+    console.warn("Errore pulizia storage:", e);
+  }
+}
+
+function safeSetLocalStorage(key, value) {
+  try {
+    localStorage.setItem(key, value);
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
 
 /* --- TEMA GIORNO / NOTTE --- */
 
@@ -104,7 +146,7 @@ function initTheme() {
 
 function toggleTheme() {
   const isDark = document.documentElement.classList.toggle('dark');
-  localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
+  safeSetLocalStorage(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
   updateThemeButtonUI(isDark);
   filterCategory(state.currentCategory);
   switchSidebarTab(document.getElementById('panel-songs').classList.contains('hidden') ? 'setlists' : 'songs');
@@ -127,7 +169,7 @@ function updateThemeButtonUI(isDark) {
   }
 }
 
-/* --- GESTIONE INDICE E CANTI --- */
+/* --- GESTIONE INDICE, CANTI E AGGIORNAMENTO OFFLINE --- */
 
 async function loadSongsIndex() {
   const cached = localStorage.getItem(STORAGE_KEYS.INDEX);
@@ -137,7 +179,8 @@ async function loadSongsIndex() {
   }
 
   try {
-    const res = await fetch('canti/index.json?t=' + Date.now());
+    const fetchUrl = navigator.onLine ? `canti/index.json?t=${Date.now()}` : 'canti/index.json';
+    const res = await fetch(fetchUrl);
     if (!res.ok) throw new Error("Errore fetch index");
     let freshData = await res.json();
 
@@ -155,17 +198,81 @@ async function loadSongsIndex() {
 
     freshData.sort((a, b) => a.title.localeCompare(b.title));
 
-    if (JSON.stringify(freshData) !== cached) {
-      state.songsIndex = freshData;
-      localStorage.setItem(STORAGE_KEYS.INDEX, JSON.stringify(freshData));
-      filterSongs();
-      if (cached) showToast("Elenco canti aggiornato");
+    const indexChanged = JSON.stringify(freshData) !== cached;
+    state.songsIndex = freshData;
+    safeSetLocalStorage(STORAGE_KEYS.INDEX, JSON.stringify(freshData));
+    filterSongs();
+
+    if (navigator.onLine) {
+      if (indexChanged && cached) showToast("Elenco canti aggiornato");
+      await prefetchAllSongsForOffline(freshData, indexChanged);
+    } else {
+      updateStatusBadge();
     }
   } catch (err) {
     console.warn("Modalità offline per indice:", err);
+    updateStatusBadge();
     if (!cached) {
-      document.getElementById('song-list').innerHTML = `<div class="p-4 text-center text-red-500 text-xs">Impossibile caricare canti/index.json. Verifica che il file esista.</div>`;
+      document.getElementById('song-list').innerHTML = `<div class="p-4 text-center text-red-500 text-xs">Impossibile caricare canti/index.json. Apri l'app online almeno una volta.</div>`;
     }
+  }
+}
+
+async function prefetchAllSongsForOffline(songsList, forceRefresh = false) {
+  if (!navigator.onLine) return;
+
+  const missing = songsList.filter(song => {
+    const cacheKey = STORAGE_KEYS.SONG_PREFIX + song.slug;
+    return forceRefresh || !localStorage.getItem(cacheKey);
+  });
+
+  if (missing.length === 0) {
+    updateStatusBadge();
+    return;
+  }
+
+  const statusEl = document.getElementById('connection-status');
+  let downloaded = 0;
+  const batchSize = 6;
+
+  for (let i = 0; i < missing.length; i += batchSize) {
+    if (!navigator.onLine) break;
+    const batch = missing.slice(i, i + batchSize);
+    await Promise.all(
+      batch.map(async (song) => {
+        try {
+          const res = await fetch(`canti/${song.file}`, { cache: 'reload' });
+          if (res.ok) {
+            const data = await res.json();
+            safeSetLocalStorage(STORAGE_KEYS.SONG_PREFIX + song.slug, JSON.stringify(data));
+            downloaded++;
+          }
+        } catch (e) {
+          // Ignora singoli errori di rete
+        }
+      })
+    );
+    if (statusEl) {
+      statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span> Scarico offline (${downloaded}/${missing.length})...`;
+    }
+  }
+
+  updateStatusBadge();
+  if (downloaded > 0) {
+    showToast(`${downloaded} canti salvati per l'uso offline`);
+  }
+}
+
+function updateStatusBadge() {
+  const statusEl = document.getElementById('connection-status');
+  if (!statusEl) return;
+
+  if (!navigator.onLine) {
+    statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span> Offline Pronto`;
+  } else if (window.fb) {
+    statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> Cloud & Offline`;
+  } else {
+    statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> Offline Pronto`;
   }
 }
 
@@ -250,20 +357,27 @@ async function loadSong(meta) {
   let songData = null;
 
   const cached = localStorage.getItem(cacheKey);
-  if (cached) songData = JSON.parse(cached);
+  if (cached) {
+    try {
+      songData = JSON.parse(cached);
+    } catch (e) {
+      localStorage.removeItem(cacheKey);
+    }
+  }
 
   try {
-    const res = await fetch(`canti/${meta.file}?t=${Date.now()}`);
+    const url = navigator.onLine ? `canti/${meta.file}?t=${Date.now()}` : `canti/${meta.file}`;
+    const res = await fetch(url);
     if (res.ok) {
       songData = await res.json();
-      localStorage.setItem(cacheKey, JSON.stringify(songData));
+      safeSetLocalStorage(cacheKey, JSON.stringify(songData));
     }
   } catch (e) {
     console.log("Uso versione offline per", meta.slug);
   }
 
   if (!songData) {
-    showToast("Errore: canto non trovato in canti/" + meta.file, "error");
+    showToast("Canto non disponibile offline: collegati 5 secondi per scaricarlo", "error");
     return;
   }
 
@@ -378,6 +492,10 @@ function renderSongBody() {
     container.innerHTML = '';
     return;
   }
+
+  // Divide automaticamente su 2 colonne su tablet/desktop quando il canto ha più di 1 blocco
+  const hasMultipleBlocks = state.currentSong.sections.length > 1;
+  container.classList.toggle('auto-two-cols', hasMultipleBlocks);
 
   const html = state.currentSong.sections.map(sec => {
     const isChorus = sec.type === 'ritornello' || sec.label?.toLowerCase().includes('rit');
@@ -515,7 +633,7 @@ function markSetlistAsDeletedLocally(id) {
   const deleted = getDeletedSetlistIds();
   if (!deleted.includes(id)) {
     deleted.push(id);
-    localStorage.setItem(STORAGE_KEYS.DELETED_SETLISTS, JSON.stringify(deleted));
+    safeSetLocalStorage(STORAGE_KEYS.DELETED_SETLISTS, JSON.stringify(deleted));
   }
 }
 
@@ -539,7 +657,7 @@ function loadLocalSetlists() {
 }
 
 function saveLocalSetlists() {
-  localStorage.setItem(STORAGE_KEYS.SETLISTS, JSON.stringify(state.setlists));
+  safeSetLocalStorage(STORAGE_KEYS.SETLISTS, JSON.stringify(state.setlists));
   updateSetlistBadge();
 }
 
@@ -710,6 +828,7 @@ async function deleteCurrentSetlist() {
   closeSetlistDetail();
   showToast("Scaletta eliminata");
 
+  if (!navigator.onLine) return;
   const fb = await waitForFirebase();
   if (!fb) return;
 
@@ -786,8 +905,7 @@ function waitForFirebase(timeoutMs = 8000) {
 
 function initFirebaseSync() {
   if (!window.fb) return;
-  const statusEl = document.getElementById('connection-status');
-  statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> Cloud Attivo`;
+  updateStatusBadge();
 
   const deletedIds = getDeletedSetlistIds();
 
@@ -846,13 +964,13 @@ function initFirebaseSync() {
     },
     (err) => {
       console.warn("Errore sync collezione scalette:", err);
-      statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span> Solo Locale`;
+      updateStatusBadge();
     }
   );
 }
 
 async function syncSetlistToCloud(setlist) {
-  if (!setlist || setlist.deleted) return;
+  if (!navigator.onLine || !setlist || setlist.deleted) return;
   const deletedIds = getDeletedSetlistIds();
   if (deletedIds.includes(setlist.id)) return;
 
@@ -880,6 +998,16 @@ function shareSetlist() {
 
 async function importSharedSetlist(id) {
   switchSidebarTab('setlists');
+
+  if (!navigator.onLine) {
+    if (state.setlists[id] && !state.setlists[id].deleted) {
+      openSetlistDetail(id);
+      if (state.setlists[id].songs?.length > 0) playSetlistSong(id, 0);
+    } else {
+      showToast("Sei offline: scaletta non presente in locale", "error");
+    }
+    return;
+  }
 
   const fb = await waitForFirebase();
   if (!fb) {
@@ -930,6 +1058,11 @@ function closeReportModal() {
 
 async function submitSongReport() {
   if (!state.currentSong) return;
+  if (!navigator.onLine) {
+    showToast("Sei offline: riprova quando hai internet", "error");
+    return;
+  }
+
   const type = document.getElementById('report-type').value;
   const details = document.getElementById('report-details').value.trim();
 
@@ -1021,6 +1154,11 @@ function showToast(msg, type = 'info') {
 }
 
 async function forceUpdateCache() {
+  if (!navigator.onLine) {
+    showToast("Sei offline: collegati a internet per aggiornare", "error");
+    return;
+  }
+
   localStorage.removeItem(STORAGE_KEYS.INDEX);
   Object.keys(localStorage).forEach(k => {
     if (k.startsWith(STORAGE_KEYS.SONG_PREFIX)) localStorage.removeItem(k);
