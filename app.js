@@ -477,7 +477,7 @@ function renderSongView() {
     `<span class="px-2.5 py-0.5 rounded-md theme-subtle theme-text-secondary text-[11px] font-semibold uppercase tracking-wide">${c}</span>`
   ).join('');
   const capoBadge = s.capo 
-    ? `<span class="px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-rose-400 border border-blue-500/20 text-[11px] font-bold uppercase tracking-wide">Capotasto ${s.capo}°</span>` 
+    ? `<span class="px-2.5 py-0.5 rounded-md bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 text-[11px] font-bold uppercase tracking-wide">Capotasto ${s.capo}°</span>` 
     : '';
   badgesContainer.innerHTML = catBadges + capoBadge;
 
