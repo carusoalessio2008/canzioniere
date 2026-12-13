@@ -474,10 +474,10 @@ function renderSongView() {
 
   const badgesContainer = document.getElementById('song-badges');
   const catBadges = (s.categories || []).map(c => 
-    `<span class="px-2.5 py-0.5 rounded-md theme-subtle theme-text-secondary text-[11px] font-semibold uppercase tracking-wide">${c}</span>`
+  `<span class="inline-flex items-center px-2.5 py-0.5 rounded-md theme-subtle theme-text-secondary text-[11px] font-semibold uppercase tracking-wide">${c}</span>`
   ).join('');
   const capoBadge = s.capo 
-    ? `<span class="px-2.5 py-0.5 rounded-md bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 text-[20px] font-bold uppercase tracking-wide">Capotasto ${s.capo}°</span>` 
+    ? `<span class="px-2.5 py-0.5 rounded-md bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 text-[14px] font-bold uppercase tracking-wide">Capotasto ${s.capo}°</span>` 
     : '';
   badgesContainer.innerHTML = catBadges + capoBadge;
 
